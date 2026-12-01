@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T04:17:33-08:00",
+ "generatedAt": "2026-12-01T12:07:53-08:00",
  "windowDays": 60,
  "shops": [
   "Antelope",
@@ -23,7 +23,7 @@
    "shops": {
     "Antelope": {
      "Open": {
-      "status": "pending",
+      "status": "missing",
       "scheduledLead": "Isabelle M.",
       "recaps": []
      },
@@ -62,8 +62,8 @@
       "recaps": []
      },
      "Mid": {
-      "status": "pending",
-      "scheduledLead": "Sully C.",
+      "status": "no-shift",
+      "scheduledLead": null,
       "recaps": []
      },
      "Close": {
@@ -91,9 +91,44 @@
     },
     "Lichen": {
      "Open": {
-      "status": "pending",
+      "status": "filed",
       "scheduledLead": "Kaylee R.",
-      "recaps": []
+      "recaps": [
+       {
+        "submittedBy": "Kaylee D.",
+        "submittedAt": "2026-12-01T11:58:56",
+        "late": false,
+        "shiftFromSchedule": false,
+        "flags": [
+         {
+          "kind": "good",
+          "text": "Jayden!! She was so good about being position-less today and floating anywhere she could help out, great about reading the room and reading what her bars need"
+         },
+         {
+          "kind": "bad",
+          "text": "Xbro was the same everyone was very talkative"
+         },
+         {
+          "kind": "good",
+          "text": "Nope"
+         }
+        ],
+        "answers": {
+         "Staffing": "Well staffed! It was PERFECT!",
+         "Line times / leaderboard": "We averaged 55 seconds- 1 1/2 mins we bounced all over the board tbh",
+         "Times throughout shift": "Courtney",
+         "Best team player / wear more hats": "Jayden!! She was so good about being position-less today and floating anywhere she could help out, great about reading the room and reading what her bars need",
+         "Tardy / early out": "Nope and nope ",
+         "Safety hazards": "Nope",
+         "Additional comments": "Nope",
+         "Closing checklist": "not the night lead",
+         "Xbro non-negotiables struggle": "Xbro was the same everyone was very talkative ",
+         "Chef position feedback": "Chef was great it was pretty steady ",
+         "Closing: Verifone WiFi": "N/A // Not on the night shift",
+         "Did anything expire today? If so, what and how much? (food,milk,other) Please fill out this - Food Waste Log if nothing went bad, let us know :)": "Nothing"
+        }
+       }
+      ]
      },
      "Mid": {
       "status": "pending",
@@ -108,13 +143,51 @@
     },
     "Fireside": {
      "Open": {
-      "status": "pending",
+      "status": "late",
       "scheduledLead": "Erica H.",
-      "recaps": []
+      "recaps": [
+       {
+        "submittedBy": "Erica d.",
+        "submittedAt": "2026-12-01T11:54:58",
+        "late": true,
+        "shiftFromSchedule": false,
+        "flags": [
+         {
+          "kind": "good",
+          "text": "Tay was awesome! Going wherever she was needed"
+         },
+         {
+          "kind": "bad",
+          "text": "Tardy/early-out note: Maddy M. was sadly 30mins late. Her phone died middle of the night. I send Danner home about an hour early"
+         },
+         {
+          "kind": "good",
+          "text": "Overall a chill shift! Got all of shift change done, kept everyone moving! It was great!"
+         },
+         {
+          "kind": "bad",
+          "text": "Recap submitted late — arrived 11:54 AM, after the 11:30 grace-period cutoff for Open."
+         }
+        ],
+        "answers": {
+         "Staffing": "Perfect (sometimes struggling, sometimes ahead - evened out)",
+         "Line times / leaderboard": "Times were good! We stayed right around a min for most the morning! Upper middle of the leader board ",
+         "Best team player / wear more hats": "Tay was awesome! Going wherever she was needed ",
+         "Tardy / early out": "Maddy M. was sadly 30mins late. Her phone died middle of the night. I send Danner home about an hour early ",
+         "Xbro / non-negotiables": "It went really well!! We had a bit of a rush from just before 8-8:45ish, and they crushed it! Everyone was calling out their drinks, single drink claiming it was awesome! ",
+         "Safety hazards": "Nope!",
+         "Additional comments": "Overall a chill shift! Got all of shift change done, kept everyone moving! It was great!",
+         "Fridge seals cleaned": "Done!",
+         "Closing: Verifone WiFi": "Not the night SL",
+         "Closing: safe/tills/iPads/doors checklist": "not the night SL",
+         "Did anything expire today? If so, what and how much? (food,milk,other) Please fill out this - Food Waste Log": "Nope!🥳🥳🥳"
+        }
+       }
+      ]
      },
      "Mid": {
       "status": "pending",
-      "scheduledLead": "Madison F.",
+      "scheduledLead": "Alexandria S.",
       "recaps": []
      },
      "Close": {
@@ -159,9 +232,37 @@
     },
     "Winding": {
      "Open": {
-      "status": "pending",
+      "status": "filed",
       "scheduledLead": "Carsen T.",
-      "recaps": []
+      "recaps": [
+       {
+        "submittedBy": "Carsen T.",
+        "submittedAt": "2026-12-01T11:18:29",
+        "late": false,
+        "shiftFromSchedule": false,
+        "flags": [
+         {
+          "kind": "good",
+          "text": "Paris is such a hard worker. ! Improving steadily. Raff is useless tbh but we made do"
+         },
+         {
+          "kind": "bad",
+          "text": "Hazard reported: roof above the ice machine was fixed YAY !"
+         }
+        ],
+        "answers": {
+         "Staffing": "Perfect (sometimes struggling, sometimes ahead - evened out)",
+         "Line times / leaderboard": ":55-1:15 middle to the bottom ",
+         "Team player / needed to step up": "Paris is such a hard worker. ! Improving steadily. Raff is useless tbh but we made do ",
+         "Tardy / early out": "nope !! ",
+         "Safety hazards": "roof above the ice machine was fixed YAY ! ",
+         "Xbro / non-negotiables": "xbro was good ! was encouraging paris to call out when drinks were ready so i could grab them for her ",
+         "Closing: Verifone WiFi": "N/A // Not on the night shift",
+         "Expired product": "none that i saw !",
+         "*NOV COMP* Did anyone lose any lives? Who had the most drinks ready when the car got to the window?": "Simone lost a life ! Paris had the most ready"
+        }
+       }
+      ]
      },
      "Mid": {
       "status": "pending",
