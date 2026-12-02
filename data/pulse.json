@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T00:08:06-08:00",
+ "generatedAt": "2026-12-02T04:17:11-08:00",
  "windowDays": 7,
  "shops": [
   "Antelope",
@@ -326,9 +326,50 @@
       "recaps": []
      },
      "Close": {
-      "status": "missing",
+      "status": "late",
       "scheduledLead": "Grace H.",
-      "recaps": []
+      "recaps": [
+       {
+        "submittedBy": "Grace",
+        "submittedAt": "2026-12-02T00:28:03",
+        "late": true,
+        "shiftFromSchedule": false,
+        "flags": [
+         {
+          "kind": "bad",
+          "text": "Shift reported understaffed."
+         },
+         {
+          "kind": "good",
+          "text": "Justina nd lily were my best team players. They killed it, great attitudes and great at their positions. Lily was amazing and so productive throughout the whole night."
+         },
+         {
+          "kind": "bad",
+          "text": "Tardy/early-out note: Kept Justin an extra 30 minutes because we were getting slammed at 9"
+         },
+         {
+          "kind": "good",
+          "text": "Na"
+         },
+         {
+          "kind": "bad",
+          "text": "Recap submitted late — arrived 12:28 AM, after the 00:20 grace-period cutoff for Close."
+         }
+        ],
+        "answers": {
+         "Staffing": "Understaffed! Def could've used an xtra body or more!",
+         "Line times / leaderboard": " we struggled but then at it up later even when we were getting slammed. We definitely needed an extra body till 10:30 maybe even 11. We were so busy from like 8:30-10:30",
+         "Safety hazards": "Na",
+         "Xbro / non-negotiables": "Na",
+         "Closing: Verifone WiFi": "Yes",
+         "Tardy / early-out": "Kept Justin an extra 30 minutes because we were getting slammed at 9",
+         "Expired milk check": "DONE! It all looked good!",
+         "Additional comments": "Na",
+         "Best team player / wear more hats": "Justina nd lily were my best team players. They killed it, great attitudes and great at their positions. Lily was amazing and so productive throughout the whole night.",
+         "Culture competition": "Na"
+        }
+       }
+      ]
      }
     },
     "Mad": {
