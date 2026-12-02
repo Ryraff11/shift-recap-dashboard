@@ -772,7 +772,7 @@ function getPacificNow(){
 const days = 60; // 60-day data window powers the Late Submissions tally; the recaps day-strip below stays a fixed trailing 7 days so the grid is unchanged
 const TODAY_INDEX = days - 1;
 const TODAY_DATE = new Date(2026, 11, 1); // auto-updated by refresh_dashboard.py;
-const BUILD_STAMP = "Tue · Dec 1 · updated 12:07 PM PT"; // auto-updated by refresh_dashboard.py; // auto-updated by refresh_dashboard.py; // auto-updated by refresh_dashboard.py; // auto-updated by refresh_dashboard.py; // auto-updated by refresh_dashboard.py; // auto-updated by refresh_dashboard.py; // auto-updated by refresh_dashboard.py; // auto-updated by refresh_dashboard.py; // July 25, 2026 (updated to align with real Antelope recap data)
+const BUILD_STAMP = "Tue · Dec 1 · updated 6:07 PM PT"; // auto-updated by refresh_dashboard.py; // auto-updated by refresh_dashboard.py; // auto-updated by refresh_dashboard.py; // auto-updated by refresh_dashboard.py; // auto-updated by refresh_dashboard.py; // auto-updated by refresh_dashboard.py; // auto-updated by refresh_dashboard.py; // auto-updated by refresh_dashboard.py; // July 25, 2026 (updated to align with real Antelope recap data)
 
 function dateForIndex(i){
   const dt = new Date(TODAY_DATE);
@@ -12379,6 +12379,51 @@ const REAL_FAIROAKS_RECORDS = [
         "source": "Landen was really trying hard today. He struggled a lot still but he was trying and I could see him really putting in the effort."
       }
     ]
+  },
+  {
+    "shop": "Fair Oaks",
+    "shift": "Mid",
+    "dayIndex": 59,
+    "timestamp": "12/1/2026 18:05:29",
+    "employee": "Graci",
+    "isLate": true,
+    "bestPlayer": null,
+    "needsHats": null,
+    "tardy": null,
+    "hazard": null,
+    "xbroStruggle": null,
+    "comment": "No comments, standard shift.",
+    "flags": [
+      {
+        "kind": "good",
+        "employee": null,
+        "text": "Sophia, Fadia and Becca WOOOO"
+      },
+      {
+        "kind": "bad",
+        "employee": null,
+        "text": "We didn't have one"
+      },
+      {
+        "kind": "bad",
+        "employee": null,
+        "text": "Recap submitted late \u2014 arrived 6:05 PM, after the 17:45 grace-period cutoff for Mid."
+      }
+    ],
+    "fullRecap": {
+      "Staffing": "\u200b\u200bPerfect (sometimes struggling, sometimes ahead - evened out)",
+      "Line times / leaderboard": "Pretty fantastic considering we were HECKA slow ",
+      "Team player / needed to step up": "Sophia, Fadia and Becca WOOOO",
+      "Tardy / early out": "No",
+      "Food inventory sheet": "Blank",
+      "Safety hazards": "No",
+      "Xbro / non-negotiables": "We didn't have one ",
+      "Additional comments": "",
+      "Closing: Verifone WiFi": "Not the night SL",
+      "Closing checklist": "",
+      "Did the daily chore get done on your shift today? (If not, please explain why). (Pit is responsible for PM chore!)": "Yes!"
+    },
+    "namedMentions": []
   }
 ]
 const REAL_AUBURN_RECORDS = [
@@ -21733,6 +21778,74 @@ const REAL_AUBURN_RECORDS = [
       "Culture competition": "nope"
     },
     "namedMentions": []
+  },
+  {
+    "shop": "Auburn",
+    "shift": "Open",
+    "dayIndex": 59,
+    "timestamp": "12/1/2026 12:19:17",
+    "employee": "Will m.",
+    "isLate": false,
+    "bestPlayer": null,
+    "needsHats": null,
+    "tardy": null,
+    "hazard": null,
+    "xbroStruggle": null,
+    "comment": "LOVE THIS CREW",
+    "flags": [
+      {
+        "kind": "good",
+        "employee": null,
+        "text": "I had a bunch of leaders and vets on shift, pretty tough to single out one team player this morning. Everyone was very selfless and positionless, we all knew what needed to be prioritized and acted in unison accordingly. This was an awesome morning, shout out to Dezi, cadence, cailey, and Greta"
+      },
+      {
+        "kind": "good",
+        "employee": null,
+        "text": "Culture competition: Nothin I saw"
+      },
+      {
+        "kind": "bad",
+        "employee": null,
+        "text": "Tardy/early-out note: Nobody!"
+      },
+      {
+        "kind": "good",
+        "employee": null,
+        "text": "LOVE THIS CREW"
+      }
+    ],
+    "fullRecap": {
+      "Shift time": "",
+      "Staffing": "Well staffed! It was PERFECT!",
+      "Rush timing": "",
+      "Cleanest on bar": "",
+      "Line times / leaderboard": "Window times were killer all morning. As soon as we got bodied everyone was hustling, sub one minute practically the whole shift. Top 3 leaderboard consistently ",
+      "Safety hazards": "Nothin! ",
+      "Xbro / non-negotiables": "Xbro was great, everyone was so on top of communication, a seamless experience ",
+      "Coaching notes": "",
+      "Xbro effectiveness (1-5)": "",
+      "Team player (system buy-in)": "",
+      "Needs replacing / broken": "",
+      "Quarterly comp tallies (OAs not ready)": "",
+      "Closing: Verifone WiFi": "Not the night SL",
+      "Tardy / early-out": "Nobody! ",
+      "Fridge seals check": "",
+      "XBRO staffing struggles": "",
+      "Clamps": "",
+      "Closing: positionless helper": "",
+      "Closing: efficiency reflection": "",
+      "Expired milk check": "DONE! It all looked good!",
+      "Additional comments": "LOVE THIS CREW",
+      "Best team player / wear more hats": "I had a bunch of leaders and vets on shift, pretty tough to single out one team player this morning. Everyone was very selfless and positionless, we all knew what needed to be prioritized and acted in unison accordingly. This was an awesome morning, shout out to Dezi, cadence, cailey, and Greta ",
+      "Culture competition": "Nothin I saw"
+    },
+    "namedMentions": [
+      {
+        "name": "Nobody!",
+        "kind": "bad",
+        "source": "Nobody!"
+      }
+    ]
   }
 ]
 const REAL_MADHOUSE_RECORDS = [
@@ -29846,6 +29959,47 @@ const REAL_MADHOUSE_RECORDS = [
         "name": "Katelan",
         "kind": "bad",
         "source": "no. i sent katelan home like a little less than an hour early"
+      }
+    ]
+  },
+  {
+    "shop": "Mad",
+    "shift": "Open",
+    "dayIndex": 59,
+    "timestamp": "12/1/2026 12:11:46",
+    "employee": "DevonOpen",
+    "isLate": false,
+    "bestPlayer": null,
+    "needsHats": null,
+    "tardy": null,
+    "hazard": null,
+    "xbroStruggle": null,
+    "comment": "No comments, standard shift.",
+    "flags": [
+      {
+        "kind": "good",
+        "employee": null,
+        "text": "Alex did a good job on bar"
+      }
+    ],
+    "fullRecap": {
+      "Staffing": "\u200b\u200bPerfect (sometimes struggling, sometimes ahead - evened out)",
+      "Line times / leaderboard": "We were in 7th ",
+      "Best team player / wear more hats": "Alex did a good job on bar ",
+      "Tardy / early out": "No ",
+      "Morning SL: gravers feedback": "The grave was good ",
+      "Safety hazards": "No ",
+      "Additional comments": "",
+      "Xbro non-negotiables struggle": "No ",
+      "Shift chore completed": "Yes ",
+      "Closing: Verifone WiFi": "N/A // Not on the night shift",
+      "Closing: bakery item inventory": ""
+    },
+    "namedMentions": [
+      {
+        "name": "Alex",
+        "kind": "good",
+        "source": "Alex did a good job on bar"
       }
     ]
   }
@@ -67820,6 +67974,115 @@ const REAL_OV_RECORDS = [
         "source": "Myah and I closed so you know it was fire"
       }
     ]
+  },
+  {
+    "shop": "OV",
+    "shift": "Open",
+    "dayIndex": 59,
+    "timestamp": "12/1/2026 13:18:02",
+    "employee": "Alexis",
+    "isLate": true,
+    "bestPlayer": null,
+    "needsHats": null,
+    "tardy": null,
+    "hazard": null,
+    "xbroStruggle": null,
+    "comment": "ice man came and cleaned the ice maker. it\u2019s all good now",
+    "flags": [
+      {
+        "kind": "good",
+        "employee": null,
+        "text": "best team player was katie; she is always so on top of it and is down to do whatever. runs without question, grabs walk up without having to be asked. greets all the custies. no one needed to wear more hats"
+      },
+      {
+        "kind": "bad",
+        "employee": null,
+        "text": "xbro was great; no coaching! all is well"
+      },
+      {
+        "kind": "good",
+        "employee": null,
+        "text": "ice man came and cleaned the ice maker. it\u2019s all good now"
+      },
+      {
+        "kind": "bad",
+        "employee": null,
+        "text": "Recap submitted late \u2014 arrived 1:18 PM, after the 12:30 grace-period cutoff for Open."
+      }
+    ],
+    "fullRecap": {
+      "staffing": "Perfect (sometimes struggling, sometimes ahead- evened out",
+      "lineTimes": "no more comp but we were 3rd I believe ",
+      "teamPlayer": "best team player was katie; she is always so on top of it and is down to do whatever. runs without question, grabs walk up without having to be asked. greets all the custies. no one needed to wear more hats",
+      "tardy": "no",
+      "foodInventory": "No / In progress",
+      "safety": "no",
+      "xbro": "xbro was great; no coaching! all is well",
+      "comments": "ice man came and cleaned the ice maker. it\u2019s all good now",
+      "closingVerifone": "N/A ; Not closing shift lead",
+      "closingChecklist": "",
+      "Food prepperrrrrr; did you fill out out the food inventory sheet?": "no chef, N/A",
+      "Did anything expire today? If so, what and how much? (food,milk,other) Please fill out this - Food Waste Log": "no; nonfat expires tonight. there is a note on the fridge door to dump tonight !"
+    },
+    "namedMentions": [
+      {
+        "name": "Katie",
+        "kind": "good",
+        "source": "best team player was katie; she is always so on top of it and is down to do whatever. runs without question, grabs walk up without having to be asked. greets al"
+      }
+    ]
+  },
+  {
+    "shop": "OV",
+    "shift": "Mid",
+    "dayIndex": 59,
+    "timestamp": "12/1/2026 18:04:34",
+    "employee": "Myah",
+    "isLate": false,
+    "bestPlayer": null,
+    "needsHats": null,
+    "tardy": null,
+    "hazard": null,
+    "xbroStruggle": null,
+    "comment": "No comments, standard shift.",
+    "flags": [
+      {
+        "kind": "good",
+        "employee": null,
+        "text": "audrey! she killed it shutting down so fast and hopping on right on time! she also killed it being so fast on bar today, we had a big line when it was just the two of us and i went outside and she did soo good! our line time was still low!"
+      },
+      {
+        "kind": "bad",
+        "employee": null,
+        "text": "Tardy/early-out note: nope and is ent sophia home around 2:40"
+      },
+      {
+        "kind": "bad",
+        "employee": null,
+        "text": "no xbro today! no coaching moments either"
+      }
+    ],
+    "fullRecap": {
+      "staffing": "Good staffing but rushes kept us on our toes",
+      "lineTimes": "12-1 we were in 4th place with a 1:20 time! we had 3 people and did get pretty busy with walk ups and drive through but we still did really well! food honestly slowed us down the most, we had a lot of order aheads and drive through that was getting a lot of food at on e",
+      "teamPlayer": "audrey! she killed it shutting down so fast and hopping on right on time! she also killed it being so fast on bar today, we had a big line when it was just the two of us and i went outside and she did soo good! our line time was still low! ",
+      "tardy": "nope and is ent sophia home around 2:40",
+      "foodInventory": "Yes",
+      "safety": "nope",
+      "xbro": "no xbro today! no coaching moments either",
+      "comments": "",
+      "closingVerifone": "N/A ; Not closing shift lead",
+      "closingChecklist": "",
+      "Food prepperrrrrr; did you fill out out the food inventory sheet?": "Yes CHEFFFFF!",
+      "Did anything expire today? If so, what and how much? (food,milk,other) Please fill out this - Food Waste Log": "nonfat expires tonight 12/01"
+    },
+    "namedMentions": [
+      {
+        "name": "Moments",
+        "kind": "bad",
+        "source": "no xbro today! no coaching moments either"
+      }
+    ]
   }
 ]
 const REAL_WINDING_RECORDS = [
@@ -74197,6 +74460,50 @@ const REAL_WINDING_RECORDS = [
         "name": "Paris",
         "kind": "good",
         "source": "Paris is such a hard worker. ! Improving steadily. Raff is useless tbh but we made do"
+      }
+    ]
+  },
+  {
+    "shop": "Winding",
+    "shift": "Mid",
+    "dayIndex": 59,
+    "timestamp": "12/1/2026 17:35:10",
+    "employee": "Katelyn L.",
+    "isLate": false,
+    "bestPlayer": null,
+    "needsHats": null,
+    "tardy": null,
+    "hazard": null,
+    "xbroStruggle": null,
+    "comment": "1:30-2:00 drive times! I have noticed a pattern of us being pretty quick about getting the drinks out but if the customer is the only car in line they tend to hang out after they get their drink either chatting with us or with their window up",
+    "flags": [
+      {
+        "kind": "good",
+        "employee": null,
+        "text": "Ella is always such a good sport on shift!"
+      },
+      {
+        "kind": "bad",
+        "employee": null,
+        "text": "Hazard reported: No hazards but the ceiling above the tri sink is in fact leaking"
+      }
+    ],
+    "fullRecap": {
+      "Staffing": "Perfect (sometimes struggling, sometimes ahead - evened out)",
+      "Line times / leaderboard": "1:30-2:00 drive times! I have noticed a pattern of us being pretty quick about getting the drinks out but if the customer is the only car in line they tend to hang out after they get their drink either chatting with us or with their window up ",
+      "Team player / needed to step up": "Ella is always such a good sport on shift! ",
+      "Tardy / early out": "No tardies",
+      "Safety hazards": "No hazards but the ceiling above the tri sink is in fact leaking ",
+      "Xbro / non-negotiables": "No bro today ",
+      "Closing: Verifone WiFi": "N/A // Not on the night shift",
+      "Expired product": "No expires",
+      "*NOV COMP* Did anyone lose any lives? Who had the most drinks ready when the car got to the window?": "Nat did lose a life \ud83e\udd72 Ella had the most tallies today"
+    },
+    "namedMentions": [
+      {
+        "name": "Ella",
+        "kind": "good",
+        "source": "Ella is always such a good sport on shift!"
       }
     ]
   }
