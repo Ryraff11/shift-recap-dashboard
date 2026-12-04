@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T00:07:04-08:00",
+ "generatedAt": "2026-12-04T04:16:41-08:00",
  "windowDays": 60,
  "shops": [
   "Antelope",
@@ -222,9 +222,39 @@
       ]
      },
      "Close": {
-      "status": "missing",
+      "status": "late",
       "scheduledLead": "Andrew T.",
-      "recaps": []
+      "recaps": [
+       {
+        "submittedBy": "Andrew",
+        "submittedAt": "2026-12-04T00:47:20",
+        "late": true,
+        "shiftFromSchedule": false,
+        "flags": [
+         {
+          "kind": "good",
+          "text": "Shout out Zach he was really helpful tonight"
+         },
+         {
+          "kind": "bad",
+          "text": "Didn’t run it"
+         }
+        ],
+        "answers": {
+         "Staffing": "Perfect (sometimes struggling, sometimes ahead - evened out)",
+         "Line times / leaderboard": "About 1 minute to 1 min 30 seconds. We were too 3 all night m",
+         "Team player / needed to step up": "Shout out Zach he was really helpful tonight",
+         "Tardy / early out": "No",
+         "Food inventory sheet": "Yes",
+         "Safety hazards": "No",
+         "Xbro / non-negotiables": "Didn’t run it ",
+         "Closing: Verifone WiFi": "Yes",
+         "Closing checklist": "Split Tips, Chore Completed, Was parking lot trash picked up?",
+         "Food prepper, did you fill out the food inventory sheet?": "Yes Chef!",
+         "Who killed it on window/service today?": "Calila"
+        }
+       }
+      ]
      }
     },
     "Fair Oaks": {
@@ -34477,7 +34507,7 @@
          "Staffing": "Well staffed! It was PERFECT!",
          "Line times / leaderboard": "line times were good we avg 1:23 throughout the shift and we were jumping from 3rd and 4th place on the leaderboard all day ",
          "Best team player / wear more hats": "jayden definitely was the best team player was on top of making drinks during our rushes and during down time was consistently making sure the stand got restocked/cleaned to be prepared. It was a really good crew everyone was a team player including landen, olivia, and joey all crushed it as well nobody hindered us at all or brought the team down ",
-         "Tardy / early out": "no one was tardy, and I sent Sidney B. home early ",
+         "Tardy / early out": "no one was tardy, and I sent Sidney b. home early ",
          "Safety hazards": "no",
          "Additional comments": "everyone was amazing help today, team player, and hardworking no complaints at all",
          "Closing checklist": "not the night lead",

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T00:07:04-08:00",
+ "generatedAt": "2026-12-04T04:16:41-08:00",
  "windowDays": 7,
  "shops": [
   "Antelope",
@@ -222,9 +222,39 @@
       ]
      },
      "Close": {
-      "status": "missing",
+      "status": "late",
       "scheduledLead": "Andrew T.",
-      "recaps": []
+      "recaps": [
+       {
+        "submittedBy": "Andrew",
+        "submittedAt": "2026-12-04T00:47:20",
+        "late": true,
+        "shiftFromSchedule": false,
+        "flags": [
+         {
+          "kind": "good",
+          "text": "Shout out Zach he was really helpful tonight"
+         },
+         {
+          "kind": "bad",
+          "text": "Didn’t run it"
+         }
+        ],
+        "answers": {
+         "Staffing": "Perfect (sometimes struggling, sometimes ahead - evened out)",
+         "Line times / leaderboard": "About 1 minute to 1 min 30 seconds. We were too 3 all night m",
+         "Team player / needed to step up": "Shout out Zach he was really helpful tonight",
+         "Tardy / early out": "No",
+         "Food inventory sheet": "Yes",
+         "Safety hazards": "No",
+         "Xbro / non-negotiables": "Didn’t run it ",
+         "Closing: Verifone WiFi": "Yes",
+         "Closing checklist": "Split Tips, Chore Completed, Was parking lot trash picked up?",
+         "Food prepper, did you fill out the food inventory sheet?": "Yes Chef!",
+         "Who killed it on window/service today?": "Calila"
+        }
+       }
+      ]
      }
     },
     "Fair Oaks": {
