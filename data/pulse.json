@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T12:07:25-08:00",
+ "generatedAt": "2026-12-04T18:07:16-08:00",
  "windowDays": 7,
  "shops": [
   "Antelope",
@@ -69,12 +69,12 @@
     },
     "Fair Oaks": {
      "Open": {
-      "status": "pending",
+      "status": "missing",
       "scheduledLead": "Laci D.",
       "recaps": []
      },
      "Mid": {
-      "status": "pending",
+      "status": "missing",
       "scheduledLead": "Cassandra G.",
       "recaps": []
      },
@@ -86,9 +86,37 @@
     },
     "Auburn": {
      "Open": {
-      "status": "pending",
+      "status": "filed",
       "scheduledLead": "Sully C.",
-      "recaps": []
+      "recaps": [
+       {
+        "submittedBy": "Sully",
+        "submittedAt": "2026-12-04T12:11:27",
+        "late": false,
+        "shiftFromSchedule": false,
+        "flags": [
+         {
+          "kind": "good",
+          "text": "Lucy was awesome, really strong improvement on her skills as a barista. Nolan was struggling to kick into action this morning I was trying to express that I really needed another bar on to help but he was hyper focused on cleaning. Eventually I asked him to pleaseeee help Lucy and I to make drinks"
+         },
+         {
+          "kind": "good",
+          "text": "Culture competition: Some jugs of protein"
+         }
+        ],
+        "answers": {
+         "Staffing": "Well staffed! It was PERFECT!",
+         "Line times / leaderboard": "They were okay mostly just average, we were real busy and consistent honestly I could have used walk bar at 6:30. Overall we did okay!",
+         "Safety hazards": "Nada",
+         "Xbro / non-negotiables": "Xbro was great! Unfortunately with feeling like a lil stretched thin it was difficult being everywhere at once and the crew was not holding onto me flexing very well they were still expecting me to come fill things and such",
+         "Closing: Verifone WiFi": "Not the night SL",
+         "Tardy / early-out": "Nada",
+         "Expired milk check": "DONE! It all looked good!",
+         "Best team player / wear more hats": "Lucy was awesome, really strong improvement on her skills as a barista. Nolan was struggling to kick into action this morning I was trying to express that I really needed another bar on to help but he was hyper focused on cleaning. Eventually I asked him to pleaseeee help Lucy and I to make drinks",
+         "Culture competition": "Some jugs of protein "
+        }
+       }
+      ]
      },
      "Mid": {
       "status": "pending",
@@ -135,12 +163,12 @@
     },
     "Mad": {
      "Open": {
-      "status": "pending",
+      "status": "missing",
       "scheduledLead": "Kylie H.",
       "recaps": []
      },
      "Mid": {
-      "status": "pending",
+      "status": "missing",
       "scheduledLead": "Diego A.",
       "recaps": []
      },
@@ -291,14 +319,73 @@
     },
     "OV": {
      "Open": {
-      "status": "pending",
+      "status": "filed",
       "scheduledLead": "Christopher H.",
-      "recaps": []
+      "recaps": [
+       {
+        "submittedBy": "Chrisssss",
+        "submittedAt": "2026-12-04T12:21:54",
+        "late": false,
+        "shiftFromSchedule": false,
+        "flags": [
+         {
+          "kind": "good",
+          "text": "Lexi and Leyla both!! Leyla has been phenom lately I’ve loved working with her!"
+         },
+         {
+          "kind": "good",
+          "text": "Holiday drinkware is gonna be a hitttt"
+         }
+        ],
+        "answers": {
+         "staffing": "Overstaffed (trying to find things to do, sent bodies home)",
+         "teamPlayer": "Lexi and Leyla both!! Leyla has been phenom lately I’ve loved working with her!",
+         "tardy": "Nope!",
+         "foodInventory": "Yes",
+         "safety": "Nope!",
+         "xbro": "It was smooth! Had to chef a lot this morn though so it made me communicate more w the bars to have drinks to the window or take walk ups ",
+         "comments": "Holiday drinkware is gonna be a hitttt",
+         "closingVerifone": "N/A ; Not closing shift lead",
+         "Food prepperrrrrr; did you fill out out the food inventory sheet?": "Yes CHEFFFFF!"
+        }
+       }
+      ]
      },
      "Mid": {
-      "status": "pending",
+      "status": "filed",
       "scheduledLead": "Isa V.",
-      "recaps": []
+      "recaps": [
+       {
+        "submittedBy": "Isabelle",
+        "submittedAt": "2026-12-04T17:54:15",
+        "late": false,
+        "shiftFromSchedule": false,
+        "flags": [
+         {
+          "kind": "good",
+          "text": "Everyone that hopped on early for that big rush we had 🫶🏼"
+         },
+         {
+          "kind": "bad",
+          "text": "Tardy/early-out note: N/a. myah sent home early earlier in the day at 12"
+         },
+         {
+          "kind": "bad",
+          "text": "Didn’t run Xbro. Not so much of coaching I’d say but I do have to remind sarah to close her ice catty every single time she’s on bar cause she leaves it open after every drink. Not like super major but just wouldn’t be fun to clean if drink spilt 🫣"
+         }
+        ],
+        "answers": {
+         "staffing": "Good staffing but rushes kept us on our toes",
+         "teamPlayer": "Everyone that hopped on early for that big rush we had 🫶🏼",
+         "tardy": "N/a. myah sent home early earlier in the day at 12 ",
+         "foodInventory": "Yes",
+         "safety": "Na",
+         "xbro": "Didn’t run Xbro. Not so much of coaching I’d say but I do have to remind sarah to close her ice catty every single time she’s on bar cause she leaves it open after every drink. Not like super major but just wouldn’t be fun to clean if drink spilt 🫣",
+         "closingVerifone": "N/A ; Not closing shift lead",
+         "Food prepperrrrrr; did you fill out out the food inventory sheet?": "Yes CHEFFFFF!"
+        }
+       }
+      ]
      },
      "Close": {
       "status": "pending",
