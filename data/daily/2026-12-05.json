@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T04:16:34-08:00",
+ "generatedAt": "2026-12-05T12:07:09-08:00",
  "date": "2026-12-05",
  "shops": {
   "Antelope": {
@@ -106,7 +106,7 @@
   },
   "Manz": {
    "Open": {
-    "status": "pending",
+    "status": "missing",
     "scheduledLead": "Madison W.",
     "recaps": []
    },
@@ -123,7 +123,7 @@
   },
   "OV": {
    "Open": {
-    "status": "pending",
+    "status": "missing",
     "scheduledLead": "Melanie B.",
     "recaps": []
    },
@@ -140,9 +140,35 @@
   },
   "Winding": {
    "Open": {
-    "status": "pending",
+    "status": "filed",
     "scheduledLead": "Moriah A.",
-    "recaps": []
+    "recaps": [
+     {
+      "submittedBy": "Moriah A.",
+      "submittedAt": "2026-12-05T10:59:13",
+      "late": false,
+      "shiftFromSchedule": false,
+      "flags": [
+       {
+        "kind": "good",
+        "text": "Natasha was the best team player, everyone helped a lot today"
+       },
+       {
+        "kind": "bad",
+        "text": "Tardy/early-out note: Simone was 1 minute late to shift. Bailey tried to clock into her 10 but it used her 30 minute break instead so she couldn’t clock back in on time."
+       }
+      ],
+      "answers": {
+       "Staffing": "Perfect (sometimes struggling, sometimes ahead - evened out)",
+       "Line times / leaderboard": "1:17 hour avg, 8th place ",
+       "Team player / needed to step up": "Natasha was the best team player, everyone helped a lot today ",
+       "Tardy / early out": "Simone was 1 minute late to shift. Bailey tried to clock into her 10 but it used her 30 minute break instead so she couldn’t clock back in on time. ",
+       "Xbro / non-negotiables": "Great !",
+       "Closing: Verifone WiFi": "N/A // Not on the night shift",
+       "*NOV COMP* Did anyone lose any lives? Who had the most drinks ready when the car got to the window?": "Saveya lost one life, Natasha"
+      }
+     }
+    ]
    },
    "Mid": {
     "status": "pending",

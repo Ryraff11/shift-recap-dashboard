@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T04:16:34-08:00",
+ "generatedAt": "2026-12-05T12:07:09-08:00",
  "windowDays": 60,
  "shops": [
   "Antelope",
@@ -125,7 +125,7 @@
     },
     "Manz": {
      "Open": {
-      "status": "pending",
+      "status": "missing",
       "scheduledLead": "Madison W.",
       "recaps": []
      },
@@ -142,7 +142,7 @@
     },
     "OV": {
      "Open": {
-      "status": "pending",
+      "status": "missing",
       "scheduledLead": "Melanie B.",
       "recaps": []
      },
@@ -159,9 +159,35 @@
     },
     "Winding": {
      "Open": {
-      "status": "pending",
+      "status": "filed",
       "scheduledLead": "Moriah A.",
-      "recaps": []
+      "recaps": [
+       {
+        "submittedBy": "Moriah A.",
+        "submittedAt": "2026-12-05T10:59:13",
+        "late": false,
+        "shiftFromSchedule": false,
+        "flags": [
+         {
+          "kind": "good",
+          "text": "Natasha was the best team player, everyone helped a lot today"
+         },
+         {
+          "kind": "bad",
+          "text": "Tardy/early-out note: Simone was 1 minute late to shift. Bailey tried to clock into her 10 but it used her 30 minute break instead so she couldn’t clock back in on time."
+         }
+        ],
+        "answers": {
+         "Staffing": "Perfect (sometimes struggling, sometimes ahead - evened out)",
+         "Line times / leaderboard": "1:17 hour avg, 8th place ",
+         "Team player / needed to step up": "Natasha was the best team player, everyone helped a lot today ",
+         "Tardy / early out": "Simone was 1 minute late to shift. Bailey tried to clock into her 10 but it used her 30 minute break instead so she couldn’t clock back in on time. ",
+         "Xbro / non-negotiables": "Great !",
+         "Closing: Verifone WiFi": "N/A // Not on the night shift",
+         "*NOV COMP* Did anyone lose any lives? Who had the most drinks ready when the car got to the window?": "Saveya lost one life, Natasha"
+        }
+       }
+      ]
      },
      "Mid": {
       "status": "pending",
@@ -35294,7 +35320,7 @@
          "Staffing": "Well staffed! It was PERFECT!",
          "Line times / leaderboard": "line times were good we avg 1:23 throughout the shift and we were jumping from 3rd and 4th place on the leaderboard all day ",
          "Best team player / wear more hats": "jayden definitely was the best team player was on top of making drinks during our rushes and during down time was consistently making sure the stand got restocked/cleaned to be prepared. It was a really good crew everyone was a team player including landen, olivia, and joey all crushed it as well nobody hindered us at all or brought the team down ",
-         "Tardy / early out": "no one was tardy, and I sent Sidney B. home early ",
+         "Tardy / early out": "no one was tardy, and I sent Sidney b. home early ",
          "Safety hazards": "no",
          "Additional comments": "everyone was amazing help today, team player, and hardworking no complaints at all",
          "Closing checklist": "not the night lead",
