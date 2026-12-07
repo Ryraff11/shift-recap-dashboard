@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T00:06:58-08:00",
+ "generatedAt": "2026-12-07T04:17:27-08:00",
  "date": "2026-12-06",
  "shops": {
   "Antelope": {
@@ -104,9 +104,46 @@
     "recaps": []
    },
    "Close": {
-    "status": "missing",
+    "status": "late",
     "scheduledLead": "Cailey A.",
-    "recaps": []
+    "recaps": [
+     {
+      "submittedBy": "Cailey A.",
+      "submittedAt": "2026-12-07T01:09:55",
+      "late": true,
+      "shiftFromSchedule": false,
+      "flags": [
+       {
+        "kind": "good",
+        "text": "grace! so great to close with her we were able to get a lot done"
+       },
+       {
+        "kind": "bad",
+        "text": "Hazard reported: the frame in drive window is broken and it is sharp and sticking out"
+       },
+       {
+        "kind": "good",
+        "text": "i was wondering if you could add pit two to shift notes for someone to clean that way every night we know the rapid rinser gets cleaned and it gets organized. i feel like when it’s not in the shift notes it gets forgotten a lot"
+       },
+       {
+        "kind": "bad",
+        "text": "Recap submitted late — arrived 1:09 AM, after the 00:20 grace-period cutoff for Close."
+       }
+      ],
+      "answers": {
+       "Staffing": "Well staffed! It was PERFECT!",
+       "Line times / leaderboard": "we had a lot of big orders tonight so around 2 minutes. we were in the middle",
+       "Safety hazards": "the frame in drive window is broken and it is sharp and sticking out",
+       "Xbro / non-negotiables": "n/a",
+       "Closing: Verifone WiFi": "Yes",
+       "Tardy / early-out": "nope!",
+       "Expired milk check": "DONE! It all looked good!",
+       "Additional comments": "i was wondering if you could add pit two to shift notes for someone to clean that way every night we know the rapid rinser gets cleaned and it gets organized. i feel like when it’s not in the shift notes it gets forgotten a lot",
+       "Best team player / wear more hats": "grace! so great to close with her we were able to get a lot done ",
+       "Culture competition": "nope"
+      }
+     }
+    ]
    }
   },
   "Mad": {
@@ -300,9 +337,52 @@
     ]
    },
    "Close": {
-    "status": "missing",
+    "status": "late",
     "scheduledLead": "Ben B.",
-    "recaps": []
+    "recaps": [
+     {
+      "submittedBy": "Benjamin B.",
+      "submittedAt": "2026-12-07T00:47:28",
+      "late": true,
+      "shiftFromSchedule": false,
+      "flags": [
+       {
+        "kind": "good",
+        "text": "Best team player was Dylan. No one needed more hats."
+       },
+       {
+        "kind": "bad",
+        "text": "Tardy/early-out note: Nobody was tardy or sent home early."
+       },
+       {
+        "kind": "bad",
+        "text": "Xbro went great no one struggled."
+       },
+       {
+        "kind": "good",
+        "text": "N/A"
+       },
+       {
+        "kind": "bad",
+        "text": "Recap submitted late — arrived 12:47 AM, after the 00:15 grace-period cutoff for Close."
+       }
+      ],
+      "answers": {
+       "Staffing": "Well staffed! It was PERFECT!",
+       "Line times / leaderboard": "We stayed around 3rd on the leaderboard and time stayed around 1.20.",
+       "Times throughout shift": "Dylan rocked it today.",
+       "Best team player / wear more hats": "Best team player was Dylan. No one needed more hats. ",
+       "Tardy / early out": "Nobody was tardy or sent home early. ",
+       "Safety hazards": "No hazards or concerns. ",
+       "Additional comments": "N/A",
+       "Closing checklist": "iPads plugged in, locked, and turned off of low power mode, verifones are covered by a rag, iPad locker is locked up, all doors & windows are locked, ALL keys are locked and put away, all money is locked up in the bottom safe + text has been sent, nightly food inventory is done + text has been sent, Alarm is about to be set and turned on",
+       "Xbro non-negotiables struggle": "Xbro went great no one struggled.",
+       "Chef position feedback": "Chef position went great nothing was hindering flow. ",
+       "Closing: Verifone WiFi": "Yes",
+       "Did anything expire today? If so, what and how much? (food,milk,other) Please fill out this - Food Waste Log if nothing went bad, let us know :)": "Kick me went bad."
+      }
+     }
+    ]
    }
   },
   "Fireside": {
