@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T04:16:30-08:00",
+ "generatedAt": "2026-12-08T12:10:18-08:00",
  "windowDays": 60,
  "shops": [
   "Antelope",
@@ -23,7 +23,7 @@
    "shops": {
     "Antelope": {
      "Open": {
-      "status": "pending",
+      "status": "missing",
       "scheduledLead": "Igor M.",
       "recaps": []
      },
@@ -108,7 +108,7 @@
     },
     "Fireside": {
      "Open": {
-      "status": "pending",
+      "status": "missing",
       "scheduledLead": "Jacob M.",
       "recaps": []
      },
@@ -147,9 +147,42 @@
       "recaps": []
      },
      "Mid": {
-      "status": "pending",
+      "status": "filed",
       "scheduledLead": "Sophia W.",
-      "recaps": []
+      "recaps": [
+       {
+        "submittedBy": "Warr.",
+        "submittedAt": "2026-12-08T09:45:45",
+        "late": false,
+        "shiftFromSchedule": false,
+        "flags": [
+         {
+          "kind": "good",
+          "text": "leyla was good today."
+         },
+         {
+          "kind": "bad",
+          "text": "Hazard reported: the lemonade machine was like frozen over or something like that. we had to made them from hand."
+         },
+         {
+          "kind": "good",
+          "text": "no"
+         }
+        ],
+        "answers": {
+         "staffing": "Perfect (sometimes struggling, sometimes ahead- evened out",
+         "teamPlayer": "leyla was good today. ",
+         "tardy": "no. ",
+         "foodInventory": "Yes",
+         "safety": "the lemonade machine was like frozen over or something like that. we had to made them from hand. ",
+         "xbro": "n/a",
+         "comments": "no",
+         "closingVerifone": "N/A ; Not closing shift lead",
+         "Food prepperrrrrr; did you fill out out the food inventory sheet?": "Yes CHEFFFFF!",
+         "Did anything expire today? If so, what and how much? (food,milk,other) Please fill out this - Food Waste Log": "2 nonfat expired at night."
+        }
+       }
+      ]
      },
      "Close": {
       "status": "pending",
@@ -159,9 +192,37 @@
     },
     "Winding": {
      "Open": {
-      "status": "pending",
+      "status": "filed",
       "scheduledLead": "Emma O.",
-      "recaps": []
+      "recaps": [
+       {
+        "submittedBy": "Emma O.",
+        "submittedAt": "2026-12-08T11:54:26",
+        "late": false,
+        "shiftFromSchedule": false,
+        "flags": [
+         {
+          "kind": "good",
+          "text": "Saveya! Such a hard worker, always greets custies and is locked in on her positions ."
+         },
+         {
+          "kind": "bad",
+          "text": "Xbro went well, coached savan a few times on closing the ice bin, coached garret on having his back to the window. And all three bars on speed."
+         }
+        ],
+        "answers": {
+         "Staffing": "Perfect (sometimes struggling, sometimes ahead - evened out)",
+         "Line times / leaderboard": "Not as fast as ideal today but kept encouraging speed on bars. Low on boards. ",
+         "Team player / needed to step up": "Saveya! Such a hard worker, always greets custies and is locked in on her positions . ",
+         "Tardy / early out": "No ",
+         "Safety hazards": "No, tip jar and both signs were left out last night. ",
+         "Xbro / non-negotiables": "Xbro went well, coached savan a few times on closing the ice bin, coached garret on having his back to the window. And all three bars on speed. ",
+         "Closing: Verifone WiFi": "N/A // Not on the night shift",
+         "Expired product": "Nothing ",
+         "*NOV COMP* Did anyone lose any lives? Who had the most drinks ready when the car got to the window?": "No lives lost, probably kale"
+        }
+       }
+      ]
      },
      "Mid": {
       "status": "pending",
@@ -37720,7 +37781,7 @@
          "Staffing": "Well staffed! It was PERFECT!",
          "Line times / leaderboard": "line times were good we avg 1:23 throughout the shift and we were jumping from 3rd and 4th place on the leaderboard all day ",
          "Best team player / wear more hats": "jayden definitely was the best team player was on top of making drinks during our rushes and during down time was consistently making sure the stand got restocked/cleaned to be prepared. It was a really good crew everyone was a team player including landen, olivia, and joey all crushed it as well nobody hindered us at all or brought the team down ",
-         "Tardy / early out": "no one was tardy, and I sent Sidney b. home early ",
+         "Tardy / early out": "no one was tardy, and I sent Sidney B. home early ",
          "Safety hazards": "no",
          "Additional comments": "everyone was amazing help today, team player, and hardworking no complaints at all",
          "Closing checklist": "not the night lead",

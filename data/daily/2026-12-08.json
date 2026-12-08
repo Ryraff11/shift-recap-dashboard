@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-08T04:16:30-08:00",
+ "generatedAt": "2026-12-08T12:10:18-08:00",
  "date": "2026-12-08",
  "shops": {
   "Antelope": {
    "Open": {
-    "status": "pending",
+    "status": "missing",
     "scheduledLead": "Igor M.",
     "recaps": []
    },
@@ -89,7 +89,7 @@
   },
   "Fireside": {
    "Open": {
-    "status": "pending",
+    "status": "missing",
     "scheduledLead": "Jacob M.",
     "recaps": []
    },
@@ -128,9 +128,42 @@
     "recaps": []
    },
    "Mid": {
-    "status": "pending",
+    "status": "filed",
     "scheduledLead": "Sophia W.",
-    "recaps": []
+    "recaps": [
+     {
+      "submittedBy": "Warr.",
+      "submittedAt": "2026-12-08T09:45:45",
+      "late": false,
+      "shiftFromSchedule": false,
+      "flags": [
+       {
+        "kind": "good",
+        "text": "leyla was good today."
+       },
+       {
+        "kind": "bad",
+        "text": "Hazard reported: the lemonade machine was like frozen over or something like that. we had to made them from hand."
+       },
+       {
+        "kind": "good",
+        "text": "no"
+       }
+      ],
+      "answers": {
+       "staffing": "Perfect (sometimes struggling, sometimes ahead- evened out",
+       "teamPlayer": "leyla was good today. ",
+       "tardy": "no. ",
+       "foodInventory": "Yes",
+       "safety": "the lemonade machine was like frozen over or something like that. we had to made them from hand. ",
+       "xbro": "n/a",
+       "comments": "no",
+       "closingVerifone": "N/A ; Not closing shift lead",
+       "Food prepperrrrrr; did you fill out out the food inventory sheet?": "Yes CHEFFFFF!",
+       "Did anything expire today? If so, what and how much? (food,milk,other) Please fill out this - Food Waste Log": "2 nonfat expired at night."
+      }
+     }
+    ]
    },
    "Close": {
     "status": "pending",
@@ -140,9 +173,37 @@
   },
   "Winding": {
    "Open": {
-    "status": "pending",
+    "status": "filed",
     "scheduledLead": "Emma O.",
-    "recaps": []
+    "recaps": [
+     {
+      "submittedBy": "Emma O.",
+      "submittedAt": "2026-12-08T11:54:26",
+      "late": false,
+      "shiftFromSchedule": false,
+      "flags": [
+       {
+        "kind": "good",
+        "text": "Saveya! Such a hard worker, always greets custies and is locked in on her positions ."
+       },
+       {
+        "kind": "bad",
+        "text": "Xbro went well, coached savan a few times on closing the ice bin, coached garret on having his back to the window. And all three bars on speed."
+       }
+      ],
+      "answers": {
+       "Staffing": "Perfect (sometimes struggling, sometimes ahead - evened out)",
+       "Line times / leaderboard": "Not as fast as ideal today but kept encouraging speed on bars. Low on boards. ",
+       "Team player / needed to step up": "Saveya! Such a hard worker, always greets custies and is locked in on her positions . ",
+       "Tardy / early out": "No ",
+       "Safety hazards": "No, tip jar and both signs were left out last night. ",
+       "Xbro / non-negotiables": "Xbro went well, coached savan a few times on closing the ice bin, coached garret on having his back to the window. And all three bars on speed. ",
+       "Closing: Verifone WiFi": "N/A // Not on the night shift",
+       "Expired product": "Nothing ",
+       "*NOV COMP* Did anyone lose any lives? Who had the most drinks ready when the car got to the window?": "No lives lost, probably kale"
+      }
+     }
+    ]
    },
    "Mid": {
     "status": "pending",
