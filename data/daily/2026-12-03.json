@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T18:07:56-08:00",
+ "generatedAt": "2026-12-11T00:07:24-08:00",
  "date": "2026-12-03",
  "shops": {
   "Antelope": {
@@ -215,19 +215,14 @@
     ]
    },
    "Mid": {
-    "status": "missing",
+    "status": "late",
     "scheduledLead": "Kylie H.",
-    "recaps": []
-   },
-   "Close": {
-    "status": "filed",
-    "scheduledLead": "Lillie M.",
     "recaps": [
      {
-      "submittedBy": "Kylie,",
+      "submittedBy": "Kylie",
       "submittedAt": "2026-12-03T20:08:03",
-      "late": false,
-      "shiftFromSchedule": false,
+      "late": true,
+      "shiftFromSchedule": true,
       "flags": [
        {
         "kind": "good",
@@ -240,6 +235,10 @@
        {
         "kind": "good",
         "text": "no"
+       },
+       {
+        "kind": "bad",
+        "text": "Recap submitted late — arrived 8:08 PM, after the 17:15 grace-period cutoff for Mid (shift set from the Deputy schedule)."
        }
       ],
       "answers": {
@@ -256,6 +255,11 @@
       }
      }
     ]
+   },
+   "Close": {
+    "status": "missing",
+    "scheduledLead": "Lillie M.",
+    "recaps": []
    }
   },
   "Lichen": {
