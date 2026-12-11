@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T04:16:36-08:00",
+ "generatedAt": "2026-12-11T12:07:24-08:00",
  "windowDays": 7,
  "shops": [
   "Antelope",
@@ -23,7 +23,7 @@
    "shops": {
     "Antelope": {
      "Open": {
-      "status": "pending",
+      "status": "missing",
       "scheduledLead": "Ariana V.",
       "recaps": []
      },
@@ -108,7 +108,7 @@
     },
     "Fireside": {
      "Open": {
-      "status": "pending",
+      "status": "missing",
       "scheduledLead": "Jacob M.",
       "recaps": []
      },
@@ -125,9 +125,37 @@
     },
     "Manz": {
      "Open": {
-      "status": "pending",
+      "status": "filed",
       "scheduledLead": "Madison W.",
-      "recaps": []
+      "recaps": [
+       {
+        "submittedBy": "Madison W.",
+        "submittedAt": "2026-12-11T10:08:47",
+        "late": false,
+        "shiftFromSchedule": false,
+        "flags": [
+         {
+          "kind": "good",
+          "text": "everyone was very on point today! we had some fun rushes and everyone stayed on their position and locked in!"
+         },
+         {
+          "kind": "good",
+          "text": "it was a great shift! everyone was helping and working while things where calmed down"
+         }
+        ],
+        "answers": {
+         "Staffing": "Perfect (sometimes struggling, sometimes ahead - evened out)",
+         "Line times / leaderboard": "3",
+         "Best team player / wear more hats": "everyone was very on point today! we had some fun rushes and everyone stayed on their position and locked in! ",
+         "Tardy / early out": "nope! ",
+         "Safety hazards": "nope! ",
+         "Xbro / non-negotiables": "it was great! i did feel like a chicken with my head cut off sometimes but we got it done 🫡",
+         "Additional comments": "it was a great shift! everyone was helping and working while things where calmed down ",
+         "Closing: Verifone WiFi": "N/A // Not on the night shift",
+         "Did anything expire today? If so, what and how much? (food,milk,other) Please fill out this - Food Waste Log": "n/a"
+        }
+       }
+      ]
      },
      "Mid": {
       "status": "pending",
@@ -142,9 +170,41 @@
     },
     "OV": {
      "Open": {
-      "status": "pending",
+      "status": "filed",
       "scheduledLead": "Myah N.",
-      "recaps": []
+      "recaps": [
+       {
+        "submittedBy": "Myah",
+        "submittedAt": "2026-12-11T12:01:17",
+        "late": false,
+        "shiftFromSchedule": false,
+        "flags": [
+         {
+          "kind": "good",
+          "text": "sydney! she absolutely killed it being on chef/ and 3rd bar. we had 2 joe to go and she knocked them out super quickly which helped our time so much because she was able to go back and help out drive thru! no one needed to wear more hats"
+         },
+         {
+          "kind": "bad",
+          "text": "Tardy/early-out note: nope, i sent audrey home about 20 min early"
+         },
+         {
+          "kind": "bad",
+          "text": "xbro was good! i haven’t worked a shift lead shift in a bit so it felt nice to get into the groove of it again. we did have a lot of hot drinks this morning during our busiest time so i wasn’t able to set up majority of the drinks but still a lot! no struggles"
+         }
+        ],
+        "answers": {
+         "staffing": "Good staffing but rushes kept us on our toes",
+         "teamPlayer": "sydney! she absolutely killed it being on chef/ and 3rd bar. we had 2 joe to go and she knocked them out super quickly which helped our time so much because she was able to go back and help out drive thru! no one needed to wear more hats",
+         "tardy": "nope, i sent audrey home about 20 min early",
+         "foodInventory": "No / In progress",
+         "safety": "nope",
+         "xbro": "xbro was good! i haven’t worked a shift lead shift in a bit so it felt nice to get into the groove of it again. we did have a lot of hot drinks this morning during our busiest time so i wasn’t able to set up majority of the drinks but still a lot! no struggles",
+         "closingVerifone": "N/A ; Not closing shift lead",
+         "Food prepperrrrrr; did you fill out out the food inventory sheet?": "no chef, N/A",
+         "Did anything expire today? If so, what and how much? (food,milk,other) Please fill out this - Food Waste Log": "no"
+        }
+       }
+      ]
      },
      "Mid": {
       "status": "pending",
@@ -159,9 +219,36 @@
     },
     "Winding": {
      "Open": {
-      "status": "pending",
+      "status": "filed",
       "scheduledLead": "Palina D.",
-      "recaps": []
+      "recaps": [
+       {
+        "submittedBy": "Pauly",
+        "submittedAt": "2026-12-11T11:09:22",
+        "late": false,
+        "shiftFromSchedule": false,
+        "flags": [
+         {
+          "kind": "good",
+          "text": "nat was great! super helpful. also simone didn’t miss any cars!!"
+         },
+         {
+          "kind": "bad",
+          "text": "they were good! i think with an emphasis on speed and id have to override savan on bar with xbro to help him speed but it brought us in the green & like 3rd place!"
+         }
+        ],
+        "answers": {
+         "Staffing": "Perfect (sometimes struggling, sometimes ahead - evened out)",
+         "Line times / leaderboard": "they were good! i think with an emphasis on speed and id have to override savan on bar with xbro to help him speed but it brought us in the green & like 3rd place! ",
+         "Team player / needed to step up": "nat was great! super helpful. also simone didn’t miss any cars!!",
+         "Tardy / early out": "no & no ",
+         "Xbro / non-negotiables": "it was good!! super helpful today \n\ni was on savan with making drinks & his speed! \n\nSO MANY MOBILE ORDERS ",
+         "Closing: Verifone WiFi": "N/A // Not on the night shift",
+         "Expired product": "no!",
+         "*NOV COMP* Did anyone lose any lives? Who had the most drinks ready when the car got to the window?": "simone lost 2 lives rip and nat had the most drinks ready!"
+        }
+       }
+      ]
      },
      "Mid": {
       "status": "pending",
