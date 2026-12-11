@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T00:07:24-08:00",
+ "generatedAt": "2026-12-11T04:16:36-08:00",
  "date": "2026-12-10",
  "shops": {
   "Antelope": {
@@ -152,9 +152,50 @@
     ]
    },
    "Close": {
-    "status": "missing",
+    "status": "late",
     "scheduledLead": "Ashlee S.",
-    "recaps": []
+    "recaps": [
+     {
+      "submittedBy": "Ashlee s.",
+      "submittedAt": "2026-12-11T00:31:32",
+      "late": true,
+      "shiftFromSchedule": false,
+      "flags": [
+       {
+        "kind": "good",
+        "text": "Both pauly and Alyssa did good with their speed tonight!"
+       },
+       {
+        "kind": "good",
+        "text": "Culture competition: Lots of milk tonight! 3 crates + more of 2% milk & also 6 jugs of nonfat milk!"
+       },
+       {
+        "kind": "bad",
+        "text": "Tardy/early-out note: Not today!"
+       },
+       {
+        "kind": "good",
+        "text": "I did have to dump out quite a lot of milk :(("
+       },
+       {
+        "kind": "bad",
+        "text": "Recap submitted late — arrived 12:31 AM, after the 00:20 grace-period cutoff for Close."
+       }
+      ],
+      "answers": {
+       "Staffing": "Good staffing but rushes kept us on our toes!",
+       "Line times / leaderboard": "If I’m being honest they were the best considering we only had 2 people working but we managed really well I would say!",
+       "Safety hazards": "None!",
+       "Xbro / non-negotiables": "It was pretty chill for the most part. We were able to knock out lots of chores pretty early so it was a good close overall! There was an issue between Paulina and Alyssa early in the shift & I will go more into detail on it with you guys over messages & just hoping it won’t happen again! ",
+       "Closing: Verifone WiFi": "Yes",
+       "Tardy / early-out": "Not today!",
+       "Expired milk check": "DONE! It all looked good!, Needed some rearranging/stuff was off!",
+       "Additional comments": "I did have to dump out quite a lot of milk :((",
+       "Best team player / wear more hats": "Both pauly and Alyssa did good with their speed tonight!",
+       "Culture competition": "Lots of milk tonight! 3 crates + more of 2% milk & also 6 jugs of nonfat milk!"
+      }
+     }
+    ]
    }
   },
   "Mad": {
