@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T18:07:18-08:00",
+ "generatedAt": "2026-12-13T00:10:25-08:00",
  "date": "2026-12-12",
  "shops": {
   "Antelope": {
@@ -75,9 +75,42 @@
     ]
    },
    "Close": {
-    "status": "pending",
+    "status": "filed",
     "scheduledLead": "Andrew T.",
-    "recaps": []
+    "recaps": [
+     {
+      "submittedBy": "Andrew",
+      "submittedAt": "2026-12-12T23:16:11",
+      "late": false,
+      "shiftFromSchedule": false,
+      "flags": [
+       {
+        "kind": "good",
+        "text": "Kyla was amazing tonight so was Lily"
+       },
+       {
+        "kind": "bad",
+        "text": "Hazard reported: Our pit iPad might be broken. The case was on too tightly screwed on to where it hangs up and Danny got it off but might have accidentally broken the case in the process."
+       },
+       {
+        "kind": "bad",
+        "text": "Didn’t run it"
+       }
+      ],
+      "answers": {
+       "Staffing": "Perfect (sometimes struggling, sometimes ahead - evened out)",
+       "Line times / leaderboard": "About 1min 30sec",
+       "Team player / needed to step up": "Kyla was amazing tonight so was Lily ",
+       "Tardy / early out": "No",
+       "Food inventory sheet": "Yes",
+       "Safety hazards": "Our pit iPad might be broken. The case was on too tightly screwed on to where it hangs up and Danny got it off but might have accidentally broken the case in the process. ",
+       "Xbro / non-negotiables": "Didn’t run it ",
+       "Closing: Verifone WiFi": "Yes",
+       "Closing checklist": "Split Tips, Was parking lot trash picked up?",
+       "Food prepper, did you fill out the food inventory sheet?": "Yes Chef!"
+      }
+     }
+    ]
    }
   },
   "Fair Oaks": {
@@ -123,7 +156,7 @@
     ]
    },
    "Close": {
-    "status": "pending",
+    "status": "missing",
     "scheduledLead": "Joel L.",
     "recaps": []
    }
@@ -205,7 +238,7 @@
     ]
    },
    "Close": {
-    "status": "pending",
+    "status": "missing",
     "scheduledLead": "Cailey A.",
     "recaps": []
    }
@@ -275,9 +308,40 @@
     ]
    },
    "Close": {
-    "status": "pending",
+    "status": "filed",
     "scheduledLead": "Kylie H.",
-    "recaps": []
+    "recaps": [
+     {
+      "submittedBy": "Kylie",
+      "submittedAt": "2026-12-12T23:53:33",
+      "late": false,
+      "shiftFromSchedule": false,
+      "flags": [
+       {
+        "kind": "good",
+        "text": "everyone was amazing honestly. karis was the best though. she just stood out more. everyone kept productive & did everything they could. we stayed pretty busy, so it was huge that everyone pulled their weight & then a little extra"
+       },
+       {
+        "kind": "good",
+        "text": "no"
+       }
+      ],
+      "answers": {
+       "Staffing": "​​Perfect (sometimes struggling, sometimes ahead - evened out)",
+       "Line times / leaderboard": "they were decent. it wasn’t bad everyone was moving as fast as they could, it just wasn’t the best cause all the cars had like multiple drink orders",
+       "Best team player / wear more hats": "everyone was amazing honestly. karis was the best though. she just stood out more. everyone kept productive & did everything they could. we stayed pretty busy, so it was huge that everyone pulled their weight & then a little extra ",
+       "Tardy / early out": "no & no",
+       "Morning SL: gravers feedback": "n/a",
+       "Safety hazards": "no",
+       "Additional comments": "no",
+       "Xbro non-negotiables struggle": "no",
+       "Shift chore completed": "yes",
+       "Closing: Verifone WiFi": "Yes",
+       "Closing: bakery item inventory": "Yes",
+       "Did anything expire today? If so, what and how much? (food,milk,other) Please fill out this - Food Waste Log": "yes. i had to dump like 22 ice cream mixes. i did log it as well"
+      }
+     }
+    ]
    }
   },
   "Lichen": {
@@ -315,9 +379,42 @@
     ]
    },
    "Mid": {
-    "status": "pending",
+    "status": "filed",
     "scheduledLead": "Gabriel Z.",
-    "recaps": []
+    "recaps": [
+     {
+      "submittedBy": "Gabriel Z.",
+      "submittedAt": "2026-12-12T19:13:31",
+      "late": false,
+      "shiftFromSchedule": false,
+      "flags": [
+       {
+        "kind": "good",
+        "text": "Sid hopped on ready to slay! She flexed wherever she was needed through out the day!"
+       },
+       {
+        "kind": "bad",
+        "text": "Hazard reported: The iPad charger on pit broke but we grabbed a spare from the back! Also we might need to check out the back freezer seems to be leaking from the middle of the faceplate, I don’t know if we lost the gasket on it or something!"
+       },
+       {
+        "kind": "good",
+        "text": "Overall a smooth shift today! Nothing crazy happened and everyone was in a good mood!"
+       }
+      ],
+      "answers": {
+       "Staffing": "Well staffed! It was PERFECT!",
+       "Line times / leaderboard": "Our times were pretty good today! We were up in the top 3 most of the day!",
+       "Times throughout shift": "Liv!!",
+       "Best team player / wear more hats": "Sid hopped on ready to slay! She flexed wherever she was needed through out the day!",
+       "Tardy / early out": "No one was late! And no one went home early",
+       "Safety hazards": "The iPad charger on pit broke but we grabbed a spare from the back! Also we might need to check out the back freezer seems to be leaking from the middle of the faceplate, I don’t know if we lost the gasket on it or something!",
+       "Additional comments": "Overall a smooth shift today! Nothing crazy happened and everyone was in a good mood!",
+       "Closing checklist": "not the night lead",
+       "Closing: Verifone WiFi": "N/A // Not on the night shift",
+       "Did anything expire today? If so, what and how much? (food,milk,other) Please fill out this - Food Waste Log if nothing went bad, let us know :)": "We lost 5 cartons of ice cream mix, one was noteably expired on the 6th but the others were just from yesterday"
+      }
+     }
+    ]
    },
    "Close": {
     "status": "filed",
@@ -402,12 +499,46 @@
     ]
    },
    "Mid": {
-    "status": "pending",
+    "status": "filed",
     "scheduledLead": "Maddie O.",
-    "recaps": []
+    "recaps": [
+     {
+      "submittedBy": "Maddie O.",
+      "submittedAt": "2026-12-12T18:10:53",
+      "late": false,
+      "shiftFromSchedule": false,
+      "flags": [
+       {
+        "kind": "good",
+        "text": "Nico was great! Just seeing stuff to do without being asked and great culture could totally see him as a lead! Unfortunately I had to ask cooper to put his phone away on shift, coached him to relent to put car numbers in, and has to constantly be asking him to help out while others on shift were getting things done and staying productive."
+       },
+       {
+        "kind": "bad",
+        "text": "Tardy/early-out note: I sent VI, LV, Niki, and Cooper home early we were really slow"
+       },
+       {
+        "kind": "good",
+        "text": "Low on blueberry muffins! We needed 7 for slack and I couldn’t find any. Also couldn’t find more Christmas straws"
+       }
+      ],
+      "answers": {
+       "Staffing": "Overstaffed (trying to find things to do, sent people home)",
+       "Line times / leaderboard": "Middle of the pack we had a good amount of ready on arrivals though and were cranking out walk up’s ",
+       "Best team player / wear more hats": "Nico was great! Just seeing stuff to do without being asked and great culture could totally see him as a lead! Unfortunately I had to ask cooper to put his phone away on shift, coached him to relent to put car numbers in, and has to constantly be asking him to help out while others on shift were getting things done and staying productive. ",
+       "Tardy / early out": "I sent VI, LV, Niki, and Cooper home early we were really slow ",
+       "Xbro / non-negotiables": "NA",
+       "Safety hazards": "Na",
+       "Additional comments": "Low on blueberry muffins! We needed 7 for slack and I couldn’t find any. Also couldn’t find more Christmas straws",
+       "Fridge seals cleaned": "Done!",
+       "Closing: Verifone WiFi": "Not the night SL",
+       "Closing: food inventory texted to managers": "Na",
+       "Closing: safe/tills/iPads/doors checklist": "not the night SL"
+      }
+     }
+    ]
    },
    "Close": {
-    "status": "pending",
+    "status": "missing",
     "scheduledLead": "Jacob M.",
     "recaps": []
    }
@@ -447,14 +578,36 @@
     ]
    },
    "Mid": {
-    "status": "pending",
+    "status": "missing",
     "scheduledLead": "Cameron H.",
     "recaps": []
    },
    "Close": {
-    "status": "pending",
+    "status": "filed",
     "scheduledLead": "Madison W.",
-    "recaps": []
+    "recaps": [
+     {
+      "submittedBy": "Madison W.",
+      "submittedAt": "2026-12-12T23:20:43",
+      "late": false,
+      "shiftFromSchedule": false,
+      "flags": [
+       {
+        "kind": "good",
+        "text": "vita helped a lot tonight!"
+       }
+      ],
+      "answers": {
+       "Staffing": "Perfect (sometimes struggling, sometimes ahead - evened out)",
+       "Line times / leaderboard": "4, i will say the only reason im not putting u restarted is because we weren’t actually dying but i feel like it would have been really helpful to have another body even until 7. we had at least 5-8 cars in line consistently until about 7:30. of course we were able to catch up on closing stuff but it just would have been nice to have 3 people. (but i do understand the staffing and hours needing to be preserved) ",
+       "Best team player / wear more hats": "vita helped a lot tonight! ",
+       "Tardy / early out": "nope! ",
+       "Safety hazards": "nope! ",
+       "Xbro / non-negotiables": "n/a",
+       "Closing: Verifone WiFi": "Yes"
+      }
+     }
+    ]
    }
   },
   "OV": {
@@ -567,9 +720,32 @@
     ]
    },
    "Close": {
-    "status": "pending",
+    "status": "filed",
     "scheduledLead": "Aria W.",
-    "recaps": []
+    "recaps": [
+     {
+      "submittedBy": "Aria",
+      "submittedAt": "2026-12-12T22:51:31",
+      "late": false,
+      "shiftFromSchedule": false,
+      "flags": [
+       {
+        "kind": "good",
+        "text": "Inessa did great!"
+       }
+      ],
+      "answers": {
+       "staffing": "Good staffing but rushes kept us on our toes",
+       "teamPlayer": "Inessa did great!",
+       "tardy": "No",
+       "foodInventory": "No / In progress",
+       "safety": "No",
+       "xbro": "NA",
+       "closingVerifone": "Yes",
+       "Food prepperrrrrr; did you fill out out the food inventory sheet?": "no chef, N/A"
+      }
+     }
+    ]
    }
   },
   "Winding": {
@@ -639,9 +815,41 @@
     ]
    },
    "Close": {
-    "status": "pending",
+    "status": "filed",
     "scheduledLead": "Emma O.",
-    "recaps": []
+    "recaps": [
+     {
+      "submittedBy": "Emma O.",
+      "submittedAt": "2026-12-12T23:04:08",
+      "late": false,
+      "shiftFromSchedule": false,
+      "flags": [
+       {
+        "kind": "good",
+        "text": "Savan did great today."
+       },
+       {
+        "kind": "bad",
+        "text": "Hazard reported: The cleaning head is missing the metal piece that holds the actual solid head in."
+       },
+       {
+        "kind": "bad",
+        "text": "Coaching on closing ice bin. And topping off drinks."
+       }
+      ],
+      "answers": {
+       "Staffing": "Perfect (sometimes struggling, sometimes ahead - evened out)",
+       "Line times / leaderboard": "Low on boards. line times were 1-2min ",
+       "Team player / needed to step up": "Savan did great today.",
+       "Tardy / early out": "No ",
+       "Safety hazards": "The cleaning head is missing the metal piece that holds the actual solid head in. ",
+       "Xbro / non-negotiables": "Coaching on closing ice bin. And topping off drinks. ",
+       "Closing: Verifone WiFi": "Yes",
+       "Expired product": "No ",
+       "*NOV COMP* Did anyone lose any lives? Who had the most drinks ready when the car got to the window?": "Savan lost a life. And it would be me"
+      }
+     }
+    ]
    }
   }
  }
