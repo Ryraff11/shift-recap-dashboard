@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T18:06:51-08:00",
+ "generatedAt": "2026-12-14T00:07:04-08:00",
  "windowDays": 7,
  "shops": [
   "Antelope",
@@ -18,6 +18,164 @@
   "Close"
  ],
  "days": [
+  {
+   "date": "2026-12-14",
+   "shops": {
+    "Antelope": {
+     "Open": {
+      "status": "pending",
+      "scheduledLead": "Igor M.",
+      "recaps": []
+     },
+     "Mid": {
+      "status": "pending",
+      "scheduledLead": "Darius W.",
+      "recaps": []
+     },
+     "Close": {
+      "status": "pending",
+      "scheduledLead": "Ariana V.",
+      "recaps": []
+     }
+    },
+    "Fair Oaks": {
+     "Open": {
+      "status": "pending",
+      "scheduledLead": "Graci H.",
+      "recaps": []
+     },
+     "Mid": {
+      "status": "pending",
+      "scheduledLead": "Julia M.",
+      "recaps": []
+     },
+     "Close": {
+      "status": "pending",
+      "scheduledLead": "Katelyn L.",
+      "recaps": []
+     }
+    },
+    "Auburn": {
+     "Open": {
+      "status": "pending",
+      "scheduledLead": "Andi R.",
+      "recaps": []
+     },
+     "Mid": {
+      "status": "pending",
+      "scheduledLead": "Ashlee S.",
+      "recaps": []
+     },
+     "Close": {
+      "status": "pending",
+      "scheduledLead": "Greta G.",
+      "recaps": []
+     }
+    },
+    "Mad": {
+     "Open": {
+      "status": "pending",
+      "scheduledLead": "Zackary O.",
+      "recaps": []
+     },
+     "Mid": {
+      "status": "pending",
+      "scheduledLead": "Diego A.",
+      "recaps": []
+     },
+     "Close": {
+      "status": "pending",
+      "scheduledLead": "Taylor M.",
+      "recaps": []
+     }
+    },
+    "Lichen": {
+     "Open": {
+      "status": "pending",
+      "scheduledLead": "Kaylee R.",
+      "recaps": []
+     },
+     "Mid": {
+      "status": "pending",
+      "scheduledLead": "Madysun C.",
+      "recaps": []
+     },
+     "Close": {
+      "status": "pending",
+      "scheduledLead": "Andrew T.",
+      "recaps": []
+     }
+    },
+    "Fireside": {
+     "Open": {
+      "status": "pending",
+      "scheduledLead": "Isabella O.",
+      "recaps": []
+     },
+     "Mid": {
+      "status": "pending",
+      "scheduledLead": "Cory B.",
+      "recaps": []
+     },
+     "Close": {
+      "status": "pending",
+      "scheduledLead": "Madison F.",
+      "recaps": []
+     }
+    },
+    "Manz": {
+     "Open": {
+      "status": "pending",
+      "scheduledLead": "Cameron H.",
+      "recaps": []
+     },
+     "Mid": {
+      "status": "pending",
+      "scheduledLead": "Emily Y.",
+      "recaps": []
+     },
+     "Close": {
+      "status": "pending",
+      "scheduledLead": "Kylie H.",
+      "recaps": []
+     }
+    },
+    "OV": {
+     "Open": {
+      "status": "pending",
+      "scheduledLead": "Myah N.",
+      "recaps": []
+     },
+     "Mid": {
+      "status": "pending",
+      "scheduledLead": "Heidi J.",
+      "recaps": []
+     },
+     "Close": {
+      "status": "pending",
+      "scheduledLead": "Will M.",
+      "recaps": []
+     }
+    },
+    "Winding": {
+     "Open": {
+      "status": "pending",
+      "scheduledLead": "Emma O.",
+      "recaps": []
+     },
+     "Mid": {
+      "status": "pending",
+      "scheduledLead": "Alexander C.",
+      "recaps": []
+     },
+     "Close": {
+      "status": "pending",
+      "scheduledLead": "Moriah A.",
+      "recaps": []
+     }
+    }
+   }
+  },
   {
    "date": "2026-12-13",
    "shops": {
@@ -63,9 +221,39 @@
       ]
      },
      "Close": {
-      "status": "pending",
+      "status": "filed",
       "scheduledLead": "Daniel G.",
-      "recaps": []
+      "recaps": [
+       {
+        "submittedBy": "Daniel",
+        "submittedAt": "2026-12-13T23:17:38",
+        "late": false,
+        "shiftFromSchedule": false,
+        "flags": [
+         {
+          "kind": "good",
+          "text": "dima was the goat completing everything asked of him and teaching alexis how to clean a freeze"
+         },
+         {
+          "kind": "good",
+          "text": "great shift, window times were a little longer but that’s just because antonija is obviously still learning and improving in speed"
+         }
+        ],
+        "answers": {
+         "Staffing": "Perfect (sometimes struggling, sometimes ahead - evened out)",
+         "Line times / leaderboard": "top of the board",
+         "Team player / needed to step up": "dima was the goat completing everything asked of him and teaching alexis how to clean a freeze",
+         "Tardy / early out": "n/a",
+         "Food inventory sheet": "Yes",
+         "Safety hazards": "n/a",
+         "Xbro / non-negotiables": "n/a",
+         "Additional comments": "great shift, window times were a little longer but that’s just because antonija is obviously still learning and improving in speed",
+         "Closing: Verifone WiFi": "Yes",
+         "Closing checklist": "Cash Pull (Done after bank run by bags/bank person and at 6pm by mid SL), Split Tips, Chore Completed, Check in with next Shift Lead (Low on product, how is the crew, how are the vibes, etc), Was parking lot trash picked up?",
+         "Food prepper, did you fill out the food inventory sheet?": "Yes Chef!"
+        }
+       }
+      ]
      }
     },
     "Fair Oaks": {
@@ -132,7 +320,7 @@
       ]
      },
      "Close": {
-      "status": "pending",
+      "status": "missing",
       "scheduledLead": "Laura C.",
       "recaps": []
      }
@@ -171,12 +359,45 @@
       ]
      },
      "Mid": {
-      "status": "pending",
+      "status": "filed",
       "scheduledLead": "Grace H.",
-      "recaps": []
+      "recaps": [
+       {
+        "submittedBy": "Grace",
+        "submittedAt": "2026-12-13T18:08:46",
+        "late": false,
+        "shiftFromSchedule": false,
+        "flags": [
+         {
+          "kind": "bad",
+          "text": "Shift reported understaffed."
+         },
+         {
+          "kind": "good",
+          "text": "Marylena and Nolan were my rockstars, they both killed it on bar and stayed calm throughout the big rushes. So proud of Mary, she’s getting so good in bar!"
+         },
+         {
+          "kind": "good",
+          "text": "Na"
+         }
+        ],
+        "answers": {
+         "Staffing": "Understaffed! Def could've used an xtra body or more!",
+         "Line times / leaderboard": "We were on the top beginning of our shift but after two we were down a body and struggled the rest of the shift. It was busy majority of shift and we were just pushi by to get the line out 24/7",
+         "Safety hazards": "Na",
+         "Xbro / non-negotiables": "When we were fully staffed till 2 it flowed super well! Having a full bar is actually amazing. It takes some of the weight off me and I’m able to xbro and get our times down faster",
+         "Closing: Verifone WiFi": "Not the night SL",
+         "Tardy / early-out": "Na",
+         "Expired milk check": "DONE! It all looked good!",
+         "Additional comments": "Na",
+         "Best team player / wear more hats": "Marylena and Nolan were my rockstars, they both killed it on bar and stayed calm throughout the big rushes. So proud of Mary, she’s getting so good in bar!",
+         "Culture competition": "Na"
+        }
+       }
+      ]
      },
      "Close": {
-      "status": "pending",
+      "status": "missing",
       "scheduledLead": "Greta G.",
       "recaps": []
      }
@@ -265,9 +486,33 @@
       ]
      },
      "Close": {
-      "status": "pending",
+      "status": "filed",
       "scheduledLead": "Diego A.",
-      "recaps": []
+      "recaps": [
+       {
+        "submittedBy": "Diego A.",
+        "submittedAt": "2026-12-13T23:56:10",
+        "late": false,
+        "shiftFromSchedule": false,
+        "flags": [
+         {
+          "kind": "good",
+          "text": "Gavin rocked it super helpful and a great sport during a very busy shift"
+         }
+        ],
+        "answers": {
+         "Staffing": "​​Perfect (sometimes struggling, sometimes ahead - evened out)",
+         "Line times / leaderboard": "Top of the board ",
+         "Best team player / wear more hats": "Gavin rocked it super helpful and a great sport during a very busy shift ",
+         "Tardy / early out": "No ",
+         "Safety hazards": "No ",
+         "Xbro non-negotiables struggle": "No ",
+         "Shift chore completed": "Yes ",
+         "Closing: Verifone WiFi": "Yes",
+         "Closing: bakery item inventory": "Yes"
+        }
+       }
+      ]
      }
     },
     "Lichen": {
@@ -304,19 +549,52 @@
       ]
      },
      "Mid": {
-      "status": "pending",
+      "status": "filed",
       "scheduledLead": "Ash A.",
-      "recaps": []
+      "recaps": [
+       {
+        "submittedBy": "Ash A.",
+        "submittedAt": "2026-12-13T18:59:10",
+        "late": false,
+        "shiftFromSchedule": false,
+        "flags": [
+         {
+          "kind": "good",
+          "text": "noelle! she is not holding me hostage as i type this i swear"
+         },
+         {
+          "kind": "bad",
+          "text": "Tardy/early-out note: i sent courtney home early and let noelle clean her freezer early, i sent liv home at 12:45 instead of having her take a 30 and stay till 1"
+         },
+         {
+          "kind": "good",
+          "text": "pretty chill mid! not super crazy rushes but waves that kept us consistent"
+         }
+        ],
+        "answers": {
+         "Staffing": "Good staffing but rushes kept us on our toes!",
+         "Line times / leaderboard": "times: 1:05 // leaderboard: 4th-6th",
+         "Times throughout shift": "tessa :)",
+         "Best team player / wear more hats": "noelle! she is not holding me hostage as i type this i swear",
+         "Tardy / early out": "i sent courtney home early and let noelle clean her freezer early, i sent liv home at 12:45 instead of having her take a 30 and stay till 1",
+         "Safety hazards": "nothing :)",
+         "Additional comments": "pretty chill mid! not super crazy rushes but waves that kept us consistent ",
+         "Closing checklist": "not the night lead",
+         "Closing: Verifone WiFi": "N/A // Not on the night shift",
+         "Did anything expire today? If so, what and how much? (food,milk,other) Please fill out this - Food Waste Log if nothing went bad, let us know :)": "nothing"
+        }
+       }
+      ]
      },
      "Close": {
-      "status": "pending",
+      "status": "missing",
       "scheduledLead": "Gabriel Z.",
       "recaps": []
      }
     },
     "Fireside": {
      "Open": {
-      "status": "late",
+      "status": "filed",
       "scheduledLead": "Isabella O.",
       "recaps": [
        {
@@ -359,18 +637,12 @@
          "Closing: safe/tills/iPads/doors checklist": "not the night SL",
          "Did anything expire today? If so, what and how much? (food,milk,other) Please fill out this - Food Waste Log": "nope!"
         }
-       }
-      ]
-     },
-     "Mid": {
-      "status": "filed",
-      "scheduledLead": "Jacob M.",
-      "recaps": [
+       },
        {
         "submittedBy": "Jacob M.",
         "submittedAt": "2026-12-13T08:51:04",
         "late": false,
-        "shiftFromSchedule": true,
+        "shiftFromSchedule": false,
         "flags": [
          {
           "kind": "good",
@@ -400,8 +672,50 @@
        }
       ]
      },
+     "Mid": {
+      "status": "late",
+      "scheduledLead": "Jacob M.",
+      "recaps": [
+       {
+        "submittedBy": "Jacob M.",
+        "submittedAt": "2026-12-13T18:40:59",
+        "late": true,
+        "shiftFromSchedule": false,
+        "flags": [
+         {
+          "kind": "good",
+          "text": "Maaliyah and Vi were both suuuuupper helpful on shift today both held it in running/drink making/gsd duties"
+         },
+         {
+          "kind": "bad",
+          "text": "xbruh was good no coaching no struggles"
+         },
+         {
+          "kind": "good",
+          "text": "when doing slack today we were out of coffee cake and blueberry muffins so i couldn’t defrost any"
+         },
+         {
+          "kind": "bad",
+          "text": "Recap submitted late — arrived 6:40 PM, after the 18:15 grace-period cutoff for Mid."
+         }
+        ],
+        "answers": {
+         "Staffing": "Good staffing but rushes kept us on our toes!",
+         "Line times / leaderboard": "average time was 1:38 average place 8th",
+         "Best team player / wear more hats": "Maaliyah and Vi were both suuuuupper helpful on shift today both held it in running/drink making/gsd duties",
+         "Tardy / early out": "nope n nope ",
+         "Xbro / non-negotiables": "xbruh was good no coaching no struggles ",
+         "Safety hazards": "nope",
+         "Additional comments": "when doing slack today we were out of coffee cake and blueberry muffins so i couldn’t defrost any ",
+         "Fridge seals cleaned": "Done!",
+         "Closing: Verifone WiFi": "Not the night SL",
+         "Closing: safe/tills/iPads/doors checklist": "not the night SL"
+        }
+       }
+      ]
+     },
      "Close": {
-      "status": "pending",
+      "status": "missing",
       "scheduledLead": "Cory B.",
       "recaps": []
      }
@@ -508,7 +822,7 @@
       ]
      },
      "Close": {
-      "status": "pending",
+      "status": "missing",
       "scheduledLead": "Amari M.",
       "recaps": []
      }
@@ -577,13 +891,76 @@
          "closingVerifone": "N/A ; Not closing shift lead",
          "Food prepperrrrrr; did you fill out out the food inventory sheet?": "Yes CHEFFFFF!"
         }
+       },
+       {
+        "submittedBy": "Aria",
+        "submittedAt": "2026-12-13T18:20:26",
+        "late": true,
+        "shiftFromSchedule": false,
+        "flags": [
+         {
+          "kind": "good",
+          "text": "Zeya and Heidi did great today"
+         },
+         {
+          "kind": "good",
+          "text": "We only have about four packs of chocolate cake pops left"
+         },
+         {
+          "kind": "bad",
+          "text": "Recap submitted late — arrived 6:20 PM, after the 18:15 grace-period cutoff for Mid."
+         }
+        ],
+        "answers": {
+         "staffing": "Perfect (sometimes struggling, sometimes ahead- evened out",
+         "teamPlayer": "Zeya and Heidi did great today",
+         "tardy": "No",
+         "foodInventory": "Yes",
+         "safety": "No ",
+         "xbro": "It went great today, no problems",
+         "comments": "We only have about four packs of chocolate cake pops left",
+         "closingVerifone": "N/A ; Not closing shift lead",
+         "Food prepperrrrrr; did you fill out out the food inventory sheet?": "Yes CHEFFFFF!"
+        }
        }
       ]
      },
      "Close": {
-      "status": "pending",
+      "status": "filed",
       "scheduledLead": "Sophia W.",
-      "recaps": []
+      "recaps": [
+       {
+        "submittedBy": "Warr.",
+        "submittedAt": "2026-12-13T23:19:32",
+        "late": false,
+        "shiftFromSchedule": false,
+        "flags": [
+         {
+          "kind": "bad",
+          "text": "Shift reported understaffed."
+         },
+         {
+          "kind": "good",
+          "text": "kelli"
+         },
+         {
+          "kind": "good",
+          "text": "it was so busy. we just clicked out at 11:20"
+         }
+        ],
+        "answers": {
+         "staffing": "Understaffed (we were struggling most of the shift)",
+         "teamPlayer": "kelli",
+         "tardy": "no",
+         "foodInventory": "Yes",
+         "safety": "no",
+         "xbro": "no",
+         "comments": "it was so busy. we just clicked out at 11:20",
+         "closingVerifone": "Yes",
+         "Food prepperrrrrr; did you fill out out the food inventory sheet?": "Yes CHEFFFFF!"
+        }
+       }
+      ]
      }
     },
     "Winding": {
@@ -617,12 +994,44 @@
       ]
      },
      "Mid": {
-      "status": "pending",
+      "status": "late",
       "scheduledLead": "Alexander C.",
-      "recaps": []
+      "recaps": [
+       {
+        "submittedBy": "Alexander C.",
+        "submittedAt": "2026-12-13T19:14:48",
+        "late": true,
+        "shiftFromSchedule": true,
+        "flags": [
+         {
+          "kind": "bad",
+          "text": "Shift reported understaffed."
+         },
+         {
+          "kind": "good",
+          "text": "Paris really impressed me with how well she handled the rush of order aheads, walk ups, and drive when it was just her and I. Ella also was a big help when she came and it really helped our times for the rest of the shift.🙏"
+         },
+         {
+          "kind": "bad",
+          "text": "Recap submitted late — arrived 7:14 PM, after the 18:15 grace-period cutoff for Mid (shift set from the Deputy schedule)."
+         }
+        ],
+        "answers": {
+         "Staffing": "Understaffed (we were struggling most of the shift)",
+         "Line times / leaderboard": "The Line times were a little on the longer side especially since we had only two people on for some time. When Ella got here it was much better. I believe we were on the lower end of the boards.",
+         "Team player / needed to step up": "Paris really impressed me with how well she handled the rush of order aheads, walk ups, and drive when it was just her and I. Ella also was a big help when she came and it really helped our times for the rest of the shift.🙏",
+         "Tardy / early out": "No.",
+         "Safety hazards": "No.",
+         "Xbro / non-negotiables": "N/A",
+         "Closing: Verifone WiFi": "N/A // Not on the night shift",
+         "Expired product": "No.",
+         "*NOV COMP* Did anyone lose any lives? Who had the most drinks ready when the car got to the window?": "No one lost any lives."
+        }
+       }
+      ]
      },
      "Close": {
-      "status": "pending",
+      "status": "missing",
       "scheduledLead": "Moriah A.",
       "recaps": []
      }
@@ -5239,670 +5648,6 @@
         }
        }
       ]
-     }
-    }
-   }
-  },
-  {
-   "date": "2026-12-07",
-   "shops": {
-    "Antelope": {
-     "Open": {
-      "status": "missing",
-      "scheduledLead": "Ariana V.",
-      "recaps": []
-     },
-     "Mid": {
-      "status": "missing",
-      "scheduledLead": "Daniel G.",
-      "recaps": []
-     },
-     "Close": {
-      "status": "missing",
-      "scheduledLead": "Sidney B.",
-      "recaps": []
-     }
-    },
-    "Fair Oaks": {
-     "Open": {
-      "status": "filed",
-      "scheduledLead": "Graci H.",
-      "recaps": [
-       {
-        "submittedBy": "Graci",
-        "submittedAt": "2026-12-07T11:18:59",
-        "late": false,
-        "shiftFromSchedule": false,
-        "flags": [
-         {
-          "kind": "good",
-          "text": "I was honestly disappointed with everyone on shift today except Dillon. Laci gets very distracted and it takes her a very long time to make drinks and I had to redirect her focus multiple times. Galaxy was walking away and not making drinks and leaving them for minutes on end or leaving the other person to struggle. Galaxy and Laci were fighting at one point and arguing about something and it was very awkward in the room. Jill was also just not super focusing and having a bit of an attitude. I had to say something to each of them today."
-         }
-        ],
-        "answers": {
-         "Staffing": "​​Perfect (sometimes struggling, sometimes ahead - evened out)",
-         "Line times / leaderboard": "They were pretty good. We weren’t super busy so we kept up good! ",
-         "Team player / needed to step up": "I was honestly disappointed with everyone on shift today except Dillon. Laci gets very distracted and it takes her a very long time to make drinks and I had to redirect her focus multiple times. Galaxy was walking away and not making drinks and leaving them for minutes on end or leaving the other person to struggle. Galaxy and Laci were fighting at one point and arguing about something and it was very awkward in the room. Jill was also just not super focusing and having a bit of an attitude. I had to say something to each of them today. ",
-         "Tardy / early out": "No",
-         "Food inventory sheet": "Blank",
-         "Safety hazards": "No",
-         "Did the daily chore get done on your shift today?": "Yes"
-        }
-       }
-      ]
-     },
-     "Mid": {
-      "status": "filed",
-      "scheduledLead": "Rebecca E.",
-      "recaps": [
-       {
-        "submittedBy": "Becca",
-        "submittedAt": "2026-12-07T17:18:51",
-        "late": false,
-        "shiftFromSchedule": false,
-        "flags": [
-         {
-          "kind": "good",
-          "text": "Sophia killed it today. She is so good at multitasking and ran cars so fast!"
-         },
-         {
-          "kind": "bad",
-          "text": "Tardy/early-out note: I let scarlett clean her bar a little early"
-         }
-        ],
-        "answers": {
-         "Staffing": "​​Perfect (sometimes struggling, sometimes ahead - evened out)",
-         "Line times / leaderboard": "Great!",
-         "Team player / needed to step up": "Sophia killed it today. She is so good at multitasking and ran cars so fast! ",
-         "Tardy / early out": "I let scarlett clean her bar a little early ",
-         "Food inventory sheet": "Blank",
-         "Safety hazards": "No",
-         "Did the daily chore get done on your shift today?": "Yes!"
-        }
-       }
-      ]
-     },
-     "Close": {
-      "status": "missing",
-      "scheduledLead": "Julia M.",
-      "recaps": []
-     }
-    },
-    "Auburn": {
-     "Open": {
-      "status": "filed",
-      "scheduledLead": "Greta G.",
-      "recaps": [
-       {
-        "submittedBy": "Greta G.",
-        "submittedAt": "2026-12-07T12:07:09",
-        "late": false,
-        "shiftFromSchedule": false,
-        "flags": [
-         {
-          "kind": "good",
-          "text": "Everyone killed it today,  nobody really stuck out though and everyone wore all hats"
-         },
-         {
-          "kind": "bad",
-          "text": "Hazard reported: door code don’t work"
-         }
-        ],
-        "answers": {
-         "Staffing": "Well staffed! It was PERFECT!",
-         "Line times / leaderboard": "top 3 all shift.  we were all locked in for tanya’s bday shift ",
-         "Safety hazards": "door code don’t work",
-         "Xbro / non-negotiables": "all non negotiables were met it was a really fun smooth shift.  communication was wonderful",
-         "Closing: Verifone WiFi": "Not the night SL",
-         "Expired milk check": "Needed some rearranging/stuff was off!",
-         "Best team player / wear more hats": "Everyone killed it today,  nobody really stuck out though and everyone wore all hats"
-        }
-       }
-      ]
-     },
-     "Mid": {
-      "status": "missing",
-      "scheduledLead": "Andi R.",
-      "recaps": []
-     },
-     "Close": {
-      "status": "missing",
-      "scheduledLead": "Aria W.",
-      "recaps": []
-     }
-    },
-    "Mad": {
-     "Open": {
-      "status": "late",
-      "scheduledLead": "Taylor M.",
-      "recaps": [
-       {
-        "submittedBy": "Taylor",
-        "submittedAt": "2026-12-07T12:19:41",
-        "late": true,
-        "shiftFromSchedule": false,
-        "flags": [
-         {
-          "kind": "good",
-          "text": "Dom and Alex H did great as always. Grabbing orders and multitasking. Rob complained a few times bc he was running but he did well taking orders."
-         },
-         {
-          "kind": "good",
-          "text": "I wish we could have our bathroom chore and dumpster chore back. It’s getting badd and cluttered."
-         },
-         {
-          "kind": "bad",
-          "text": "Recap submitted late — arrived 12:19 PM, after the 12:15 grace-period cutoff for Open."
-         }
-        ],
-        "answers": {
-         "Staffing": "​​Perfect (sometimes struggling, sometimes ahead - evened out)",
-         "Line times / leaderboard": "We were first all morning until 6ish and then we were steadily busy all day in the top 5. ",
-         "Best team player / wear more hats": "Dom and Alex H did great as always. Grabbing orders and multitasking. Rob complained a few times bc he was running but he did well taking orders. ",
-         "Tardy / early out": "Nope ",
-         "Morning SL: gravers feedback": "Looked good! ",
-         "Safety hazards": "Nope ",
-         "Additional comments": "I wish we could have our bathroom chore and dumpster chore back. It’s getting badd and cluttered. ",
-         "Xbro non-negotiables struggle": "Nope ",
-         "Shift chore completed": "Yes ",
-         "Closing: Verifone WiFi": "N/A // Not on the night shift",
-         "Closing: bakery item inventory": "No",
-         "Did anything expire today? If so, what and how much? (food,milk,other) Please fill out this - Food Waste Log": "4 non fat"
-        }
-       }
-      ]
-     },
-     "Mid": {
-      "status": "late",
-      "scheduledLead": "Kylie H.",
-      "recaps": [
-       {
-        "submittedBy": "Kylie",
-        "submittedAt": "2026-12-07T18:04:05",
-        "late": true,
-        "shiftFromSchedule": false,
-        "flags": [
-         {
-          "kind": "good",
-          "text": "everyone was awesome. i had malachi, dominik, & alex. they are always all hard workers & are always helping out where they can"
-         },
-         {
-          "kind": "good",
-          "text": "no"
-         },
-         {
-          "kind": "bad",
-          "text": "Recap submitted late — arrived 6:04 PM, after the 17:15 grace-period cutoff for Mid."
-         }
-        ],
-        "answers": {
-         "Staffing": "​​Perfect (sometimes struggling, sometimes ahead - evened out)",
-         "Line times / leaderboard": "pretty good. green or yellow, but more so green. we had good people on",
-         "Best team player / wear more hats": "everyone was awesome. i had malachi, dominik, & alex. they are always all hard workers & are always helping out where they can ",
-         "Tardy / early out": "no & no",
-         "Morning SL: gravers feedback": "n/a",
-         "Safety hazards": "no",
-         "Additional comments": "no",
-         "Xbro non-negotiables struggle": "no",
-         "Shift chore completed": "yes",
-         "Closing: Verifone WiFi": "Yes"
-        }
-       }
-      ]
-     },
-     "Close": {
-      "status": "missing",
-      "scheduledLead": "Lydia H.",
-      "recaps": []
-     }
-    },
-    "Lichen": {
-     "Open": {
-      "status": "filed",
-      "scheduledLead": "Ash A.",
-      "recaps": [
-       {
-        "submittedBy": "Ash A.",
-        "submittedAt": "2026-12-07T12:00:42",
-        "late": false,
-        "shiftFromSchedule": false,
-        "flags": [
-         {
-          "kind": "good",
-          "text": "Honestly the whole crew was killing it today! everyone had a really good vibe today and was super engaging with the customers, reading back orders and keeping good flow and communication"
-         },
-         {
-          "kind": "bad",
-          "text": "Tardy/early-out note: i let megan clean her freezer early :)"
-         },
-         {
-          "kind": "good",
-          "text": "nonfat expires today! but i relayed that message to mady"
-         }
-        ],
-        "answers": {
-         "Staffing": "Well staffed! It was PERFECT!",
-         "Line times / leaderboard": "times 1:20 // leaderboard: 5th",
-         "Times throughout shift": "mianne",
-         "Best team player / wear more hats": "Honestly the whole crew was killing it today! everyone had a really good vibe today and was super engaging with the customers, reading back orders and keeping good flow and communication ",
-         "Tardy / early out": "i let megan clean her freezer early :)",
-         "Safety hazards": "nothing :)",
-         "Additional comments": "nonfat expires today! but i relayed that message to mady",
-         "Closing checklist": "not the night lead",
-         "Closing: Verifone WiFi": "N/A // Not on the night shift"
-        }
-       }
-      ]
-     },
-     "Mid": {
-      "status": "filed",
-      "scheduledLead": "Madysun C.",
-      "recaps": [
-       {
-        "submittedBy": "Madysun",
-        "submittedAt": "2026-12-07T18:59:54",
-        "late": false,
-        "shiftFromSchedule": false,
-        "flags": [
-         {
-          "kind": "good",
-          "text": "joey was helpful!"
-         },
-         {
-          "kind": "good",
-          "text": "none"
-         }
-        ],
-        "answers": {
-         "Staffing": "Well staffed! It was PERFECT!",
-         "Line times / leaderboard": "we were okay, middle board",
-         "Times throughout shift": "ben lol",
-         "Best team player / wear more hats": "joey was helpful!",
-         "Tardy / early out": "nope",
-         "Safety hazards": "none",
-         "Additional comments": "none",
-         "Closing checklist": "not the night lead",
-         "Xbro non-negotiables struggle": "nope",
-         "Chef position feedback": "good",
-         "Closing: Verifone WiFi": "N/A // Not on the night shift"
-        }
-       }
-      ]
-     },
-     "Close": {
-      "status": "late",
-      "scheduledLead": "Kaylee R.",
-      "recaps": [
-       {
-        "submittedBy": "Kaylee R.",
-        "submittedAt": "2026-12-08T00:03:55",
-        "late": true,
-        "shiftFromSchedule": false,
-        "flags": [
-         {
-          "kind": "good",
-          "text": "Gianna!! Obviously she was the best helper all night"
-         },
-         {
-          "kind": "good",
-          "text": "No"
-         }
-        ],
-        "answers": {
-         "Staffing": "Well staffed! It was PERFECT!",
-         "Line times / leaderboard": "We averaged 2ish mins all night bounced all over ",
-         "Times throughout shift": "Giannaaa",
-         "Best team player / wear more hats": "Gianna!! Obviously she was the best helper all night ",
-         "Tardy / early out": "Nope and nope ",
-         "Safety hazards": "Nope",
-         "Additional comments": "No",
-         "Closing checklist": "iPads plugged in, locked, and turned off of low power mode, verifones are covered by a rag, iPad locker is locked up, all doors & windows are locked, ALL keys are locked and put away, all money is locked up in the bottom safe + text has been sent, nightly food inventory is done + text has been sent, Alarm is about to be set and turned on",
-         "Closing: Verifone WiFi": "Yes",
-         "Did anything expire today? If so, what and how much? (food,milk,other) Please fill out this - Food Waste Log if nothing went bad, let us know :)": "Nothing"
-        }
-       }
-      ]
-     }
-    },
-    "Fireside": {
-     "Open": {
-      "status": "filed",
-      "scheduledLead": "Isabella O.",
-      "recaps": [
-       {
-        "submittedBy": "Isabella O.",
-        "submittedAt": "2026-12-07T11:14:17",
-        "late": false,
-        "shiftFromSchedule": false,
-        "flags": [
-         {
-          "kind": "good",
-          "text": "Madi F. is amazing as always and jill was so great running today! she’s so speedy i didn’t have to help her grab any cars"
-         },
-         {
-          "kind": "bad",
-          "text": "Hazard reported: no safety hazards we had the ice machine guys fix our machine today so hopefully it works consistently now!"
-         },
-         {
-          "kind": "bad",
-          "text": "nobody struggled and xbro was great with madi and erica on bar"
-         },
-         {
-          "kind": "good",
-          "text": "today was a very fun chill shift! so excited for our holiday party tonight!"
-         }
-        ],
-        "answers": {
-         "Staffing": "Good staffing but rushes kept us on our toes!",
-         "Line times / leaderboard": "good! around 5 on the board and around 1 minute",
-         "Best team player / wear more hats": "Madi F. is amazing as always and jill was so great running today! she’s so speedy i didn’t have to help her grab any cars",
-         "Tardy / early out": "no one tardy but Madi F. went home a little early",
-         "Xbro / non-negotiables": "nobody struggled and xbro was great with madi and erica on bar",
-         "Safety hazards": "no safety hazards we had the ice machine guys fix our machine today so hopefully it works consistently now!",
-         "Additional comments": "today was a very fun chill shift! so excited for our holiday party tonight!",
-         "Fridge seals cleaned": "Done!",
-         "Closing: Verifone WiFi": "Not the night SL",
-         "Closing: safe/tills/iPads/doors checklist": "not the night SL",
-         "Did anything expire today? If so, what and how much? (food,milk,other) Please fill out this - Food Waste Log": "unfortunately 27 half gallons of kick me milk did expire and were thrown out"
-        }
-       }
-      ]
-     },
-     "Mid": {
-      "status": "filed",
-      "scheduledLead": "Cory B.",
-      "recaps": [
-       {
-        "submittedBy": "Cory B.",
-        "submittedAt": "2026-12-07T18:07:24",
-        "late": false,
-        "shiftFromSchedule": false,
-        "flags": [
-         {
-          "kind": "good",
-          "text": "Kay and Nico crushed it! Everybody was amazing. I didn’t feel like anybody needed to wear more hats."
-         },
-         {
-          "kind": "bad",
-          "text": "Tardy/early-out note: Nobody was tardy from the break and I didn’t send anybody home early"
-         },
-         {
-          "kind": "bad",
-          "text": "Xbro ran very well. No one struggled the nonnegotiable and there’s no coaching moment needed today."
-         },
-         {
-          "kind": "good",
-          "text": "Today shift went very smooth. Nothing additional to note today. Everything was amazing."
-         }
-        ],
-        "answers": {
-         "Staffing": "Perfect (sometimes struggling, sometimes ahead - evened out)",
-         "Line times / leaderboard": "Line times throughout the shift were really great today. We had a very experienced crew on which helped we stayed near the middle of the leaderboard.",
-         "Best team player / wear more hats": "Kay and Nico crushed it! Everybody was amazing. I didn’t feel like anybody needed to wear more hats.",
-         "Tardy / early out": "Nobody was tardy from the break and I didn’t send anybody home early",
-         "Xbro / non-negotiables": "Xbro ran very well. No one struggled the nonnegotiable and there’s no coaching moment needed today.",
-         "Safety hazards": "No safety hazard or broken equipment to note",
-         "Additional comments": "Today shift went very smooth. Nothing additional to note today. Everything was amazing.",
-         "Fridge seals cleaned": "Done!",
-         "Closing: Verifone WiFi": "Not the night SL",
-         "Closing: safe/tills/iPads/doors checklist": "not the night SL",
-         "Did anything expire today? If so, what and how much? (food,milk,other) Please fill out this - Food Waste Log": "No food or milk expired today. Yay!"
-        }
-       }
-      ]
-     },
-     "Close": {
-      "status": "missing",
-      "scheduledLead": "Elvina M.",
-      "recaps": []
-     }
-    },
-    "Manz": {
-     "Open": {
-      "status": "filed",
-      "scheduledLead": "Amari M.",
-      "recaps": [
-       {
-        "submittedBy": "Amari D.",
-        "submittedAt": "2026-12-07T10:12:42",
-        "late": false,
-        "shiftFromSchedule": false,
-        "flags": [
-         {
-          "kind": "good",
-          "text": "emily! i never really work with her since she was on a mob trip but love her!!!"
-         },
-         {
-          "kind": "bad",
-          "text": "Hazard reported: the ice machine was not producing ice so told the mangers and there is a guy working on it"
-         }
-        ],
-        "answers": {
-         "Staffing": "Perfect (sometimes struggling, sometimes ahead - evened out)",
-         "Line times / leaderboard": "good times in yellow or green ",
-         "Best team player / wear more hats": "emily! i never really work with her since she was on a mob trip but love her!!! ",
-         "Tardy / early out": "no",
-         "Safety hazards": "the ice machine was not producing ice so told the mangers and there is a guy working on it ",
-         "Xbro / non-negotiables": "no ",
-         "Closing: Verifone WiFi": "N/A // Not on the night shift"
-        }
-       }
-      ]
-     },
-     "Mid": {
-      "status": "late",
-      "scheduledLead": "Cameron H.",
-      "recaps": [
-       {
-        "submittedBy": "Cameron H.",
-        "submittedAt": "2026-12-07T18:35:29",
-        "late": true,
-        "shiftFromSchedule": false,
-        "flags": [
-         {
-          "kind": "good",
-          "text": "Alyssa S. was absolutely slaying today, always multitasking and helping out wherever she can regardless of position. Customers also love her and she does that service amazingly"
-         },
-         {
-          "kind": "good",
-          "text": "NA"
-         },
-         {
-          "kind": "bad",
-          "text": "Recap submitted late — arrived 6:35 PM, after the 18:15 grace-period cutoff for Mid (Mon/Wed/Sat schedule)."
-         }
-        ],
-        "answers": {
-         "Staffing": "Good staffing but rushes kept us on our toes!",
-         "Line times / leaderboard": "Line times were good throughout the shift, leaderboards were also good, trended towards the top, between 2nd and 5th for most of the shift,",
-         "Best team player / wear more hats": "Alyssa S. was absolutely slaying today, always multitasking and helping out wherever she can regardless of position. Customers also love her and she does that service amazingly",
-         "Tardy / early out": "No tardies or send homes today",
-         "Safety hazards": "Nothing today ",
-         "Xbro / non-negotiables": "Xbro was good, just helping out where im able, hopping on bar, window, setting up drinks etc. very good time",
-         "Additional comments": "NA",
-         "Closing: Verifone WiFi": "N/A // Not on the night shift",
-         "*MID & NIGHT SL ONLY* text managers the number of food & bakery items thawing in the fridge, and ready to go for tomorrow! Do this for each type of bakery & food item!": "done! just texted you guys!"
-        }
-       }
-      ]
-     },
-     "Close": {
-      "status": "filed",
-      "scheduledLead": "Desi S.",
-      "recaps": [
-       {
-        "submittedBy": "Desiree S.",
-        "submittedAt": "2026-12-07T23:08:25",
-        "late": false,
-        "shiftFromSchedule": false,
-        "flags": [
-         {
-          "kind": "good",
-          "text": "best team player was liv"
-         }
-        ],
-        "answers": {
-         "Staffing": "Perfect (sometimes struggling, sometimes ahead - evened out)",
-         "Line times / leaderboard": "lines were small but consistent, we couldn’t get away from the dang cars! ",
-         "Best team player / wear more hats": "best team player was liv",
-         "Tardy / early out": "no and no",
-         "Safety hazards": "no",
-         "Xbro / non-negotiables": "xbro was #notused since it was only 2 ppl",
-         "Closing: Verifone WiFi": "Yes",
-         "Did anything expire today? If so, what and how much? (food,milk,other) Please fill out this - Food Waste Log": "yes 6 non fat ☹️ and i logged it"
-        }
-       }
-      ]
-     }
-    },
-    "OV": {
-     "Open": {
-      "status": "late",
-      "scheduledLead": "Heidi J.",
-      "recaps": [
-       {
-        "submittedBy": "Heidi",
-        "submittedAt": "2026-12-07T12:07:21",
-        "late": true,
-        "shiftFromSchedule": false,
-        "flags": [
-         {
-          "kind": "good",
-          "text": "Lexi"
-         },
-         {
-          "kind": "bad",
-          "text": "Went good! Bit of a slower day, no coaching needed today"
-         },
-         {
-          "kind": "good",
-          "text": "Clock in iPad was left out last night along with both card readers being dead and completely full trash cart"
-         },
-         {
-          "kind": "bad",
-          "text": "Recap submitted late — arrived 12:07 PM, after the 12:00 grace-period cutoff for Open."
-         }
-        ],
-        "answers": {
-         "staffing": "Perfect (sometimes struggling, sometimes ahead- evened out",
-         "teamPlayer": "Lexi",
-         "tardy": "No",
-         "foodInventory": "No / In progress",
-         "safety": "No",
-         "xbro": "Went good! Bit of a slower day, no coaching needed today",
-         "comments": "Clock in iPad was left out last night along with both card readers being dead and completely full trash cart",
-         "closingVerifone": "N/A ; Not closing shift lead",
-         "Food prepperrrrrr; did you fill out out the food inventory sheet?": "no chef, N/A",
-         "Did anything expire today? If so, what and how much? (food,milk,other) Please fill out this - Food Waste Log": "Nonfat expires tn, wrote note on fridge\n2 coffee cakes\n1 cookie dough cake pop\n2 blueberry muffins"
-        }
-       }
-      ]
-     },
-     "Mid": {
-      "status": "filed",
-      "scheduledLead": "Sophia W.",
-      "recaps": [
-       {
-        "submittedBy": "Warr.",
-        "submittedAt": "2026-12-07T17:33:21",
-        "late": false,
-        "shiftFromSchedule": false,
-        "flags": [
-         {
-          "kind": "good",
-          "text": "leyla was the best"
-         },
-         {
-          "kind": "good",
-          "text": "no"
-         }
-        ],
-        "answers": {
-         "staffing": "Perfect (sometimes struggling, sometimes ahead- evened out",
-         "teamPlayer": "leyla was the best ",
-         "tardy": "no",
-         "foodInventory": "Yes",
-         "safety": "no",
-         "xbro": "n/a",
-         "comments": "no",
-         "closingVerifone": "N/A ; Not closing shift lead",
-         "Food prepperrrrrr; did you fill out out the food inventory sheet?": "Yes CHEFFFFF!",
-         "Did anything expire today? If so, what and how much? (food,milk,other) Please fill out this - Food Waste Log": "2 nonfat will expire tonight"
-        }
-       }
-      ]
-     },
-     "Close": {
-      "status": "filed",
-      "scheduledLead": "Isa V.",
-      "recaps": [
-       {
-        "submittedBy": "Isabelle",
-        "submittedAt": "2026-12-07T23:12:40",
-        "late": false,
-        "shiftFromSchedule": false,
-        "flags": [
-         {
-          "kind": "good",
-          "text": "Ms kennedy! Such a good person to close with and was super on top of everything for closing chores!"
-         }
-        ],
-        "answers": {
-         "staffing": "Perfect (sometimes struggling, sometimes ahead- evened out",
-         "teamPlayer": "Ms kennedy! Such a good person to close with and was super on top of everything for closing chores! ",
-         "tardy": "Na",
-         "foodInventory": "No / In progress",
-         "safety": "Na",
-         "xbro": "Na",
-         "closingVerifone": "Yes",
-         "Food prepperrrrrr; did you fill out out the food inventory sheet?": "no chef, N/A",
-         "Did anything expire today? If so, what and how much? (food,milk,other) Please fill out this - Food Waste Log": "Yes 6 cartons of nonfat"
-        }
-       }
-      ]
-     }
-    },
-    "Winding": {
-     "Open": {
-      "status": "filed",
-      "scheduledLead": "Sophia D.",
-      "recaps": [
-       {
-        "submittedBy": "Sophia D.",
-        "submittedAt": "2026-12-07T11:21:55",
-        "late": false,
-        "shiftFromSchedule": false,
-        "flags": [
-         {
-          "kind": "good",
-          "text": "Kale did great! She had a great attitude, brought amazing vibes and overall just did great today!"
-         },
-         {
-          "kind": "bad",
-          "text": "Tardy/early-out note: paris was late"
-         }
-        ],
-        "answers": {
-         "Staffing": "Perfect (sometimes struggling, sometimes ahead - evened out)",
-         "Line times / leaderboard": "they were solid! we stayed in the middle of the board most of the time ",
-         "Team player / needed to step up": "Kale did great! She had a great attitude, brought amazing vibes and overall just did great today!",
-         "Tardy / early out": "paris was late ",
-         "Xbro / non-negotiables": "not enough bodies for x bro but everyone do good ",
-         "Closing: Verifone WiFi": "N/A // Not on the night shift",
-         "*NOV COMP* Did anyone lose any lives? Who had the most drinks ready when the car got to the window?": "no lives lost, paris got the most drinks out"
-        }
-       }
-      ]
-     },
-     "Mid": {
-      "status": "missing",
-      "scheduledLead": "Katelyn L.",
-      "recaps": []
-     },
-     "Close": {
-      "status": "missing",
-      "scheduledLead": "Aryana A.",
-      "recaps": []
      }
     }
    }
