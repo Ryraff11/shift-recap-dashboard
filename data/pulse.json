@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T04:16:46-08:00",
+ "generatedAt": "2026-12-15T12:07:01-08:00",
  "windowDays": 7,
  "shops": [
   "Antelope",
@@ -23,7 +23,7 @@
    "shops": {
     "Antelope": {
      "Open": {
-      "status": "pending",
+      "status": "missing",
       "scheduledLead": "Lauryn S.",
       "recaps": []
      },
@@ -91,9 +91,37 @@
     },
     "Lichen": {
      "Open": {
-      "status": "pending",
+      "status": "filed",
       "scheduledLead": "Patricia G.",
-      "recaps": []
+      "recaps": [
+       {
+        "submittedBy": "Patricia G.",
+        "submittedAt": "2026-12-15T12:01:39",
+        "late": false,
+        "shiftFromSchedule": false,
+        "flags": [
+         {
+          "kind": "good",
+          "text": "mady!! \nshe’s been under the weather and was outside running working so very hard and i really appreciated that bc i know it can be hard too when you don’t feel well"
+         },
+         {
+          "kind": "good",
+          "text": "no"
+         }
+        ],
+        "answers": {
+         "Staffing": "Well staffed! It was PERFECT!",
+         "Line times / leaderboard": "times stayed in the :55-1:12 range most the shift this morning \nstayed in the 2-4 range too",
+         "Best team player / wear more hats": "mady!! \nshe’s been under the weather and was outside running working so very hard and i really appreciated that bc i know it can be hard too when you don’t feel well ",
+         "Tardy / early out": "nada and nada",
+         "Safety hazards": "no",
+         "Additional comments": "no",
+         "Closing checklist": "not the night lead",
+         "Closing: Verifone WiFi": "N/A // Not on the night shift",
+         "Did anything expire today? If so, what and how much? (food,milk,other) Please fill out this - Food Waste Log if nothing went bad, let us know :)": "nada"
+        }
+       }
+      ]
      },
      "Mid": {
       "status": "pending",
@@ -108,7 +136,7 @@
     },
     "Fireside": {
      "Open": {
-      "status": "pending",
+      "status": "missing",
       "scheduledLead": "Jacob M.",
       "recaps": []
      },
