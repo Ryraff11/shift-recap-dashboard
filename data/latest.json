@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T00:07:09-08:00",
+ "generatedAt": "2026-12-16T04:16:39-08:00",
  "windowDays": 60,
  "shops": [
   "Antelope",
@@ -361,9 +361,36 @@
       ]
      },
      "Close": {
-      "status": "missing",
+      "status": "late",
       "scheduledLead": "Ashlee S.",
-      "recaps": []
+      "recaps": [
+       {
+        "submittedBy": "Ashlee s.",
+        "submittedAt": "2026-12-16T00:50:45",
+        "late": true,
+        "shiftFromSchedule": false,
+        "flags": [
+         {
+          "kind": "good",
+          "text": "Sky and Nolan both were rockstars tonight! They were busting out drinks and just flowing really well!"
+         },
+         {
+          "kind": "bad",
+          "text": "Recap submitted late — arrived 12:50 AM, after the 00:20 grace-period cutoff for Close."
+         }
+        ],
+        "answers": {
+         "Staffing": "Well staffed! It was PERFECT!",
+         "Line times / leaderboard": "They were chill tonight but were a bit slower! But kept it around 2:00 and under! ",
+         "Safety hazards": "None today!",
+         "Xbro / non-negotiables": "It was pretty good for the most part! I was able to get a lot done not with just us being on the slower side but cause my other two bodies were such a big help holding it down! Was overall a good close!",
+         "Closing: Verifone WiFi": "Yes",
+         "Tardy / early-out": "No one was late! Did let pauly leave early cause she finished her maintenance early!",
+         "Expired milk check": "DONE! It all looked good!",
+         "Best team player / wear more hats": "Sky and Nolan both were rockstars tonight! They were busting out drinks and just flowing really well!"
+        }
+       }
+      ]
      }
     },
     "Mad": {
@@ -436,9 +463,37 @@
       ]
      },
      "Close": {
-      "status": "missing",
+      "status": "late",
       "scheduledLead": "Zackary O.",
-      "recaps": []
+      "recaps": [
+       {
+        "submittedBy": "Zack",
+        "submittedAt": "2026-12-16T00:10:55",
+        "late": true,
+        "shiftFromSchedule": false,
+        "flags": [
+         {
+          "kind": "good",
+          "text": "Jewel was top dog doing the littlest stings to help out"
+         },
+         {
+          "kind": "bad",
+          "text": "Hazard reported: Blender was rattling"
+         }
+        ],
+        "answers": {
+         "Staffing": "​​Perfect (sometimes struggling, sometimes ahead - evened out)",
+         "Line times / leaderboard": "Good, top of boards",
+         "Best team player / wear more hats": "Jewel was top dog doing the littlest stings to help out",
+         "Tardy / early out": "No",
+         "Safety hazards": "Blender was rattling ",
+         "Xbro non-negotiables struggle": "No",
+         "Shift chore completed": "Yes",
+         "Closing: Verifone WiFi": "Yes",
+         "Closing: bakery item inventory": "Yes"
+        }
+       }
+      ]
      }
     },
     "Lichen": {
@@ -510,9 +565,48 @@
       ]
      },
      "Close": {
-      "status": "missing",
+      "status": "late",
       "scheduledLead": "Ben B.",
-      "recaps": []
+      "recaps": [
+       {
+        "submittedBy": "Benjamin B.",
+        "submittedAt": "2026-12-16T00:13:08",
+        "late": true,
+        "shiftFromSchedule": false,
+        "flags": [
+         {
+          "kind": "good",
+          "text": "Best team player was Tina. She got out most of the drinks while I did most of the closing chores."
+         },
+         {
+          "kind": "bad",
+          "text": "Tardy/early-out note: Nobody was tardy or sent home early."
+         },
+         {
+          "kind": "bad",
+          "text": "Xbro went great. No one struggled today."
+         },
+         {
+          "kind": "good",
+          "text": "N/A"
+         }
+        ],
+        "answers": {
+         "Staffing": "Well staffed! It was PERFECT!",
+         "Line times / leaderboard": "Line times stayed around 2 minutes. We were 6th in the leaderboards ",
+         "Times throughout shift": "Tina rocked it on window today. ",
+         "Best team player / wear more hats": "Best team player was Tina. She got out most of the drinks while I did most of the closing chores. ",
+         "Tardy / early out": "Nobody was tardy or sent home early.",
+         "Safety hazards": "No hazards or concerns. ",
+         "Additional comments": "N/A",
+         "Closing checklist": "iPads plugged in, locked, and turned off of low power mode, verifones are covered by a rag, iPad locker is locked up, all doors & windows are locked, ALL keys are locked and put away, all money is locked up in the bottom safe + text has been sent, nightly food inventory is done + text has been sent, Alarm is about to be set and turned on",
+         "Xbro non-negotiables struggle": "Xbro went great. No one struggled today.",
+         "Chef position feedback": "Chef position went great. Nothing hindering flows ",
+         "Closing: Verifone WiFi": "Yes",
+         "Did anything expire today? If so, what and how much? (food,milk,other) Please fill out this - Food Waste Log if nothing went bad, let us know :)": "Nothing went bad today."
+        }
+       }
+      ]
      }
     },
     "Fireside": {
