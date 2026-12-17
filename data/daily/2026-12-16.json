@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T12:07:49-08:00",
+ "generatedAt": "2026-12-16T18:07:24-08:00",
  "date": "2026-12-16",
  "shops": {
   "Antelope": {
@@ -54,12 +54,12 @@
   },
   "Fair Oaks": {
    "Open": {
-    "status": "pending",
+    "status": "missing",
     "scheduledLead": "Julia M.",
     "recaps": []
    },
    "Mid": {
-    "status": "pending",
+    "status": "missing",
     "scheduledLead": "Cassandra G.",
     "recaps": []
    },
@@ -71,9 +71,46 @@
   },
   "Auburn": {
    "Open": {
-    "status": "pending",
+    "status": "filed",
     "scheduledLead": "Grace H.",
-    "recaps": []
+    "recaps": [
+     {
+      "submittedBy": "Grace",
+      "submittedAt": "2026-12-16T12:07:35",
+      "late": false,
+      "shiftFromSchedule": false,
+      "flags": [
+       {
+        "kind": "good",
+        "text": "Our cover from Mad Zack was awesome! He killed it and went above and beyond taking care of the customers whenever was needed."
+       },
+       {
+        "kind": "bad",
+        "text": "Tardy/early-out note: Kaelei was 3 minutes late, she ran into construction"
+       },
+       {
+        "kind": "bad",
+        "text": "Overall pretty solid, coached Lucy on reading back orders and numbering cars"
+       },
+       {
+        "kind": "good",
+        "text": "Na"
+       }
+      ],
+      "answers": {
+       "Staffing": "Well staffed! It was PERFECT!",
+       "Line times / leaderboard": "Pretty solid throughout the shift. Finished on the top from 11-12",
+       "Safety hazards": "Na",
+       "Xbro / non-negotiables": "Overall pretty solid, coached Lucy on reading back orders and numbering cars ",
+       "Closing: Verifone WiFi": "Not the night SL",
+       "Tardy / early-out": "Kaelei was 3 minutes late, she ran into construction",
+       "Expired milk check": "DONE! It all looked good!",
+       "Additional comments": "Na",
+       "Best team player / wear more hats": "Our cover from Mad Zack was awesome! He killed it and went above and beyond taking care of the customers whenever was needed.",
+       "Culture competition": "Na"
+      }
+     }
+    ]
    },
    "Mid": {
     "status": "pending",
@@ -88,14 +125,49 @@
   },
   "Mad": {
    "Open": {
-    "status": "pending",
+    "status": "missing",
     "scheduledLead": "Kylie H.",
     "recaps": []
    },
    "Mid": {
-    "status": "pending",
+    "status": "filed",
     "scheduledLead": "Taylor M.",
-    "recaps": []
+    "recaps": [
+     {
+      "submittedBy": "Taylor",
+      "submittedAt": "2026-12-16T17:09:47",
+      "late": false,
+      "shiftFromSchedule": false,
+      "flags": [
+       {
+        "kind": "good",
+        "text": "Everyone did great and put in the work! Dominik helped a lot getting the shop ready."
+       },
+       {
+        "kind": "bad",
+        "text": "Tardy/early-out note: I sent Julia and Katelan home early"
+       },
+       {
+        "kind": "good",
+        "text": "Around 4 ish we kept making the same drinks. So I was confused bc we were all claiming and labeling. So I realized that when the runners were putting drinks in and saving the order, people inside were claiming then when the discount button was applied it would unclaim and ppl kept double making. So I told them to keep checking the screen and communicating what they are making. After that it was all good."
+       }
+      ],
+      "answers": {
+       "Staffing": "​​Perfect (sometimes struggling, sometimes ahead - evened out)",
+       "Line times / leaderboard": "We were top 3 for a while! Drinks were going out smoothly! ",
+       "Best team player / wear more hats": "Everyone did great and put in the work! Dominik helped a lot getting the shop ready. ",
+       "Tardy / early out": "I sent Julia and Katelan home early ",
+       "Morning SL: gravers feedback": "N/a ",
+       "Safety hazards": "None ",
+       "Additional comments": "Around 4 ish we kept making the same drinks. So I was confused bc we were all claiming and labeling. So I realized that when the runners were putting drinks in and saving the order, people inside were claiming then when the discount button was applied it would unclaim and ppl kept double making. So I told them to keep checking the screen and communicating what they are making. After that it was all good. ",
+       "Xbro non-negotiables struggle": "Nope ",
+       "Shift chore completed": "Yes ",
+       "Closing: Verifone WiFi": "N/A // Not on the night shift",
+       "Closing: bakery item inventory": "No",
+       "Did anything expire today? If so, what and how much? (food,milk,other) Please fill out this - Food Waste Log": "3 Protein milks and logged"
+      }
+     }
+    ]
    },
    "Close": {
     "status": "pending",
@@ -142,9 +214,48 @@
     ]
    },
    "Mid": {
-    "status": "pending",
+    "status": "filed",
     "scheduledLead": "Kaylee R.",
-    "recaps": []
+    "recaps": [
+     {
+      "submittedBy": "Kaylee R.",
+      "submittedAt": "2026-12-16T17:01:42",
+      "late": false,
+      "shiftFromSchedule": false,
+      "flags": [
+       {
+        "kind": "good",
+        "text": "Mavi and Noelle carried the shift today with their need to be movin and groovin, they were always doing 3 things at once"
+       },
+       {
+        "kind": "bad",
+        "text": "Tardy/early-out note: Nobody tardy, Noelle went home early I went home early and Landen went home early"
+       },
+       {
+        "kind": "bad",
+        "text": "Xbro was good everyone was very talkative"
+       },
+       {
+        "kind": "good",
+        "text": "Nope"
+       }
+      ],
+      "answers": {
+       "Staffing": "Overstaffed (trying to find things to do, sent people home)",
+       "Line times / leaderboard": "We averaged 45 seconds- 1 min and 5 seconds, kinda bounced all over because of fill a tray",
+       "Times throughout shift": "Noelle",
+       "Best team player / wear more hats": "Mavi and Noelle carried the shift today with their need to be movin and groovin, they were always doing 3 things at once ",
+       "Tardy / early out": "Nobody tardy, Noelle went home early I went home early and Landen went home early ",
+       "Safety hazards": "Nope",
+       "Additional comments": "Nope",
+       "Closing checklist": "not the night lead",
+       "Xbro non-negotiables struggle": "Xbro was good everyone was very talkative ",
+       "Chef position feedback": "Chef was good not very busy ",
+       "Closing: Verifone WiFi": "N/A // Not on the night shift",
+       "Did anything expire today? If so, what and how much? (food,milk,other) Please fill out this - Food Waste Log if nothing went bad, let us know :)": "Nothing expired but I think the mid shift lead yesterday messed up the food count because we have wayy too many of a couple items"
+      }
+     }
+    ]
    },
    "Close": {
     "status": "pending",
@@ -352,9 +463,36 @@
     ]
    },
    "Mid": {
-    "status": "pending",
+    "status": "filed",
     "scheduledLead": "Myah N.",
-    "recaps": []
+    "recaps": [
+     {
+      "submittedBy": "Myah",
+      "submittedAt": "2026-12-16T18:04:07",
+      "late": false,
+      "shiftFromSchedule": false,
+      "flags": [
+       {
+        "kind": "good",
+        "text": "sophia! she was super fast on bar and killed it running the cars before our fill a tray started! no one needed to wear more hats we had a pretty vetted crew today so it was very smooth"
+       },
+       {
+        "kind": "bad",
+        "text": "xbro was really good during fill a tray!! there was a lot of blinking machines throughout the hours but it went smooth and i was able to pull product for a lot of the drinks! no coaching moments"
+       }
+      ],
+      "answers": {
+       "staffing": "Good staffing but rushes kept us on our toes",
+       "teamPlayer": "sophia! she was super fast on bar and killed it running the cars before our fill a tray started! no one needed to wear more hats we had a pretty vetted crew today so it was very smooth ",
+       "tardy": "no!",
+       "foodInventory": "Yes",
+       "safety": "no!",
+       "xbro": "xbro was really good during fill a tray!! there was a lot of blinking machines throughout the hours but it went smooth and i was able to pull product for a lot of the drinks! no coaching moments",
+       "closingVerifone": "N/A ; Not closing shift lead",
+       "Food prepperrrrrr; did you fill out out the food inventory sheet?": "Yes CHEFFFFF!"
+      }
+     }
+    ]
    },
    "Close": {
     "status": "pending",
