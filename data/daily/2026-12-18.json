@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-18T04:17:17-08:00",
+ "generatedAt": "2026-12-18T12:07:41-08:00",
  "date": "2026-12-18",
  "shops": {
   "Antelope": {
    "Open": {
-    "status": "pending",
+    "status": "missing",
     "scheduledLead": "Isabelle M.",
     "recaps": []
    },
@@ -55,9 +55,32 @@
   },
   "Mad": {
    "Open": {
-    "status": "pending",
+    "status": "filed",
     "scheduledLead": "Diego A.",
-    "recaps": []
+    "recaps": [
+     {
+      "submittedBy": "Diego A.",
+      "submittedAt": "2026-12-18T11:59:09",
+      "late": false,
+      "shiftFromSchedule": false,
+      "flags": [
+       {
+        "kind": "good",
+        "text": "Tyler was amazing. Great worker and great to open with"
+       }
+      ],
+      "answers": {
+       "Staffing": "Good staffing but rushes kept us on our toes!",
+       "Line times / leaderboard": "Great ",
+       "Best team player / wear more hats": "Tyler was amazing. Great worker and great to open with ",
+       "Tardy / early out": "No ",
+       "Safety hazards": "No ",
+       "Xbro non-negotiables struggle": "No ",
+       "Shift chore completed": "No ",
+       "Closing: Verifone WiFi": "N/A // Not on the night shift"
+      }
+     }
+    ]
    },
    "Mid": {
     "status": "pending",
@@ -72,9 +95,52 @@
   },
   "Lichen": {
    "Open": {
-    "status": "pending",
+    "status": "filed",
     "scheduledLead": "Kaylee R.",
-    "recaps": []
+    "recaps": [
+     {
+      "submittedBy": "Kaylee R.",
+      "submittedAt": "2026-12-18T11:40:53",
+      "late": false,
+      "shiftFromSchedule": false,
+      "flags": [
+       {
+        "kind": "good",
+        "text": "Megan was so so helpful today, she swapped w Dylan so we had a strong body on bar and still came inside to help gsd or see what her bars needed"
+       },
+       {
+        "kind": "bad",
+        "text": "Tardy/early-out note: Nobody tardy, Megan went home early and I went home when I got done w my bank run"
+       },
+       {
+        "kind": "bad",
+        "text": "Xbro was alright, I had to ask twice for everyone to start responding to me because it was making my job harder, everyone got with the memo except Courtney, I think I got maybe 2 heards from her all shift"
+       },
+       {
+        "kind": "bad",
+        "text": "Hazard reported: Naur"
+       },
+       {
+        "kind": "good",
+        "text": "Nope"
+       }
+      ],
+      "answers": {
+       "Staffing": "Well staffed! It was PERFECT!",
+       "Line times / leaderboard": "We averaged 40 seconds- 1 1/2 min we bounced all over but stayed in top half",
+       "Times throughout shift": "Dylan!",
+       "Best team player / wear more hats": "Megan was so so helpful today, she swapped w Dylan so we had a strong body on bar and still came inside to help gsd or see what her bars needed",
+       "Tardy / early out": "Nobody tardy, Megan went home early and I went home when I got done w my bank run",
+       "Safety hazards": "Naur",
+       "Additional comments": "Nope",
+       "Closing checklist": "not the night lead",
+       "Xbro non-negotiables struggle": "Xbro was alright, I had to ask twice for everyone to start responding to me because it was making my job harder, everyone got with the memo except Courtney, I think I got maybe 2 heards from her all shift ",
+       "Chef position feedback": "Chef was actually infuriating today can’t lie, it seemed like 1 out of every 7 cars was adding at least 1 food item on at window we were basically using the ovens all shift ",
+       "Closing: Verifone WiFi": "N/A // Not on the night shift",
+       "Did anything expire today? If so, what and how much? (food,milk,other) Please fill out this - Food Waste Log if nothing went bad, let us know :)": "Nothin"
+      }
+     }
+    ]
    },
    "Mid": {
     "status": "pending",
@@ -89,7 +155,7 @@
   },
   "Fireside": {
    "Open": {
-    "status": "pending",
+    "status": "missing",
     "scheduledLead": "Elvina M.",
     "recaps": []
    },
@@ -106,9 +172,36 @@
   },
   "Manz": {
    "Open": {
-    "status": "pending",
+    "status": "filed",
     "scheduledLead": "Emily Y.",
-    "recaps": []
+    "recaps": [
+     {
+      "submittedBy": "Emily Y.",
+      "submittedAt": "2026-12-18T10:29:29",
+      "late": false,
+      "shiftFromSchedule": false,
+      "flags": [
+       {
+        "kind": "good",
+        "text": "AJ!"
+       },
+       {
+        "kind": "good",
+        "text": "No"
+       }
+      ],
+      "answers": {
+       "Staffing": "Good staffing but rushes kept us on our toes!",
+       "Line times / leaderboard": "Solid line times, we definitely could’ve used another body but we stayed under a minute mostly toward the top of the board ",
+       "Best team player / wear more hats": "AJ! ",
+       "Tardy / early out": "No",
+       "Safety hazards": "No",
+       "Xbro / non-negotiables": "Everything went great ",
+       "Additional comments": "No",
+       "Closing: Verifone WiFi": "N/A // Not on the night shift"
+      }
+     }
+    ]
    },
    "Mid": {
     "status": "pending",
@@ -140,9 +233,36 @@
   },
   "Winding": {
    "Open": {
-    "status": "pending",
+    "status": "filed",
     "scheduledLead": "Emma O.",
-    "recaps": []
+    "recaps": [
+     {
+      "submittedBy": "Emma O.",
+      "submittedAt": "2026-12-18T11:18:17",
+      "late": false,
+      "shiftFromSchedule": false,
+      "flags": [
+       {
+        "kind": "good",
+        "text": "Savaya! Always locked in and focused. I can see her confidence growing working on bar."
+       },
+       {
+        "kind": "bad",
+        "text": "Xbro went well, I coached Saveya on topping her drinks off, and speed. Also on how to make a blended chai. \nSavan on his ice bin lid, cleanliness, and speed."
+       }
+      ],
+      "answers": {
+       "Staffing": "Good staffing but rushes kept us on our toes!",
+       "Line times / leaderboard": "Longer line times than ideal. Lower on boards, definitely a consistent busier morning ",
+       "Team player / needed to step up": "Savaya! Always locked in and focused. I can see her confidence growing working on bar. ",
+       "Tardy / early out": "No ",
+       "Safety hazards": "No",
+       "Xbro / non-negotiables": "Xbro went well, I coached Saveya on topping her drinks off, and speed. Also on how to make a blended chai. \nSavan on his ice bin lid, cleanliness, and speed.",
+       "Closing: Verifone WiFi": "N/A // Not on the night shift",
+       "Expired product": "No "
+      }
+     }
+    ]
    },
    "Mid": {
     "status": "pending",
