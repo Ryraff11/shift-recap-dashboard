@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T12:06:51-08:00",
+ "generatedAt": "2026-12-20T18:09:45-08:00",
  "windowDays": 60,
  "shops": [
   "Antelope",
@@ -40,14 +40,40 @@
     },
     "Fair Oaks": {
      "Open": {
-      "status": "pending",
+      "status": "missing",
       "scheduledLead": "Julia M.",
       "recaps": []
      },
      "Mid": {
-      "status": "pending",
+      "status": "filed",
       "scheduledLead": "Graci H.",
-      "recaps": []
+      "recaps": [
+       {
+        "submittedBy": "Graci",
+        "submittedAt": "2026-12-20T16:53:12",
+        "late": false,
+        "shiftFromSchedule": false,
+        "flags": [
+         {
+          "kind": "bad",
+          "text": "Shift reported understaffed."
+         },
+         {
+          "kind": "good",
+          "text": "Maxwell was super helpful today and I know he wasn’t feeling the best so that was super great"
+         }
+        ],
+        "answers": {
+         "Staffing": "Understaffed (we were struggling most of the shift)",
+         "Line times / leaderboard": "Not great! We were understaffed so we were struggling!! Shoutout to Nikol for coming by and getting more people in here to help! ",
+         "Team player / needed to step up": "Maxwell was super helpful today and I know he wasn’t feeling the best so that was super great ",
+         "Tardy / early out": "No",
+         "Food inventory sheet": "Blank",
+         "Safety hazards": "No",
+         "Did the daily chore get done on your shift today?": "Yes"
+        }
+       }
+      ]
      },
      "Close": {
       "status": "pending",
@@ -57,7 +83,7 @@
     },
     "Auburn": {
      "Open": {
-      "status": "pending",
+      "status": "missing",
       "scheduledLead": "Grace H.",
       "recaps": []
      },
@@ -74,14 +100,45 @@
     },
     "Mad": {
      "Open": {
-      "status": "pending",
+      "status": "missing",
       "scheduledLead": "Zackary O.",
       "recaps": []
      },
      "Mid": {
-      "status": "pending",
+      "status": "filed",
       "scheduledLead": "Taylor M.",
-      "recaps": []
+      "recaps": [
+       {
+        "submittedBy": "Taylor",
+        "submittedAt": "2026-12-20T17:12:24",
+        "late": false,
+        "shiftFromSchedule": false,
+        "flags": [
+         {
+          "kind": "good",
+          "text": "Everyone did great today! Dom was great taking orders. Chase did great on pit."
+         },
+         {
+          "kind": "good",
+          "text": "Helllaaa gift cards today \nAlso there’s chocolate milk in the fridge that’s all leaky. The seals aren’t broken just when the people drop it off they aren’t careful and it gets everywhere so it smells gross."
+         }
+        ],
+        "answers": {
+         "Staffing": "​​Perfect (sometimes struggling, sometimes ahead - evened out)",
+         "Line times / leaderboard": "We were top 3 all day and around 4 we dropped a little with our times. We had a cover and some drinks were on the wrong side and handed out wrong but it got better after I explained more to them",
+         "Best team player / wear more hats": "Everyone did great today! Dom was great taking orders. Chase did great on pit. ",
+         "Tardy / early out": "No tardies. I sent Chase home early. ",
+         "Morning SL: gravers feedback": "Na",
+         "Safety hazards": "Nope ",
+         "Additional comments": "Helllaaa gift cards today \nAlso there’s chocolate milk in the fridge that’s all leaky. The seals aren’t broken just when the people drop it off they aren’t careful and it gets everywhere so it smells gross. ",
+         "Xbro non-negotiables struggle": "Nope ",
+         "Shift chore completed": "Yes ",
+         "Closing: Verifone WiFi": "N/A // Not on the night shift",
+         "Closing: bakery item inventory": "No",
+         "Did anything expire today? If so, what and how much? (food,milk,other) Please fill out this - Food Waste Log": "None"
+        }
+       }
+      ]
      },
      "Close": {
       "status": "pending",
@@ -293,14 +350,67 @@
     },
     "Winding": {
      "Open": {
-      "status": "pending",
+      "status": "filed",
       "scheduledLead": "Alexander C.",
-      "recaps": []
+      "recaps": [
+       {
+        "submittedBy": "Alexander C.",
+        "submittedAt": "2026-12-20T12:08:12",
+        "late": false,
+        "shiftFromSchedule": false,
+        "flags": [
+         {
+          "kind": "bad",
+          "text": "Shift reported understaffed."
+         },
+         {
+          "kind": "good",
+          "text": "Katelyn was very good with helping out with drink making and morning chores. The only thing that we struggled with today was Khamari order taking and not always reading back the drinks cars were getting. I was finding myself having to remake drinks at the window a few times or having to clarify the types of drinks he was putting through.  Also I tried to let him be on bar but it immediately got super messy so I had to have him take orders instead."
+         },
+         {
+          "kind": "bad",
+          "text": "The line times were pretty brutal today. Mostly because of how short staffed we were relative to the amount of cars and order aheads"
+         }
+        ],
+        "answers": {
+         "Staffing": "Understaffed (we were struggling most of the shift)",
+         "Line times / leaderboard": "The line times were pretty brutal today. Mostly because of how short staffed we were relative to the amount of cars and order aheads ",
+         "Team player / needed to step up": "Katelyn was very good with helping out with drink making and morning chores. The only thing that we struggled with today was Khamari order taking and not always reading back the drinks cars were getting. I was finding myself having to remake drinks at the window a few times or having to clarify the types of drinks he was putting through.  Also I tried to let him be on bar but it immediately got super messy so I had to have him take orders instead. ",
+         "Tardy / early out": "No.",
+         "Safety hazards": "No.",
+         "Xbro / non-negotiables": "Xbro was pretty good. No one had any problems but I was mostly on bar since it was just 3 of us for most of the busy parts of the shift.",
+         "Closing: Verifone WiFi": "N/A // Not on the night shift",
+         "Expired product": "No."
+        }
+       }
+      ]
      },
      "Mid": {
-      "status": "pending",
+      "status": "filed",
       "scheduledLead": "Palina D.",
-      "recaps": []
+      "recaps": [
+       {
+        "submittedBy": "Pauly",
+        "submittedAt": "2026-12-20T18:01:30",
+        "late": false,
+        "shiftFromSchedule": false,
+        "flags": [
+         {
+          "kind": "good",
+          "text": "mo! my goat so fast on bar \n\nalex! i came onto shift to do stock and things were crazy in here, he said it was pretty busy for just the 3 of them but he seemed to be running the shift really well. i hopped on for a sec to help"
+         }
+        ],
+        "answers": {
+         "Staffing": "Good staffing but rushes kept us on our toes!",
+         "Line times / leaderboard": "they were good!!! genuinely at 4 was sooo busy and it was just mo & i but we hit flow state with running/coming back inside combo and it was perfect! another body would’ve def helped for that hour, we were the busiest store the first half by a a lot of cars! ",
+         "Team player / needed to step up": "mo! my goat so fast on bar \n\nalex! i came onto shift to do stock and things were crazy in here, he said it was pretty busy for just the 3 of them but he seemed to be running the shift really well. i hopped on for a sec to help ",
+         "Tardy / early out": "no! simone left early not feeling well :(",
+         "Xbro / non-negotiables": "n/a",
+         "Closing: Verifone WiFi": "N/A // Not on the night shift",
+         "Expired product": "no!"
+        }
+       }
+      ]
      },
      "Close": {
       "status": "pending",
