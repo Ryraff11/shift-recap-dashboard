@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T00:06:55-08:00",
+ "generatedAt": "2026-12-21T04:16:37-08:00",
  "date": "2026-12-20",
  "shops": {
   "Antelope": {
@@ -107,9 +107,40 @@
     "recaps": []
    },
    "Close": {
-    "status": "missing",
+    "status": "late",
     "scheduledLead": "Greta G.",
-    "recaps": []
+    "recaps": [
+     {
+      "submittedBy": "Greta G.",
+      "submittedAt": "2026-12-21T00:20:17",
+      "late": true,
+      "shiftFromSchedule": false,
+      "flags": [
+       {
+        "kind": "good",
+        "text": "Jill was a killer today so happy to close with her"
+       },
+       {
+        "kind": "bad",
+        "text": "Tardy/early-out note: X"
+       },
+       {
+        "kind": "bad",
+        "text": "Hazard reported: the parking lot water boys harassed jill and i around closing time after i refused them service,  but it was just them sitting outside ringing the bell/ yelling at us in the drive through and they eventually left."
+       }
+      ],
+      "answers": {
+       "Staffing": "Well staffed! It was PERFECT!",
+       "Line times / leaderboard": "top 3 mos the shift it was honestly a very chill night other than the first hour/ two",
+       "Safety hazards": "the parking lot water boys harassed jill and i around closing time after i refused them service,  but it was just them sitting outside ringing the bell/ yelling at us in the drive through and they eventually left.",
+       "Xbro / non-negotiables": "X",
+       "Closing: Verifone WiFi": "Yes",
+       "Tardy / early-out": "X",
+       "Expired milk check": "DONE! It all looked good!",
+       "Best team player / wear more hats": "Jill was a killer today so happy to close with her"
+      }
+     }
+    ]
    }
   },
   "Mad": {
