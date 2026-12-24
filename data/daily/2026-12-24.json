@@ -1,12 +1,50 @@
 {
- "generatedAt": "2026-12-24T04:16:42-08:00",
+ "generatedAt": "2026-12-24T12:07:05-08:00",
  "date": "2026-12-24",
  "shops": {
   "Antelope": {
    "Open": {
-    "status": "pending",
+    "status": "filed",
     "scheduledLead": "Darius W.",
-    "recaps": []
+    "recaps": [
+     {
+      "submittedBy": "Darius",
+      "submittedAt": "2026-12-24T11:27:45",
+      "late": false,
+      "shiftFromSchedule": false,
+      "flags": [
+       {
+        "kind": "bad",
+        "text": "Shift reported understaffed."
+       },
+       {
+        "kind": "good",
+        "text": "Everyone came in and was pulling their weight as much as they could today!"
+       },
+       {
+        "kind": "bad",
+        "text": "Expert didn’t really happen until about 9 o clock when we got more people on! Definitely a really really busy day and could’ve used a couple more bodies in the morning once we hit 10 and the rest of the crew hopped on we were perfectly staffed!"
+       },
+       {
+        "kind": "good",
+        "text": "What a busy Christmas E.! Merry Christmas everyone I hope if you’re reading this that you have a lovely holiday except for you, Raff… I hope you have a freaking phenomenal holiday 🫶🏼😏"
+       }
+      ],
+      "answers": {
+       "Staffing": "Understaffed (we were struggling most of the shift)",
+       "Line times / leaderboard": "I have no idea tbh ",
+       "Team player / needed to step up": "Everyone came in and was pulling their weight as much as they could today!",
+       "Tardy / early out": "No tardy",
+       "Food inventory sheet": "Blank",
+       "Safety hazards": "Nope",
+       "Xbro / non-negotiables": "Expert didn’t really happen until about 9 o clock when we got more people on! Definitely a really really busy day and could’ve used a couple more bodies in the morning once we hit 10 and the rest of the crew hopped on we were perfectly staffed!",
+       "Additional comments": "What a busy Christmas E.! Merry Christmas everyone I hope if you’re reading this that you have a lovely holiday except for you, Raff… I hope you have a freaking phenomenal holiday 🫶🏼😏 ",
+       "Closing: Verifone WiFi": "N/A ; Not closing shift lead",
+       "Closing checklist": "Cash Pull (Done after bank run by bags/bank person and at 6pm by mid SL), Split Tips, Chore Completed, Check in with next Shift Lead (Low on product, how is the crew, how are the vibes, etc), Was parking lot trash picked up?",
+       "Did anything expire today? If so, what and how much? (food,milk,other) Please fill out this - Food Waste Log": "No"
+      }
+     }
+    ]
    },
    "Mid": {
     "status": "pending",
@@ -55,9 +93,32 @@
   },
   "Mad": {
    "Open": {
-    "status": "pending",
+    "status": "filed",
     "scheduledLead": "Diego A.",
-    "recaps": []
+    "recaps": [
+     {
+      "submittedBy": "Diego A.",
+      "submittedAt": "2026-12-24T09:49:13",
+      "late": false,
+      "shiftFromSchedule": false,
+      "flags": [
+       {
+        "kind": "good",
+        "text": "Dom was a great team player"
+       }
+      ],
+      "answers": {
+       "Staffing": "​​Perfect (sometimes struggling, sometimes ahead - evened out)",
+       "Line times / leaderboard": "Average ",
+       "Best team player / wear more hats": "Dom was a great team player ",
+       "Tardy / early out": "No ",
+       "Safety hazards": "No ",
+       "Xbro non-negotiables struggle": "No ",
+       "Shift chore completed": "No ",
+       "Closing: Verifone WiFi": "N/A // Not on the night shift"
+      }
+     }
+    ]
    },
    "Mid": {
     "status": "pending",
@@ -89,7 +150,7 @@
   },
   "Fireside": {
    "Open": {
-    "status": "pending",
+    "status": "missing",
     "scheduledLead": "Taylor R.",
     "recaps": []
    },
@@ -145,9 +206,31 @@
     "recaps": []
    },
    "Mid": {
-    "status": "pending",
+    "status": "filed",
     "scheduledLead": null,
-    "recaps": []
+    "recaps": [
+     {
+      "submittedBy": "Moriah A.",
+      "submittedAt": "2026-12-24T08:57:04",
+      "late": false,
+      "shiftFromSchedule": false,
+      "flags": [
+       {
+        "kind": "good",
+        "text": "Emma was really helpful at getting everything done and staying busy"
+       }
+      ],
+      "answers": {
+       "Staffing": "Perfect (sometimes struggling, sometimes ahead - evened out)",
+       "Line times / leaderboard": "Didn’t check line times, around 6th place ",
+       "Team player / needed to step up": "Emma was really helpful at getting everything done and staying busy",
+       "Tardy / early out": "No",
+       "Xbro / non-negotiables": "Great",
+       "Closing: Verifone WiFi": "Yes",
+       "Expired product": "2 ice cream cartons "
+      }
+     }
+    ]
    },
    "Close": {
     "status": "pending",
