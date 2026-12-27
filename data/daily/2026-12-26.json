@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T18:06:50-08:00",
+ "generatedAt": "2026-12-27T00:08:04-08:00",
  "date": "2026-12-26",
  "shops": {
   "Antelope": {
@@ -48,14 +48,48 @@
     ]
    },
    "Mid": {
-    "status": "pending",
+    "status": "missing",
     "scheduledLead": "Daniel G.",
     "recaps": []
    },
    "Close": {
-    "status": "pending",
+    "status": "filed",
     "scheduledLead": "Darius W.",
-    "recaps": []
+    "recaps": [
+     {
+      "submittedBy": "Darius",
+      "submittedAt": "2026-12-26T23:14:18",
+      "late": false,
+      "shiftFromSchedule": false,
+      "flags": [
+       {
+        "kind": "good",
+        "text": "Everyone did great, Lily was the GOAT"
+       },
+       {
+        "kind": "bad",
+        "text": "Tardy/early-out note: Maybe Zach??"
+       },
+       {
+        "kind": "good",
+        "text": "Great close!"
+       }
+      ],
+      "answers": {
+       "Staffing": "Good staffing but rushes kept us on our toes!",
+       "Line times / leaderboard": "1st place!! ",
+       "Team player / needed to step up": "Everyone did great, Lily was the GOAT",
+       "Tardy / early out": "Maybe Zach??",
+       "Food inventory sheet": "Blank",
+       "Safety hazards": "Nor ",
+       "Xbro / non-negotiables": "X bro was great today, had enough staffing to support the rushes ",
+       "Additional comments": "Great close! ",
+       "Closing: Verifone WiFi": "N/A ; Not closing shift lead",
+       "Closing checklist": "Cash Pull (Done after bank run by bags/bank person and at 6pm by mid SL), Split Tips, Chore Completed, Check in with next Shift Lead (Low on product, how is the crew, how are the vibes, etc), Was parking lot trash picked up?",
+       "Did anything expire today? If so, what and how much? (food,milk,other) Please fill out this - Food Waste Log": "None!!"
+      }
+     }
+    ]
    }
   },
   "Fair Oaks": {
@@ -133,7 +167,7 @@
     ]
    },
    "Close": {
-    "status": "pending",
+    "status": "missing",
     "scheduledLead": "Joel L.",
     "recaps": []
    }
@@ -223,7 +257,7 @@
     ]
    },
    "Close": {
-    "status": "pending",
+    "status": "missing",
     "scheduledLead": "Andi R.",
     "recaps": []
    }
@@ -300,7 +334,7 @@
     ]
    },
    "Close": {
-    "status": "pending",
+    "status": "missing",
     "scheduledLead": "Diego A.",
     "recaps": []
    }
@@ -343,12 +377,48 @@
     ]
    },
    "Mid": {
-    "status": "pending",
+    "status": "late",
     "scheduledLead": "Gabriel Z.",
-    "recaps": []
+    "recaps": [
+     {
+      "submittedBy": "Gabriel Z.",
+      "submittedAt": "2026-12-26T19:58:22",
+      "late": true,
+      "shiftFromSchedule": false,
+      "flags": [
+       {
+        "kind": "bad",
+        "text": "Shift reported understaffed."
+       },
+       {
+        "kind": "good",
+        "text": "Wanna give a special shout out to Kyler for going and running during the worst of the rain! I went to ask a couple people if they’d run and they said they weren’t dressed for it."
+       },
+       {
+        "kind": "bad",
+        "text": "Honestly we did the best we could with what we had! Customers didn’t seem upset once they knew we were pretty low staffed, but I did see a couple of customers back out of line during our rush"
+       },
+       {
+        "kind": "bad",
+        "text": "Recap submitted late — arrived 7:58 PM, after the 19:15 grace-period cutoff for Mid."
+       }
+      ],
+      "answers": {
+       "Staffing": "Understaffed (we were struggling most of the shift)",
+       "Line times / leaderboard": "Honestly they were pretty good until we hit our call outs, then our times got pretty rough, but I don’t have any specific numbers",
+       "Best team player / wear more hats": "Wanna give a special shout out to Kyler for going and running during the worst of the rain! I went to ask a couple people if they’d run and they said they weren’t dressed for it.",
+       "Tardy / early out": "No one late! No one home early!",
+       "Safety hazards": "Nothing to note!",
+       "Additional comments": "Honestly we did the best we could with what we had! Customers didn’t seem upset once they knew we were pretty low staffed, but I did see a couple of customers back out of line during our rush",
+       "Closing checklist": "not the night lead",
+       "Closing: Verifone WiFi": "N/A // Not on the night shift",
+       "Did anything expire today? If so, what and how much? (food,milk,other) Please fill out this - Food Waste Log if nothing went bad, let us know :)": "Nothing went bad today!"
+      }
+     }
+    ]
    },
    "Close": {
-    "status": "pending",
+    "status": "missing",
     "scheduledLead": "Kaylee R.",
     "recaps": []
    }
@@ -360,12 +430,12 @@
     "recaps": []
    },
    "Mid": {
-    "status": "pending",
+    "status": "missing",
     "scheduledLead": "Emma O.",
     "recaps": []
    },
    "Close": {
-    "status": "pending",
+    "status": "missing",
     "scheduledLead": "Jacob M.",
     "recaps": []
    }
@@ -409,14 +479,51 @@
     ]
    },
    "Mid": {
-    "status": "pending",
+    "status": "missing",
     "scheduledLead": "Zackary O.",
     "recaps": []
    },
    "Close": {
-    "status": "pending",
+    "status": "late",
     "scheduledLead": "Cameron H.",
-    "recaps": []
+    "recaps": [
+     {
+      "submittedBy": "Cameron H.",
+      "submittedAt": "2026-12-26T23:33:12",
+      "late": true,
+      "shiftFromSchedule": false,
+      "flags": [
+       {
+        "kind": "good",
+        "text": "Desi was awesome and a slayer as usual and stayed late and held it down and helped a ton"
+       },
+       {
+        "kind": "bad",
+        "text": "Hazard reported: The drive card reader suffered some superficial damage on the screen when coming in high speed contact with the IPad once the connection with the wall mount was broken, but the reader is still fully functional. Also the walk-up IPad was struggling to hold a charge this evening, would show the Apple logo and then die immediately, even on separate chargers."
+       },
+       {
+        "kind": "good",
+        "text": "NA"
+       },
+       {
+        "kind": "bad",
+        "text": "Recap submitted late — arrived 11:33 PM, after the 23:20 grace-period cutoff for Close (Mon/Wed/Sat schedule)."
+       }
+      ],
+      "answers": {
+       "Staffing": "Perfect (sometimes struggling, sometimes ahead - evened out)",
+       "Line times / leaderboard": "Line times were good, quite busy at the start of the shift but chilled out around 8:30-9pm, in the middle on the leaderboards throughout but at a solid 2nd place from 9-10",
+       "Best team player / wear more hats": "Desi was awesome and a slayer as usual and stayed late and held it down and helped a ton",
+       "Tardy / early out": "No tardies or send homes",
+       "Safety hazards": "The drive card reader suffered some superficial damage on the screen when coming in high speed contact with the IPad once the connection with the wall mount was broken, but the reader is still fully functional. Also the walk-up IPad was struggling to hold a charge this evening, would show the Apple logo and then die immediately, even on separate chargers.",
+       "Xbro / non-negotiables": "Xbro was good mostly just windowed and took orders and chatted and helped finish up drinks ",
+       "Additional comments": "NA",
+       "Closing: Verifone WiFi": "Yes",
+       "*MID & NIGHT SL ONLY* text managers the number of food & bakery items thawing in the fridge, and ready to go for tomorrow! Do this for each type of bakery & food item!": "done! just texted you guys!",
+       "Did anything expire today? If so, what and how much? (food,milk,other) Please fill out this - Food Waste Log": "Nothing today"
+      }
+     }
+    ]
    }
   },
   "OV": {
@@ -498,9 +605,36 @@
     ]
    },
    "Close": {
-    "status": "pending",
+    "status": "filed",
     "scheduledLead": "Isa V.",
-    "recaps": []
+    "recaps": [
+     {
+      "submittedBy": "Isabelle",
+      "submittedAt": "2026-12-26T23:09:40",
+      "late": false,
+      "shiftFromSchedule": false,
+      "flags": [
+       {
+        "kind": "good",
+        "text": "John porkkkkk! Such a good closing partner 10/10 recommend."
+       },
+       {
+        "kind": "bad",
+        "text": "Tardy/early-out note: I sent matthew home 30 min early"
+       }
+      ],
+      "answers": {
+       "staffing": "Perfect (sometimes struggling, sometimes ahead- evened out",
+       "teamPlayer": "John porkkkkk! Such a good closing partner 10/10 recommend. ",
+       "tardy": "I sent matthew home 30 min early ",
+       "foodInventory": "No / In progress",
+       "safety": "Na ",
+       "xbro": "Na ",
+       "closingVerifone": "Yes",
+       "Food prepperrrrrr; did you fill out out the food inventory sheet?": "no chef, N/A"
+      }
+     }
+    ]
    }
   },
   "Winding": {
@@ -564,9 +698,31 @@
     ]
    },
    "Close": {
-    "status": "pending",
+    "status": "filed",
     "scheduledLead": "Moriah A.",
-    "recaps": []
+    "recaps": [
+     {
+      "submittedBy": "Moriah A.",
+      "submittedAt": "2026-12-26T22:48:29",
+      "late": false,
+      "shiftFromSchedule": true,
+      "flags": [
+       {
+        "kind": "good",
+        "text": "Savan was good at at finding things to help with"
+       }
+      ],
+      "answers": {
+       "Staffing": "Perfect (sometimes struggling, sometimes ahead - evened out)",
+       "Line times / leaderboard": "1:48 hour avg, 1st place ",
+       "Team player / needed to step up": "Savan was good at at finding things to help with ",
+       "Tardy / early out": "No",
+       "Xbro / non-negotiables": "Good",
+       "Closing: Verifone WiFi": "Yes",
+       "Expired product": "5 ice cream"
+      }
+     }
+    ]
    }
   }
  }
