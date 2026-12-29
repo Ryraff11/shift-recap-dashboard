@@ -772,7 +772,7 @@ function getPacificNow(){
 const days = 60; // 60-day data window powers the Late Submissions tally; the recaps day-strip below stays a fixed trailing 7 days so the grid is unchanged
 const TODAY_INDEX = days - 1;
 const TODAY_DATE = new Date(2026, 11, 28); // auto-updated by refresh_dashboard.py;
-const BUILD_STAMP = "Mon · Dec 28 · updated 12:07 PM PT"; // auto-updated by refresh_dashboard.py; // auto-updated by refresh_dashboard.py; // auto-updated by refresh_dashboard.py; // auto-updated by refresh_dashboard.py; // auto-updated by refresh_dashboard.py; // auto-updated by refresh_dashboard.py; // auto-updated by refresh_dashboard.py; // auto-updated by refresh_dashboard.py; // July 25, 2026 (updated to align with real Antelope recap data)
+const BUILD_STAMP = "Mon · Dec 28 · updated 6:06 PM PT"; // auto-updated by refresh_dashboard.py; // auto-updated by refresh_dashboard.py; // auto-updated by refresh_dashboard.py; // auto-updated by refresh_dashboard.py; // auto-updated by refresh_dashboard.py; // auto-updated by refresh_dashboard.py; // auto-updated by refresh_dashboard.py; // auto-updated by refresh_dashboard.py; // July 25, 2026 (updated to align with real Antelope recap data)
 
 function dateForIndex(i){
   const dt = new Date(TODAY_DATE);
@@ -10742,6 +10742,52 @@ const REAL_FAIROAKS_RECORDS = [
       "Did the daily chore get done on your shift today?": "Yes"
     },
     "namedMentions": []
+  },
+  {
+    "shop": "Fair Oaks",
+    "shift": "Mid",
+    "dayIndex": 59,
+    "timestamp": "12/28/2026 17:03:31",
+    "employee": "Graci",
+    "isLate": false,
+    "bestPlayer": null,
+    "needsHats": null,
+    "tardy": null,
+    "hazard": null,
+    "xbroStruggle": null,
+    "comment": "No comments, standard shift.",
+    "flags": [
+      {
+        "kind": "good",
+        "employee": null,
+        "text": "Everyone! GREAT shift"
+      },
+      {
+        "kind": "bad",
+        "employee": null,
+        "text": "Tardy/early-out note: I sent Jill home early"
+      }
+    ],
+    "fullRecap": {
+      "Staffing": "Overstaffed (trying to find things to do, sent people home)",
+      "Line times / leaderboard": "Great. We were high up on that leaderboard ",
+      "Team player / needed to step up": "Everyone! GREAT shift ",
+      "Tardy / early out": "I sent Jill home early ",
+      "Food inventory sheet": "Blank",
+      "Safety hazards": "No",
+      "Xbro / non-negotiables": "",
+      "Additional comments": "",
+      "Closing: Verifone WiFi": "",
+      "Closing checklist": "",
+      "Did the daily chore get done on your shift today?": "Yep!"
+    },
+    "namedMentions": [
+      {
+        "name": "Jill",
+        "kind": "bad",
+        "source": "I sent Jill home early"
+      }
+    ]
   }
 ]
 const REAL_AUBURN_RECORDS = [
@@ -19862,7 +19908,7 @@ const REAL_MADHOUSE_RECORDS = [
     "shift": "Close",
     "dayIndex": 1,
     "timestamp": "11/1/2026 0:18:25",
-    "employee": "Zack",
+    "employee": "Zackary",
     "isLate": true,
     "bestPlayer": null,
     "needsHats": null,
@@ -20723,7 +20769,7 @@ const REAL_MADHOUSE_RECORDS = [
     "shift": "Close",
     "dayIndex": 8,
     "timestamp": "11/8/2026 0:06:25",
-    "employee": "Zack",
+    "employee": "Zackary",
     "isLate": true,
     "bestPlayer": null,
     "needsHats": null,
@@ -21404,7 +21450,7 @@ const REAL_MADHOUSE_RECORDS = [
     "shift": "Close",
     "dayIndex": 14,
     "timestamp": "11/14/2026 0:17:43",
-    "employee": "Zack",
+    "employee": "Zackary",
     "isLate": true,
     "bestPlayer": null,
     "needsHats": null,
@@ -21555,7 +21601,7 @@ const REAL_MADHOUSE_RECORDS = [
     "shift": "Close",
     "dayIndex": 15,
     "timestamp": "11/15/2026 0:19:40",
-    "employee": "Zack",
+    "employee": "Zackary",
     "isLate": true,
     "bestPlayer": null,
     "needsHats": null,
@@ -21652,7 +21698,7 @@ const REAL_MADHOUSE_RECORDS = [
     "shift": "Mid",
     "dayIndex": 16,
     "timestamp": "11/15/2026 17:07:21",
-    "employee": "Zack",
+    "employee": "Zackary",
     "isLate": false,
     "bestPlayer": null,
     "needsHats": null,
@@ -22667,7 +22713,7 @@ const REAL_MADHOUSE_RECORDS = [
     "shift": "Close",
     "dayIndex": 23,
     "timestamp": "11/23/2026 0:07:00",
-    "employee": "Zack",
+    "employee": "Zackary",
     "isLate": true,
     "bestPlayer": null,
     "needsHats": null,
@@ -22915,7 +22961,7 @@ const REAL_MADHOUSE_RECORDS = [
     "shift": "Close",
     "dayIndex": 25,
     "timestamp": "11/25/2026 0:00:11",
-    "employee": "Zack",
+    "employee": "Zackary",
     "isLate": true,
     "bestPlayer": null,
     "needsHats": null,
@@ -24692,7 +24738,7 @@ const REAL_MADHOUSE_RECORDS = [
     "shift": "Close",
     "dayIndex": 41,
     "timestamp": "12/11/2026 0:04:10",
-    "employee": "Zack",
+    "employee": "Zackary",
     "isLate": true,
     "bestPlayer": null,
     "needsHats": null,
@@ -24907,7 +24953,7 @@ const REAL_MADHOUSE_RECORDS = [
     "shift": "Mid",
     "dayIndex": 43,
     "timestamp": "12/12/2026 17:04:30",
-    "employee": "Zack",
+    "employee": "Zackary",
     "isLate": false,
     "bestPlayer": null,
     "needsHats": null,
@@ -24994,7 +25040,7 @@ const REAL_MADHOUSE_RECORDS = [
     "shift": "Open",
     "dayIndex": 44,
     "timestamp": "12/13/2026 12:10:06",
-    "employee": "Zack",
+    "employee": "Zackary",
     "isLate": false,
     "bestPlayer": null,
     "needsHats": null,
@@ -25143,7 +25189,7 @@ const REAL_MADHOUSE_RECORDS = [
     "shift": "Open",
     "dayIndex": 45,
     "timestamp": "12/14/2026 12:02:46",
-    "employee": "Zack",
+    "employee": "Zackary",
     "isLate": false,
     "bestPlayer": null,
     "needsHats": null,
@@ -25375,7 +25421,7 @@ const REAL_MADHOUSE_RECORDS = [
     "shift": "Close",
     "dayIndex": 46,
     "timestamp": "12/16/2026 0:10:55",
-    "employee": "Zack",
+    "employee": "Zackary",
     "isLate": true,
     "bestPlayer": null,
     "needsHats": null,
@@ -26072,7 +26118,7 @@ const REAL_MADHOUSE_RECORDS = [
     "shift": "Close",
     "dayIndex": 53,
     "timestamp": "12/23/2026 0:06:47",
-    "employee": "Zack",
+    "employee": "Zackary",
     "isLate": true,
     "bestPlayer": null,
     "needsHats": null,
@@ -26491,7 +26537,7 @@ const REAL_MADHOUSE_RECORDS = [
     "shift": "Mid",
     "dayIndex": 58,
     "timestamp": "12/27/2026 17:21:10",
-    "employee": "Zack",
+    "employee": "Zackary",
     "isLate": true,
     "bestPlayer": null,
     "needsHats": null,
@@ -26598,6 +26644,68 @@ const REAL_MADHOUSE_RECORDS = [
       "Did anything expire today? If so, what and how much? (food,milk,other) Please fill out this - Food Waste Log": "Yes I logged it"
     },
     "namedMentions": []
+  },
+  {
+    "shop": "Mad",
+    "shift": "Open",
+    "dayIndex": 59,
+    "timestamp": "12/28/2026 12:26:29",
+    "employee": "Zackary",
+    "isLate": true,
+    "bestPlayer": null,
+    "needsHats": null,
+    "tardy": null,
+    "hazard": null,
+    "xbroStruggle": null,
+    "comment": "No comments, standard shift.",
+    "flags": [
+      {
+        "kind": "bad",
+        "employee": null,
+        "text": "Shift reported understaffed."
+      },
+      {
+        "kind": "good",
+        "employee": null,
+        "text": "Chase and Lola were top dogs"
+      },
+      {
+        "kind": "bad",
+        "employee": null,
+        "text": "Hazard reported: Back bar was pulling extra water"
+      },
+      {
+        "kind": "bad",
+        "employee": null,
+        "text": "Recap submitted late \u2014 arrived 12:26 PM, after the 12:15 grace-period cutoff for Open (shift set from the Deputy schedule)."
+      }
+    ],
+    "fullRecap": {
+      "Staffing": "Understaffed (we were struggling most of the shift)",
+      "Line times / leaderboard": "Not the best definitely room for improvement",
+      "Best team player / wear more hats": "Chase and Lola were top dogs",
+      "Tardy / early out": "No",
+      "Morning SL: gravers feedback": "They did good",
+      "Safety hazards": "Back bar was pulling extra water",
+      "Additional comments": "",
+      "Xbro non-negotiables struggle": "No",
+      "Shift chore completed": "Yes",
+      "Closing: Verifone WiFi": "N/A // Not on the night shift",
+      "Closing: bakery item inventory": "No"
+    },
+    "namedMentions": [
+      {
+        "name": "Chase",
+        "kind": "good",
+        "source": "Chase and Lola were top dogs"
+      },
+      {
+        "name": "Lola",
+        "kind": "good",
+        "source": "Chase and Lola were top dogs"
+      }
+    ],
+    "shiftFromSchedule": true
   }
 ]
 const REAL_LICHEN_RECORDS = [
@@ -45970,7 +46078,7 @@ const REAL_MANZ_RECORDS = [
       {
         "kind": "good",
         "employee": null,
-        "text": "Everyone was amazing, Aj helped me do one of the chores which helped a ton. Lily and Maddie watts were also amazing."
+        "text": "Everyone was amazing, Aj helped me do one of the chores which helped a ton. Lily and Maddie W. were also amazing."
       },
       {
         "kind": "bad",
@@ -45983,7 +46091,7 @@ const REAL_MANZ_RECORDS = [
       "Line times / leaderboard": "Mostly green and yellow.",
       "Best percentage / leaderboard hour": "",
       "What could have gone smoother": "",
-      "Best team player / wear more hats": "Everyone was amazing, Aj helped me do one of the chores which helped a ton. Lily and Maddie watts were also amazing.",
+      "Best team player / wear more hats": "Everyone was amazing, Aj helped me do one of the chores which helped a ton. Lily and Maddie W. were also amazing.",
       "Tardy / early out": "No one was sent home or tardy.",
       "Tips split confirmed": "",
       "Safety hazards": "N/A",
@@ -46654,7 +46762,7 @@ const REAL_MANZ_RECORDS = [
       {
         "kind": "bad",
         "employee": null,
-        "text": "Tardy/early-out note: Sent home early Alyssa, Molly, Maddie watts, Lily. Am I awesome?"
+        "text": "Tardy/early-out note: Sent home early Alyssa, Molly, Maddie W., Lily. Am I awesome?"
       }
     ],
     "fullRecap": {
@@ -46663,7 +46771,7 @@ const REAL_MANZ_RECORDS = [
       "Best percentage / leaderboard hour": "",
       "What could have gone smoother": "",
       "Best team player / wear more hats": "Best team player Lily! ",
-      "Tardy / early out": "Sent home early Alyssa, Molly, Maddie watts, Lily. Am I awesome? ",
+      "Tardy / early out": "Sent home early Alyssa, Molly, Maddie W., Lily. Am I awesome? ",
       "Tips split confirmed": "",
       "Safety hazards": "Nope",
       "Fridge gaskets wiped": "",
@@ -47828,7 +47936,7 @@ const REAL_MANZ_RECORDS = [
       {
         "kind": "good",
         "employee": null,
-        "text": "Maddie watts team player, Lily needed to wear more hats, she asked me to get off runner, I said she could ask to swap with someone, then she started crying and went to the bathroom for over 5 minutes, so I had someone swap with her, not the biggest deal but just put me in an awkward spot and everyone else having to cover for her."
+        "text": "Maddie W. team player, Lily needed to wear more hats, she asked me to get off runner, I said she could ask to swap with someone, then she started crying and went to the bathroom for over 5 minutes, so I had someone swap with her, not the biggest deal but just put me in an awkward spot and everyone else having to cover for her."
       },
       {
         "kind": "bad",
@@ -47841,7 +47949,7 @@ const REAL_MANZ_RECORDS = [
       "Line times / leaderboard": "1:00-2 minutes whole shift, all over the board",
       "Best percentage / leaderboard hour": "",
       "What could have gone smoother": "",
-      "Best team player / wear more hats": "Maddie watts team player, Lily needed to wear more hats, she asked me to get off runner, I said she could ask to swap with someone, then she started crying and went to the bathroom for over 5 minutes, so I had someone swap with her, not the biggest deal but just put me in an awkward spot and everyone else having to cover for her. ",
+      "Best team player / wear more hats": "Maddie W. team player, Lily needed to wear more hats, she asked me to get off runner, I said she could ask to swap with someone, then she started crying and went to the bathroom for over 5 minutes, so I had someone swap with her, not the biggest deal but just put me in an awkward spot and everyone else having to cover for her. ",
       "Tardy / early out": "I sent Molly, Maddie and Desi home early. ",
       "Tips split confirmed": "",
       "Safety hazards": "Nope",
@@ -48688,7 +48796,7 @@ const REAL_MANZ_RECORDS = [
       {
         "kind": "bad",
         "employee": null,
-        "text": "Tardy/early-out note: Sent Maddie watts home a little early! And daph and Maggie slightly too,"
+        "text": "Tardy/early-out note: Sent Maddie W. home a little early! And daph and Maggie slightly too,"
       },
       {
         "kind": "good",
@@ -48702,7 +48810,7 @@ const REAL_MANZ_RECORDS = [
       "Best percentage / leaderboard hour": "",
       "What could have gone smoother": "",
       "Best team player / wear more hats": "Lily was the best team player! She was killing it on drink making positions and she was on top of preclose and made sure we were all set before she left! Seriously so appreciated her today !! Everyone else did really well too I think the only thing was cleanliness throughout the shift especially on pit we could work on ",
-      "Tardy / early out": "Sent Maddie watts home a little early! And daph and Maggie slightly too, ",
+      "Tardy / early out": "Sent Maddie W. home a little early! And daph and Maggie slightly too, ",
       "Tips split confirmed": "",
       "Safety hazards": "No:)",
       "Fridge gaskets wiped": "",
@@ -49660,7 +49768,7 @@ const REAL_MANZ_RECORDS = [
       {
         "kind": "good",
         "employee": null,
-        "text": "Maddie watts I worked with most of the shift and I haven\u2019t done many closes with her but she was great and super locked in and helpful, very much appreciate that"
+        "text": "Maddie W. I worked with most of the shift and I haven\u2019t done many closes with her but she was great and super locked in and helpful, very much appreciate that"
       },
       {
         "kind": "good",
@@ -49678,7 +49786,7 @@ const REAL_MANZ_RECORDS = [
       "Line times / leaderboard": "Pretty quick, had a few rushes where they were pushed back to the double lines, but we got through it, leaderboards were decent, between 5th and 8th throughout the shift",
       "Best percentage / leaderboard hour": "",
       "What could have gone smoother": "",
-      "Best team player / wear more hats": "Maddie watts I worked with most of the shift and I haven\u2019t done many closes with her but she was great and super locked in and helpful, very much appreciate that ",
+      "Best team player / wear more hats": "Maddie W. I worked with most of the shift and I haven\u2019t done many closes with her but she was great and super locked in and helpful, very much appreciate that ",
       "Tardy / early out": "No tardies or send homes or nothing tonight ",
       "Tips split confirmed": "",
       "Safety hazards": "Nothing today",
@@ -49846,7 +49954,7 @@ const REAL_MANZ_RECORDS = [
       {
         "kind": "good",
         "employee": null,
-        "text": "my 2 standouts for today was liv and maddie watts! live ran the drop like a boss! and maddie killed it on bar all 8 hours of her shift! but i do have to shout out everyone that worked today. this was the craziest merch drop i have seen and we absolutely smashed it! im so proud of everyone."
+        "text": "my 2 standouts for today was liv and Maddie W.! live ran the drop like a boss! and maddie killed it on bar all 8 hours of her shift! but i do have to shout out everyone that worked today. this was the craziest merch drop i have seen and we absolutely smashed it! im so proud of everyone."
       },
       {
         "kind": "good",
@@ -49859,7 +49967,7 @@ const REAL_MANZ_RECORDS = [
       "Line times / leaderboard": "line times where a little longer than desired but with what se had going on we kept it moving smoothly ",
       "Best percentage / leaderboard hour": "",
       "What could have gone smoother": "",
-      "Best team player / wear more hats": "my 2 standouts for today was liv and maddie watts! live ran the drop like a boss! and maddie killed it on bar all 8 hours of her shift! but i do have to shout out everyone that worked today. this was the craziest merch drop i have seen and we absolutely smashed it! im so proud of everyone. ",
+      "Best team player / wear more hats": "my 2 standouts for today was liv and Maddie W.! live ran the drop like a boss! and maddie killed it on bar all 8 hours of her shift! but i do have to shout out everyone that worked today. this was the craziest merch drop i have seen and we absolutely smashed it! im so proud of everyone. ",
       "Tardy / early out": "nope! ",
       "Tips split confirmed": "",
       "Safety hazards": "nope! ",
@@ -54397,6 +54505,75 @@ const REAL_MANZ_RECORDS = [
       "Closing: Verifone WiFi": "N/A // Not on the night shift"
     },
     "namedMentions": []
+  },
+  {
+    "shop": "Manz",
+    "shift": "Mid",
+    "dayIndex": 59,
+    "timestamp": "12/28/2026 17:55:45",
+    "employee": "Madison W.",
+    "isLate": false,
+    "bestPlayer": null,
+    "needsHats": null,
+    "tardy": null,
+    "hazard": null,
+    "xbroStruggle": null,
+    "comment": "great shift!",
+    "flags": [
+      {
+        "kind": "good",
+        "employee": null,
+        "text": "Maddie W. was my giiiirrrrl today"
+      },
+      {
+        "kind": "bad",
+        "employee": null,
+        "text": "Hazard reported: i bent the safe key\u2026, \ud83e\udd72 i\u2019m sorry it was an accident \ud83d\ude2d i legit don\u2019t even know how i did it either"
+      },
+      {
+        "kind": "good",
+        "employee": null,
+        "text": "great shift!"
+      }
+    ],
+    "fullRecap": {
+      "Staffing": "Perfect (sometimes struggling, sometimes ahead - evened out)",
+      "Line times / leaderboard": "2, we struggled here and there but we held it down \ud83e\udd14",
+      "Best percentage / leaderboard hour": "",
+      "What could have gone smoother": "",
+      "Best team player / wear more hats": "Maddie W. was my giiiirrrrl today",
+      "Tardy / early out": "nope! ",
+      "Tips split confirmed": "",
+      "Safety hazards": "i bent the safe key\u2026, \ud83e\udd72 i\u2019m sorry it was an accident \ud83d\ude2d i legit don\u2019t even know how i did it either ",
+      "Fridge gaskets wiped": "",
+      "Xbro / non-negotiables": "nope! ",
+      "Additional comments": "great shift! ",
+      "Bought into new system": "",
+      "Struggled with new staffing": "",
+      "Biggest clamp": "",
+      "XBRO feedback": "",
+      "Forgot single-drink-claim comp": "",
+      "Perfect pour comp": "",
+      "Remake comp": "",
+      "Caught fraud apps / bday drinks w/o ID": "",
+      "Got shift change": "",
+      "Best hourly window average": "",
+      "Cleanest person on shift": "",
+      "Window contest winner": "",
+      "Window contest: why": "",
+      "Cleanliness contest winner": "",
+      "Cleanliness contest: why": "",
+      "Closing: Verifone WiFi": "N/A // Not on the night shift",
+      "*MID & NIGHT SL ONLY* text managers the number of food & bakery items thawing in the fridge, and ready to go for tomorrow! Do this for each type of bakery & food item!": "done! just texted you guys!",
+      "Did anything expire today? If so, what and how much? (food,milk,other) Please fill out this - Food Waste Log": "n/a"
+    },
+    "namedMentions": [
+      {
+        "name": "Maddie W.",
+        "kind": "good",
+        "source": "Maddie W. was my giiiirrrrl today"
+      }
+    ]
   }
 ]
 const REAL_OV_RECORDS = [
@@ -63177,6 +63354,52 @@ const REAL_OV_RECORDS = [
       "Food prepperrrrrr; did you fill out out the food inventory sheet?": "no chef, N/A"
     },
     "namedMentions": []
+  },
+  {
+    "shop": "OV",
+    "shift": "Mid",
+    "dayIndex": 59,
+    "timestamp": "12/28/2026 18:05:09",
+    "employee": "Heidi",
+    "isLate": false,
+    "bestPlayer": null,
+    "needsHats": null,
+    "tardy": null,
+    "hazard": null,
+    "xbroStruggle": null,
+    "comment": "I think people may need reminders that when cleaning freezes they should be scrubbing the inside of freezes! Especially the freeze gets so caked on and disgusting",
+    "flags": [
+      {
+        "kind": "good",
+        "employee": null,
+        "text": "Zeya!! // na"
+      },
+      {
+        "kind": "bad",
+        "employee": null,
+        "text": "Tardy/early-out note: I asked Soph to come in a little early if she could cause we didn\u2019t have anyone shutting down m3 and I still had to slack which was helpful!"
+      },
+      {
+        "kind": "good",
+        "employee": null,
+        "text": "I think people may need reminders that when cleaning freezes they should be scrubbing the inside of freezes! Especially the freeze gets so caked on and disgusting"
+      }
+    ],
+    "fullRecap": {
+      "staffing": "Good staffing but rushes kept us on our toes",
+      "lineTimes": "",
+      "teamPlayer": "Zeya!! // na",
+      "tardy": "I asked Soph to come in a little early if she could cause we didn\u2019t have anyone shutting down m3 and I still had to slack which was helpful!",
+      "foodInventory": "Yes",
+      "safety": "No",
+      "xbro": "Na \nI noticed Zeya was making a carb wrong. I corrected her and we went over a few other rules so she felt confident moving forward!",
+      "comments": "I think people may need reminders that when cleaning freezes they should be scrubbing the inside of freezes! Especially the freeze gets so caked on and disgusting ",
+      "closingVerifone": "N/A ; Not closing shift lead",
+      "closingChecklist": "",
+      "Food prepperrrrrr; did you fill out out the food inventory sheet?": "Yes CHEFFFFF!",
+      "Did anything expire today? If so, what and how much? (food,milk,other) Please fill out this - Food Waste Log": "4 nana bread, 2 non fat, a bunch more nf expire tmr!!"
+    },
+    "namedMentions": []
   }
 ]
 const REAL_WINDING_RECORDS = [
@@ -69686,6 +69909,49 @@ const REAL_WINDING_RECORDS = [
         "name": "Savan",
         "kind": "bad",
         "source": "Coached savan on running/reading back orders"
+      }
+    ]
+  },
+  {
+    "shop": "Winding",
+    "shift": "Mid",
+    "dayIndex": 59,
+    "timestamp": "12/28/2026 18:00:47",
+    "employee": "Katelyn L.",
+    "isLate": false,
+    "bestPlayer": null,
+    "needsHats": null,
+    "tardy": null,
+    "hazard": null,
+    "xbroStruggle": null,
+    "comment": "They were alright!  It\u2019s hard to keep up when there\u2019s only two of us on shift and we get burnished with cars but we held it down at 1:35-1:50 most of the day!",
+    "flags": [
+      {
+        "kind": "good",
+        "employee": null,
+        "text": "Khamari was amazing as always, always asking for things to do to help around the stand"
+      },
+      {
+        "kind": "bad",
+        "employee": null,
+        "text": "Hazard reported: The lemonade machine was acting weird but I fixed it"
+      }
+    ],
+    "fullRecap": {
+      "Staffing": "Perfect (sometimes struggling, sometimes ahead - evened out)",
+      "Line times / leaderboard": "They were alright!  It\u2019s hard to keep up when there\u2019s only two of us on shift and we get burnished with cars but we held it down at 1:35-1:50 most of the day!  ",
+      "Team player / needed to step up": "Khamari was amazing as always, always asking for things to do to help around the stand ",
+      "Tardy / early out": "No tardies ",
+      "Safety hazards": "The lemonade machine was acting weird but I fixed it ",
+      "Xbro / non-negotiables": "No xbro",
+      "Closing: Verifone WiFi": "N/A // Not on the night shift",
+      "Expired product": "Nah "
+    },
+    "namedMentions": [
+      {
+        "name": "Khamari",
+        "kind": "good",
+        "source": "Khamari was amazing as always, always asking for things to do to help around the stand"
       }
     ]
   }

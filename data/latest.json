@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T12:06:59-08:00",
+ "generatedAt": "2026-12-28T18:06:59-08:00",
  "windowDays": 60,
  "shops": [
   "Antelope",
@@ -73,14 +73,40 @@
     },
     "Fair Oaks": {
      "Open": {
-      "status": "pending",
+      "status": "missing",
       "scheduledLead": "Julia M.",
       "recaps": []
      },
      "Mid": {
-      "status": "pending",
+      "status": "filed",
       "scheduledLead": "Graci H.",
-      "recaps": []
+      "recaps": [
+       {
+        "submittedBy": "Graci",
+        "submittedAt": "2026-12-28T17:03:31",
+        "late": false,
+        "shiftFromSchedule": false,
+        "flags": [
+         {
+          "kind": "good",
+          "text": "Everyone! GREAT shift"
+         },
+         {
+          "kind": "bad",
+          "text": "Tardy/early-out note: I sent Jill home early"
+         }
+        ],
+        "answers": {
+         "Staffing": "Overstaffed (trying to find things to do, sent people home)",
+         "Line times / leaderboard": "Great. We were high up on that leaderboard ",
+         "Team player / needed to step up": "Everyone! GREAT shift ",
+         "Tardy / early out": "I sent Jill home early ",
+         "Food inventory sheet": "Blank",
+         "Safety hazards": "No",
+         "Did the daily chore get done on your shift today?": "Yep!"
+        }
+       }
+      ]
      },
      "Close": {
       "status": "pending",
@@ -220,12 +246,49 @@
     },
     "Mad": {
      "Open": {
-      "status": "pending",
+      "status": "late",
       "scheduledLead": "Zackary O.",
-      "recaps": []
+      "recaps": [
+       {
+        "submittedBy": "Zackary",
+        "submittedAt": "2026-12-28T12:26:29",
+        "late": true,
+        "shiftFromSchedule": true,
+        "flags": [
+         {
+          "kind": "bad",
+          "text": "Shift reported understaffed."
+         },
+         {
+          "kind": "good",
+          "text": "Chase and Lola were top dogs"
+         },
+         {
+          "kind": "bad",
+          "text": "Hazard reported: Back bar was pulling extra water"
+         },
+         {
+          "kind": "bad",
+          "text": "Recap submitted late — arrived 12:26 PM, after the 12:15 grace-period cutoff for Open (shift set from the Deputy schedule)."
+         }
+        ],
+        "answers": {
+         "Staffing": "Understaffed (we were struggling most of the shift)",
+         "Line times / leaderboard": "Not the best definitely room for improvement",
+         "Best team player / wear more hats": "Chase and Lola were top dogs",
+         "Tardy / early out": "No",
+         "Morning SL: gravers feedback": "They did good",
+         "Safety hazards": "Back bar was pulling extra water",
+         "Xbro non-negotiables struggle": "No",
+         "Shift chore completed": "Yes",
+         "Closing: Verifone WiFi": "N/A // Not on the night shift",
+         "Closing: bakery item inventory": "No"
+        }
+       }
+      ]
      },
      "Mid": {
-      "status": "pending",
+      "status": "missing",
       "scheduledLead": "Katelan B.",
       "recaps": []
      },
@@ -290,7 +353,7 @@
     },
     "Fireside": {
      "Open": {
-      "status": "pending",
+      "status": "missing",
       "scheduledLead": null,
       "recaps": []
      },
@@ -334,9 +397,42 @@
       ]
      },
      "Mid": {
-      "status": "pending",
+      "status": "filed",
       "scheduledLead": "Madison W.",
-      "recaps": []
+      "recaps": [
+       {
+        "submittedBy": "Madison W.",
+        "submittedAt": "2026-12-28T17:55:45",
+        "late": false,
+        "shiftFromSchedule": false,
+        "flags": [
+         {
+          "kind": "good",
+          "text": "Maddie W. was my giiiirrrrl today"
+         },
+         {
+          "kind": "bad",
+          "text": "Hazard reported: i bent the safe key…, 🥲 i’m sorry it was an accident 😭 i legit don’t even know how i did it either"
+         },
+         {
+          "kind": "good",
+          "text": "great shift!"
+         }
+        ],
+        "answers": {
+         "Staffing": "Perfect (sometimes struggling, sometimes ahead - evened out)",
+         "Line times / leaderboard": "2, we struggled here and there but we held it down 🤔",
+         "Best team player / wear more hats": "Maddie W. was my giiiirrrrl today",
+         "Tardy / early out": "nope! ",
+         "Safety hazards": "i bent the safe key…, 🥲 i’m sorry it was an accident 😭 i legit don’t even know how i did it either ",
+         "Xbro / non-negotiables": "nope! ",
+         "Additional comments": "great shift! ",
+         "Closing: Verifone WiFi": "N/A // Not on the night shift",
+         "*MID & NIGHT SL ONLY* text managers the number of food & bakery items thawing in the fridge, and ready to go for tomorrow! Do this for each type of bakery & food item!": "done! just texted you guys!",
+         "Did anything expire today? If so, what and how much? (food,milk,other) Please fill out this - Food Waste Log": "n/a"
+        }
+       }
+      ]
      },
      "Close": {
       "status": "pending",
@@ -382,9 +478,42 @@
       ]
      },
      "Mid": {
-      "status": "pending",
+      "status": "filed",
       "scheduledLead": "Heidi J.",
-      "recaps": []
+      "recaps": [
+       {
+        "submittedBy": "Heidi",
+        "submittedAt": "2026-12-28T18:05:09",
+        "late": false,
+        "shiftFromSchedule": false,
+        "flags": [
+         {
+          "kind": "good",
+          "text": "Zeya!! // na"
+         },
+         {
+          "kind": "bad",
+          "text": "Tardy/early-out note: I asked Soph to come in a little early if she could cause we didn’t have anyone shutting down m3 and I still had to slack which was helpful!"
+         },
+         {
+          "kind": "good",
+          "text": "I think people may need reminders that when cleaning freezes they should be scrubbing the inside of freezes! Especially the freeze gets so caked on and disgusting"
+         }
+        ],
+        "answers": {
+         "staffing": "Good staffing but rushes kept us on our toes",
+         "teamPlayer": "Zeya!! // na",
+         "tardy": "I asked Soph to come in a little early if she could cause we didn’t have anyone shutting down m3 and I still had to slack which was helpful!",
+         "foodInventory": "Yes",
+         "safety": "No",
+         "xbro": "Na \nI noticed Zeya was making a carb wrong. I corrected her and we went over a few other rules so she felt confident moving forward!",
+         "comments": "I think people may need reminders that when cleaning freezes they should be scrubbing the inside of freezes! Especially the freeze gets so caked on and disgusting ",
+         "closingVerifone": "N/A ; Not closing shift lead",
+         "Food prepperrrrrr; did you fill out out the food inventory sheet?": "Yes CHEFFFFF!",
+         "Did anything expire today? If so, what and how much? (food,milk,other) Please fill out this - Food Waste Log": "4 nana bread, 2 non fat, a bunch more nf expire tmr!!"
+        }
+       }
+      ]
      },
      "Close": {
       "status": "pending",
@@ -430,9 +559,36 @@
       ]
      },
      "Mid": {
-      "status": "pending",
+      "status": "filed",
       "scheduledLead": "Katelyn L.",
-      "recaps": []
+      "recaps": [
+       {
+        "submittedBy": "Katelyn L.",
+        "submittedAt": "2026-12-28T18:00:47",
+        "late": false,
+        "shiftFromSchedule": false,
+        "flags": [
+         {
+          "kind": "good",
+          "text": "Khamari was amazing as always, always asking for things to do to help around the stand"
+         },
+         {
+          "kind": "bad",
+          "text": "Hazard reported: The lemonade machine was acting weird but I fixed it"
+         }
+        ],
+        "answers": {
+         "Staffing": "Perfect (sometimes struggling, sometimes ahead - evened out)",
+         "Line times / leaderboard": "They were alright!  It’s hard to keep up when there’s only two of us on shift and we get burnished with cars but we held it down at 1:35-1:50 most of the day!  ",
+         "Team player / needed to step up": "Khamari was amazing as always, always asking for things to do to help around the stand ",
+         "Tardy / early out": "No tardies ",
+         "Safety hazards": "The lemonade machine was acting weird but I fixed it ",
+         "Xbro / non-negotiables": "No xbro",
+         "Closing: Verifone WiFi": "N/A // Not on the night shift",
+         "Expired product": "Nah "
+        }
+       }
+      ]
      },
      "Close": {
       "status": "pending",
@@ -774,7 +930,7 @@
       "scheduledLead": "Zackary O.",
       "recaps": [
        {
-        "submittedBy": "Zack",
+        "submittedBy": "Zackary",
         "submittedAt": "2026-12-27T17:21:10",
         "late": true,
         "shiftFromSchedule": false,
@@ -3854,7 +4010,7 @@
       "scheduledLead": "Zackary O.",
       "recaps": [
        {
-        "submittedBy": "Zack",
+        "submittedBy": "Zackary",
         "submittedAt": "2026-12-23T00:06:47",
         "late": true,
         "shiftFromSchedule": false,
@@ -9205,7 +9361,7 @@
       "scheduledLead": "Zackary O.",
       "recaps": [
        {
-        "submittedBy": "Zack",
+        "submittedBy": "Zackary",
         "submittedAt": "2026-12-16T00:10:55",
         "late": true,
         "shiftFromSchedule": false,
@@ -10155,7 +10311,7 @@
       "scheduledLead": "Zackary O.",
       "recaps": [
        {
-        "submittedBy": "Zack",
+        "submittedBy": "Zackary",
         "submittedAt": "2026-12-14T12:02:46",
         "late": false,
         "shiftFromSchedule": false,
@@ -11049,7 +11205,7 @@
       "scheduledLead": "Zackary O.",
       "recaps": [
        {
-        "submittedBy": "Zack",
+        "submittedBy": "Zackary",
         "submittedAt": "2026-12-13T12:10:06",
         "late": false,
         "shiftFromSchedule": false,
@@ -12032,7 +12188,7 @@
       "scheduledLead": "Zackary O.",
       "recaps": [
        {
-        "submittedBy": "Zack",
+        "submittedBy": "Zackary",
         "submittedAt": "2026-12-12T17:04:30",
         "late": false,
         "shiftFromSchedule": false,
@@ -13950,7 +14106,7 @@
       "scheduledLead": "Zackary O.",
       "recaps": [
        {
-        "submittedBy": "Zack",
+        "submittedBy": "Zackary",
         "submittedAt": "2026-12-11T00:04:10",
         "late": true,
         "shiftFromSchedule": false,
@@ -25047,7 +25203,7 @@
         "flags": [
          {
           "kind": "good",
-          "text": "my 2 standouts for today was liv and maddie watts! live ran the drop like a boss! and maddie killed it on bar all 8 hours of her shift! but i do have to shout out everyone that worked today. this was the craziest merch drop i have seen and we absolutely smashed it! im so proud of everyone."
+          "text": "my 2 standouts for today was liv and Maddie W.! live ran the drop like a boss! and maddie killed it on bar all 8 hours of her shift! but i do have to shout out everyone that worked today. this was the craziest merch drop i have seen and we absolutely smashed it! im so proud of everyone."
          },
          {
           "kind": "good",
@@ -25057,7 +25213,7 @@
         "answers": {
          "Staffing": "Perfect (sometimes struggling, sometimes ahead - evened out)",
          "Line times / leaderboard": "line times where a little longer than desired but with what se had going on we kept it moving smoothly ",
-         "Best team player / wear more hats": "my 2 standouts for today was liv and maddie watts! live ran the drop like a boss! and maddie killed it on bar all 8 hours of her shift! but i do have to shout out everyone that worked today. this was the craziest merch drop i have seen and we absolutely smashed it! im so proud of everyone. ",
+         "Best team player / wear more hats": "my 2 standouts for today was liv and Maddie W.! live ran the drop like a boss! and maddie killed it on bar all 8 hours of her shift! but i do have to shout out everyone that worked today. this was the craziest merch drop i have seen and we absolutely smashed it! im so proud of everyone. ",
          "Tardy / early out": "nope! ",
          "Safety hazards": "nope! ",
          "Xbro / non-negotiables": "honestly it was craaaazy during the drop but i just kept my eyes and ears open and made sure i checked up on people while making sure everything was filled and ready for use. ",
@@ -26699,7 +26855,7 @@
         "flags": [
          {
           "kind": "good",
-          "text": "Maddie watts I worked with most of the shift and I haven’t done many closes with her but she was great and super locked in and helpful, very much appreciate that"
+          "text": "Maddie W. I worked with most of the shift and I haven’t done many closes with her but she was great and super locked in and helpful, very much appreciate that"
          },
          {
           "kind": "good",
@@ -26713,7 +26869,7 @@
         "answers": {
          "Staffing": "Good staffing but rushes kept us on our toes!",
          "Line times / leaderboard": "Pretty quick, had a few rushes where they were pushed back to the double lines, but we got through it, leaderboards were decent, between 5th and 8th throughout the shift",
-         "Best team player / wear more hats": "Maddie watts I worked with most of the shift and I haven’t done many closes with her but she was great and super locked in and helpful, very much appreciate that ",
+         "Best team player / wear more hats": "Maddie W. I worked with most of the shift and I haven’t done many closes with her but she was great and super locked in and helpful, very much appreciate that ",
          "Tardy / early out": "No tardies or send homes or nothing tonight ",
          "Safety hazards": "Nothing today",
          "Xbro / non-negotiables": "Went good mostly just on window and milk ",
@@ -27151,7 +27307,7 @@
       "scheduledLead": "Zackary O.",
       "recaps": [
        {
-        "submittedBy": "Zack",
+        "submittedBy": "Zackary",
         "submittedAt": "2026-11-25T00:00:11",
         "late": true,
         "shiftFromSchedule": false,
@@ -28772,7 +28928,7 @@
       "scheduledLead": "Zackary O.",
       "recaps": [
        {
-        "submittedBy": "Zack",
+        "submittedBy": "Zackary",
         "submittedAt": "2026-11-23T00:07:00",
         "late": true,
         "shiftFromSchedule": false,
@@ -30855,7 +31011,7 @@
          },
          {
           "kind": "bad",
-          "text": "Tardy/early-out note: Sent Maddie watts home a little early! And daph and Maggie slightly too,"
+          "text": "Tardy/early-out note: Sent Maddie W. home a little early! And daph and Maggie slightly too,"
          },
          {
           "kind": "good",
@@ -30866,7 +31022,7 @@
          "Staffing": "Perfect (sometimes struggling, sometimes ahead - evened out)",
          "Line times / leaderboard": "Line times were so great today, we ended every hour of my shift in 1st place ",
          "Best team player / wear more hats": "Lily was the best team player! She was killing it on drink making positions and she was on top of preclose and made sure we were all set before she left! Seriously so appreciated her today !! Everyone else did really well too I think the only thing was cleanliness throughout the shift especially on pit we could work on ",
-         "Tardy / early out": "Sent Maddie watts home a little early! And daph and Maggie slightly too, ",
+         "Tardy / early out": "Sent Maddie W. home a little early! And daph and Maggie slightly too, ",
          "Safety hazards": "No:)",
          "Xbro / non-negotiables": "Xbro was great!",
          "Additional comments": "Everyone did so great today we stayed on top of the leaderboard and were able to crush preclose, also can we please get a new counterfeit checking pen?",
@@ -35096,7 +35252,7 @@
       "scheduledLead": "Zackary O.",
       "recaps": [
        {
-        "submittedBy": "Zack",
+        "submittedBy": "Zackary",
         "submittedAt": "2026-11-15T17:07:21",
         "late": false,
         "shiftFromSchedule": false,
@@ -35428,7 +35584,7 @@
         "flags": [
          {
           "kind": "good",
-          "text": "Maddie watts team player, Lily needed to wear more hats, she asked me to get off runner, I said she could ask to swap with someone, then she started crying and went to the bathroom for over 5 minutes, so I had someone swap with her, not the biggest deal but just put me in an awkward spot and everyone else having to cover for her."
+          "text": "Maddie W. team player, Lily needed to wear more hats, she asked me to get off runner, I said she could ask to swap with someone, then she started crying and went to the bathroom for over 5 minutes, so I had someone swap with her, not the biggest deal but just put me in an awkward spot and everyone else having to cover for her."
          },
          {
           "kind": "bad",
@@ -35438,7 +35594,7 @@
         "answers": {
          "Staffing": "Overstaffed (trying to find things to do, sent people home)",
          "Line times / leaderboard": "1:00-2 minutes whole shift, all over the board",
-         "Best team player / wear more hats": "Maddie watts team player, Lily needed to wear more hats, she asked me to get off runner, I said she could ask to swap with someone, then she started crying and went to the bathroom for over 5 minutes, so I had someone swap with her, not the biggest deal but just put me in an awkward spot and everyone else having to cover for her. ",
+         "Best team player / wear more hats": "Maddie W. team player, Lily needed to wear more hats, she asked me to get off runner, I said she could ask to swap with someone, then she started crying and went to the bathroom for over 5 minutes, so I had someone swap with her, not the biggest deal but just put me in an awkward spot and everyone else having to cover for her. ",
          "Tardy / early out": "I sent Molly, Maddie and Desi home early. ",
          "Safety hazards": "Nope",
          "Xbro / non-negotiables": "Xbro good",
@@ -35981,7 +36137,7 @@
       "scheduledLead": "Zackary O.",
       "recaps": [
        {
-        "submittedBy": "Zack",
+        "submittedBy": "Zackary",
         "submittedAt": "2026-11-15T00:19:40",
         "late": true,
         "shiftFromSchedule": false,
@@ -36863,7 +37019,7 @@
       "scheduledLead": "Zackary O.",
       "recaps": [
        {
-        "submittedBy": "Zack",
+        "submittedBy": "Zackary",
         "submittedAt": "2026-11-14T00:17:43",
         "late": true,
         "shiftFromSchedule": false,
@@ -41586,14 +41742,14 @@
          },
          {
           "kind": "bad",
-          "text": "Tardy/early-out note: Sent home early Alyssa, Molly, Maddie watts, Lily. Am I awesome?"
+          "text": "Tardy/early-out note: Sent home early Alyssa, Molly, Maddie W., Lily. Am I awesome?"
          }
         ],
         "answers": {
          "Staffing": "Overstaffed (trying to find things to do, sent people home)",
          "Line times / leaderboard": "Around one minute all day, middle of the board. ",
          "Best team player / wear more hats": "Best team player Lily! ",
-         "Tardy / early out": "Sent home early Alyssa, Molly, Maddie watts, Lily. Am I awesome? ",
+         "Tardy / early out": "Sent home early Alyssa, Molly, Maddie W., Lily. Am I awesome? ",
          "Safety hazards": "Nope",
          "Xbro / non-negotiables": "Xbro great during rushes when needed ",
          "Closing: Verifone WiFi": "N/A // Not on the night shift",
@@ -42214,7 +42370,7 @@
       "scheduledLead": "Zackary O.",
       "recaps": [
        {
-        "submittedBy": "Zack",
+        "submittedBy": "Zackary",
         "submittedAt": "2026-11-08T00:06:25",
         "late": true,
         "shiftFromSchedule": false,
@@ -45156,7 +45312,7 @@
         "flags": [
          {
           "kind": "good",
-          "text": "Everyone was amazing, Aj helped me do one of the chores which helped a ton. Lily and Maddie watts were also amazing."
+          "text": "Everyone was amazing, Aj helped me do one of the chores which helped a ton. Lily and Maddie W. were also amazing."
          },
          {
           "kind": "bad",
@@ -45166,7 +45322,7 @@
         "answers": {
          "Staffing": "Perfect (sometimes struggling, sometimes ahead - evened out)",
          "Line times / leaderboard": "Mostly green and yellow.",
-         "Best team player / wear more hats": "Everyone was amazing, Aj helped me do one of the chores which helped a ton. Lily and Maddie watts were also amazing.",
+         "Best team player / wear more hats": "Everyone was amazing, Aj helped me do one of the chores which helped a ton. Lily and Maddie W. were also amazing.",
          "Tardy / early out": "No one was sent home or tardy.",
          "Safety hazards": "N/A",
          "Xbro / non-negotiables": "Xbro was good.",
@@ -48328,7 +48484,7 @@
       "scheduledLead": "Zackary O.",
       "recaps": [
        {
-        "submittedBy": "Zack",
+        "submittedBy": "Zackary",
         "submittedAt": "2026-11-01T00:18:25",
         "late": true,
         "shiftFromSchedule": false,
