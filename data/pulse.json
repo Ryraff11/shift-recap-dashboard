@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T00:07:11-08:00",
+ "generatedAt": "2026-12-30T04:16:21-08:00",
  "windowDays": 7,
  "shops": [
   "Antelope",
@@ -423,9 +423,43 @@
       ]
      },
      "Close": {
-      "status": "missing",
+      "status": "late",
       "scheduledLead": "Taylor M.",
-      "recaps": []
+      "recaps": [
+       {
+        "submittedBy": "Taylor",
+        "submittedAt": "2026-12-30T00:07:34",
+        "late": true,
+        "shiftFromSchedule": false,
+        "flags": [
+         {
+          "kind": "good",
+          "text": "Malachi and Edgar did great"
+         },
+         {
+          "kind": "bad",
+          "text": "Hazard reported: Something from the roof broke off but put in the bathroom"
+         },
+         {
+          "kind": "good",
+          "text": "Super windy super slow night but got lots done"
+         }
+        ],
+        "answers": {
+         "Staffing": "​​Perfect (sometimes struggling, sometimes ahead - evened out)",
+         "Line times / leaderboard": "We were super slow until 11 and we got some cars but we did good! ",
+         "Best team player / wear more hats": "Malachi and Edgar did great ",
+         "Tardy / early out": "Nope ",
+         "Morning SL: gravers feedback": "Nah ",
+         "Safety hazards": "Something from the roof broke off but put in the bathroom ",
+         "Additional comments": "Super windy super slow night but got lots done ",
+         "Xbro non-negotiables struggle": "None ",
+         "Shift chore completed": "Yes ",
+         "Closing: Verifone WiFi": "Yes",
+         "Closing: bakery item inventory": "Yes"
+        }
+       }
+      ]
      }
     },
     "Lichen": {
@@ -505,9 +539,38 @@
       ]
      },
      "Close": {
-      "status": "missing",
+      "status": "late",
       "scheduledLead": "Sidney B.",
-      "recaps": []
+      "recaps": [
+       {
+        "submittedBy": "Sidney B.",
+        "submittedAt": "2026-12-30T00:17:01",
+        "late": true,
+        "shiftFromSchedule": false,
+        "flags": [
+         {
+          "kind": "good",
+          "text": "None"
+         },
+         {
+          "kind": "bad",
+          "text": "Recap submitted late — arrived 12:17 AM, after the 00:15 grace-period cutoff for Close."
+         }
+        ],
+        "answers": {
+         "Staffing": "Well staffed! It was PERFECT!",
+         "Line times / leaderboard": "Line times were around 1.5 minutes and we were in the middle ",
+         "Best team player / wear more hats": "N/a ",
+         "Tardy / early out": "No",
+         "Safety hazards": "No",
+         "Additional comments": "None",
+         "Closing checklist": "iPads plugged in, locked, and turned off of low power mode, verifones are covered by a rag, iPad locker is locked up, all doors & windows are locked, ALL keys are locked and put away, all money is locked up in the bottom safe + text has been sent, nightly food inventory is done + text has been sent, Alarm is about to be set and turned on",
+         "Xbro non-negotiables struggle": "N/a",
+         "Closing: Verifone WiFi": "Yes",
+         "Did anything expire today? If so, what and how much? (food,milk,other) Please fill out this - Food Waste Log if nothing went bad, let us know :)": "Nothing"
+        }
+       }
+      ]
      }
     },
     "Fireside": {
