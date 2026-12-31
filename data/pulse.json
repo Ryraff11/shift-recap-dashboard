@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T12:06:41-08:00",
+ "generatedAt": "2026-12-30T18:07:09-08:00",
  "windowDays": 7,
  "shops": [
   "Antelope",
@@ -23,7 +23,7 @@
    "shops": {
     "Antelope": {
      "Open": {
-      "status": "pending",
+      "status": "missing",
       "scheduledLead": "Johnathan G.",
       "recaps": []
      },
@@ -76,7 +76,7 @@
       ]
      },
      "Mid": {
-      "status": "pending",
+      "status": "missing",
       "scheduledLead": "Cassandra G.",
       "recaps": []
      },
@@ -88,7 +88,7 @@
     },
     "Auburn": {
      "Open": {
-      "status": "pending",
+      "status": "missing",
       "scheduledLead": "Grace H.",
       "recaps": []
      },
@@ -105,12 +105,57 @@
     },
     "Mad": {
      "Open": {
-      "status": "pending",
+      "status": "filed",
       "scheduledLead": "Julia D.",
-      "recaps": []
+      "recaps": [
+       {
+        "submittedBy": "Julia D.",
+        "submittedAt": "2026-12-30T12:11:56",
+        "late": false,
+        "shiftFromSchedule": false,
+        "flags": [
+         {
+          "kind": "good",
+          "text": "No one stood out as either amazing or terrible, everyone worked efficiently as a team though !!"
+         },
+         {
+          "kind": "bad",
+          "text": "Tardy/early-out note: Sent Alex home like 30 mins early"
+         },
+         {
+          "kind": "bad",
+          "text": "Hazard reported: Little white coffee stand broken :/"
+         },
+         {
+          "kind": "bad",
+          "text": "Xbro coaching: Izzy just will not stay outside when she gets put on runner 😭 she tries to almost like trick you and weasel her way inside by just taking over someone’s bar, to the point where I literally have to be like okay Izzy time to go outside and stay outside, but that still fails to work sometimes 😔"
+         },
+         {
+          "kind": "bad",
+          "text": "Shift chore not completed: Totally slipped my mind, will do in free time on another shift."
+         },
+         {
+          "kind": "good",
+          "text": "Amazing shift"
+         }
+        ],
+        "answers": {
+         "Staffing": "​​Perfect (sometimes struggling, sometimes ahead - evened out)",
+         "Line times / leaderboard": "Pretty high on the leaderboard throughout the shift !! Was making a conscious effort to keep times low and encouraged the crew to do the same ",
+         "Best team player / wear more hats": "No one stood out as either amazing or terrible, everyone worked efficiently as a team though !!",
+         "Tardy / early out": "Sent Alex home like 30 mins early",
+         "Morning SL: gravers feedback": "Nope, they did awesome !!",
+         "Safety hazards": "Little white coffee stand broken :/",
+         "Additional comments": "Amazing shift ",
+         "Xbro non-negotiables struggle": "Izzy just will not stay outside when she gets put on runner 😭 she tries to almost like trick you and weasel her way inside by just taking over someone’s bar, to the point where I literally have to be like okay Izzy time to go outside and stay outside, but that still fails to work sometimes 😔",
+         "Shift chore completed": "Totally slipped my mind, will do in free time on another shift. ",
+         "Closing: Verifone WiFi": "N/A // Not on the night shift"
+        }
+       }
+      ]
      },
      "Mid": {
-      "status": "pending",
+      "status": "missing",
       "scheduledLead": "Katelan B.",
       "recaps": []
      },
@@ -122,9 +167,41 @@
     },
     "Lichen": {
      "Open": {
-      "status": "pending",
+      "status": "filed",
       "scheduledLead": "Madysun C.",
-      "recaps": []
+      "recaps": [
+       {
+        "submittedBy": "Madysun",
+        "submittedAt": "2026-12-30T12:08:11",
+        "late": false,
+        "shiftFromSchedule": false,
+        "flags": [
+         {
+          "kind": "good",
+          "text": "gianna killed it running in the crazy weather! she didn’t complain at all!"
+         },
+         {
+          "kind": "bad",
+          "text": "good"
+         },
+         {
+          "kind": "good",
+          "text": "none"
+         }
+        ],
+        "answers": {
+         "Staffing": "Good staffing but rushes kept us on our toes!",
+         "Line times / leaderboard": "good! middle of board for majority of the time but this morning early we were on top!",
+         "Best team player / wear more hats": "gianna killed it running in the crazy weather! she didn’t complain at all!",
+         "Tardy / early out": "no",
+         "Safety hazards": "nope",
+         "Additional comments": "none",
+         "Closing checklist": "not the night lead",
+         "Xbro non-negotiables struggle": "good",
+         "Closing: Verifone WiFi": "N/A // Not on the night shift"
+        }
+       }
+      ]
      },
      "Mid": {
       "status": "pending",
@@ -139,7 +216,7 @@
     },
     "Fireside": {
      "Open": {
-      "status": "pending",
+      "status": "missing",
       "scheduledLead": "Isabella O.",
       "recaps": []
      },
@@ -234,9 +311,42 @@
       ]
      },
      "Mid": {
-      "status": "pending",
+      "status": "filed",
       "scheduledLead": "Heidi J.",
-      "recaps": []
+      "recaps": [
+       {
+        "submittedBy": "Heidi",
+        "submittedAt": "2026-12-30T17:58:14",
+        "late": false,
+        "shiftFromSchedule": false,
+        "flags": [
+         {
+          "kind": "good",
+          "text": "Soph // na"
+         },
+         {
+          "kind": "bad",
+          "text": "Na \nThings went very smooth today! No complaints, no coaching needed"
+         },
+         {
+          "kind": "good",
+          "text": "I wish I had more to say but I don’t"
+         }
+        ],
+        "answers": {
+         "staffing": "Perfect (sometimes struggling, sometimes ahead- evened out",
+         "teamPlayer": "Soph // na",
+         "tardy": "No",
+         "foodInventory": "Yes",
+         "safety": "No",
+         "xbro": "Na \nThings went very smooth today! No complaints, no coaching needed",
+         "comments": "I wish I had more to say but I don’t",
+         "closingVerifone": "N/A ; Not closing shift lead",
+         "Food prepperrrrrr; did you fill out out the food inventory sheet?": "Yes CHEFFFFF!",
+         "Did anything expire today? If so, what and how much? (food,milk,other) Please fill out this - Food Waste Log": "No. More nf tmr & nana bread!"
+        }
+       }
+      ]
      },
      "Close": {
       "status": "pending",
@@ -282,9 +392,30 @@
       ]
      },
      "Mid": {
-      "status": "pending",
+      "status": "filed",
       "scheduledLead": "Moriah A.",
-      "recaps": []
+      "recaps": [
+       {
+        "submittedBy": "Moriah A.",
+        "submittedAt": "2026-12-30T17:54:44",
+        "late": false,
+        "shiftFromSchedule": false,
+        "flags": [
+         {
+          "kind": "good",
+          "text": "Everyone did equally great today"
+         }
+        ],
+        "answers": {
+         "Staffing": "Perfect (sometimes struggling, sometimes ahead - evened out)",
+         "Line times / leaderboard": "2:28 hour avg, 6th place ",
+         "Team player / needed to step up": "Everyone did equally great today ",
+         "Tardy / early out": "No, I had Saveya do her maintenance a little earlier ",
+         "Xbro / non-negotiables": "Great!",
+         "Closing: Verifone WiFi": "N/A // Not on the night shift"
+        }
+       }
+      ]
      },
      "Close": {
       "status": "pending",
