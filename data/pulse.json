@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T00:07:12-08:00",
+ "generatedAt": "2027-01-01T04:16:31-08:00",
  "windowDays": 7,
  "shops": [
   "Antelope",
@@ -503,9 +503,50 @@
       ]
      },
      "Close": {
-      "status": "missing",
+      "status": "late",
       "scheduledLead": "Madysun C.",
-      "recaps": []
+      "recaps": [
+       {
+        "submittedBy": "Madysun",
+        "submittedAt": "2027-01-01T00:26:32",
+        "late": true,
+        "shiftFromSchedule": false,
+        "flags": [
+         {
+          "kind": "bad",
+          "text": "Shift reported understaffed."
+         },
+         {
+          "kind": "good",
+          "text": "riley killed it"
+         },
+         {
+          "kind": "bad",
+          "text": "good"
+         },
+         {
+          "kind": "good",
+          "text": "i’m sorry if the close wasn’t great we tried"
+         },
+         {
+          "kind": "bad",
+          "text": "Recap submitted late — arrived 12:26 AM, after the 00:15 grace-period cutoff for Close."
+         }
+        ],
+        "answers": {
+         "Staffing": "Understaffed (we were struggling most of the shift)",
+         "Line times / leaderboard": "we were lowkey getting cooked we just didn’t get a second of a break to get stuff done",
+         "Best team player / wear more hats": "riley killed it",
+         "Tardy / early out": "no",
+         "Safety hazards": "no",
+         "Additional comments": "i’m sorry if the close wasn’t great we tried",
+         "Closing checklist": "iPads plugged in, locked, and turned off of low power mode, verifones are covered by a rag, iPad locker is locked up, all doors & windows are locked, ALL keys are locked and put away, all money is locked up in the bottom safe + text has been sent, nightly food inventory is done + text has been sent, Alarm is about to be set and turned on",
+         "Xbro non-negotiables struggle": "good",
+         "Closing: Verifone WiFi": "Yes",
+         "Did anything expire today? If so, what and how much? (food,milk,other) Please fill out this - Food Waste Log if nothing went bad, let us know :)": "nonfat but i forgot to dump it so texting the open lead rn"
+        }
+       }
+      ]
      }
     },
     "Fireside": {
@@ -564,9 +605,42 @@
       "recaps": []
      },
      "Close": {
-      "status": "missing",
+      "status": "late",
       "scheduledLead": "Cameron H.",
-      "recaps": []
+      "recaps": [
+       {
+        "submittedBy": "Cameron H.",
+        "submittedAt": "2027-01-01T00:08:28",
+        "late": true,
+        "shiftFromSchedule": false,
+        "flags": [
+         {
+          "kind": "good",
+          "text": "I worked with pretty much just dinero the whole shift but he was locked in and killing it the whole time, super amazing"
+         },
+         {
+          "kind": "good",
+          "text": "NA"
+         },
+         {
+          "kind": "bad",
+          "text": "Recap submitted late — arrived 12:08 AM, after the 23:20 grace-period cutoff for Close (Tue/Thu/Fri/Sun schedule)."
+         }
+        ],
+        "answers": {
+         "Staffing": "Perfect (sometimes struggling, sometimes ahead - evened out)",
+         "Line times / leaderboard": "Line times were good we stayed pretty slow throughout besides a rush at like 7:30 and another at like 10:30",
+         "Best team player / wear more hats": " I worked with pretty much just dinero the whole shift but he was locked in and killing it the whole time, super amazing ",
+         "Tardy / early out": "No tardies or anything today ",
+         "Safety hazards": "Nothin ",
+         "Xbro / non-negotiables": "It was good mostly just window and grabbing orders and stuff",
+         "Additional comments": "NA",
+         "Closing: Verifone WiFi": "Yes",
+         "*MID & NIGHT SL ONLY* text managers the number of food & bakery items thawing in the fridge, and ready to go for tomorrow! Do this for each type of bakery & food item!": "done! just texted you guys!",
+         "Did anything expire today? If so, what and how much? (food,milk,other) Please fill out this - Food Waste Log": "Nothing tonight"
+        }
+       }
+      ]
      }
     },
     "OV": {
