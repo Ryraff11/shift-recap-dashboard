@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T18:06:52-08:00",
+ "generatedAt": "2027-01-01T00:07:12-08:00",
  "date": "2026-12-31",
  "shops": {
   "Antelope": {
@@ -73,9 +73,40 @@
     ]
    },
    "Close": {
-    "status": "pending",
+    "status": "filed",
     "scheduledLead": "Darius W.",
-    "recaps": []
+    "recaps": [
+     {
+      "submittedBy": "Darius",
+      "submittedAt": "2026-12-31T23:19:48",
+      "late": false,
+      "shiftFromSchedule": false,
+      "flags": [
+       {
+        "kind": "good",
+        "text": "Calila crushed it, minna and Pheobe were goofing quite a bit and I felt like I kept having to encourage them to move with efficiency"
+       },
+       {
+        "kind": "bad",
+        "text": "We had a crazy ass rush at 10:45, which was a little frustrating, but we got through it"
+       }
+      ],
+      "answers": {
+       "Staffing": "Good staffing but rushes kept us on our toes!",
+       "Line times / leaderboard": "1st place you already know ",
+       "Team player / needed to step up": "Calila crushed it, minna and Pheobe were goofing quite a bit and I felt like I kept having to encourage them to move with efficiency ",
+       "Tardy / early out": "No ",
+       "Food inventory sheet": "Yes",
+       "Safety hazards": "Nor ",
+       "Xbro / non-negotiables": "X bro was solid, busy night, but like I said, Calila  helped a lot",
+       "Additional comments": "We had a crazy ass rush at 10:45, which was a little frustrating, but we got through it",
+       "Closing: Verifone WiFi": "Yes",
+       "Closing checklist": "Cash Pull (Done after bank run by bags/bank person and at 6pm by mid SL), Split Tips, Chore Completed, Check in with next Shift Lead (Low on product, how is the crew, how are the vibes, etc), Was parking lot trash picked up?",
+       "Food prepper, did you fill out the food inventory sheet?": "Yes Chef!",
+       "Did anything expire today? If so, what and how much? (food,milk,other) Please fill out this - Food Waste Log": "Nope"
+      }
+     }
+    ]
    }
   },
   "Fair Oaks": {
@@ -121,7 +152,7 @@
     ]
    },
    "Close": {
-    "status": "pending",
+    "status": "missing",
     "scheduledLead": "Cassandra G.",
     "recaps": []
    }
@@ -133,7 +164,7 @@
     "recaps": []
    },
    "Mid": {
-    "status": "pending",
+    "status": "missing",
     "scheduledLead": "Will M.",
     "recaps": []
    },
@@ -215,7 +246,7 @@
     ]
    },
    "Close": {
-    "status": "pending",
+    "status": "missing",
     "scheduledLead": "Diego A.",
     "recaps": []
    }
@@ -258,12 +289,44 @@
     ]
    },
    "Mid": {
-    "status": "pending",
+    "status": "filed",
     "scheduledLead": "Gabriel Z.",
-    "recaps": []
+    "recaps": [
+     {
+      "submittedBy": "Gabriel Z.",
+      "submittedAt": "2026-12-31T19:09:27",
+      "late": false,
+      "shiftFromSchedule": false,
+      "flags": [
+       {
+        "kind": "good",
+        "text": "Gotta shout out Liv! She’s always just so positive and pleasant to work with! No matter how busy we were today she greeted every custie with a smile!"
+       },
+       {
+        "kind": "bad",
+        "text": "Hazard reported: The middle sink of our triple sink is draining pretty slow sometimes!"
+       },
+       {
+        "kind": "good",
+        "text": "Overall smooth shift! Happy new year everyone!"
+       }
+      ],
+      "answers": {
+       "Staffing": "Well staffed! It was PERFECT!",
+       "Line times / leaderboard": "Our times were good today! We were towards the top half of the leaderboard all day",
+       "Best team player / wear more hats": "Gotta shout out Liv! She’s always just so positive and pleasant to work with! No matter how busy we were today she greeted every custie with a smile!",
+       "Tardy / early out": "No one late! Kyler hopped off early to help with stock!",
+       "Safety hazards": "The middle sink of our triple sink is draining pretty slow sometimes!",
+       "Additional comments": "Overall smooth shift! Happy new year everyone!",
+       "Closing checklist": "not the night lead",
+       "Closing: Verifone WiFi": "N/A // Not on the night shift",
+       "Did anything expire today? If so, what and how much? (food,milk,other) Please fill out this - Food Waste Log if nothing went bad, let us know :)": "Nothing that I saw!"
+      }
+     }
+    ]
    },
    "Close": {
-    "status": "pending",
+    "status": "missing",
     "scheduledLead": "Madysun C.",
     "recaps": []
    }
@@ -275,12 +338,12 @@
     "recaps": []
    },
    "Mid": {
-    "status": "pending",
+    "status": "missing",
     "scheduledLead": "Erica H.",
     "recaps": []
    },
    "Close": {
-    "status": "pending",
+    "status": "missing",
     "scheduledLead": "Cory B.",
     "recaps": []
    }
@@ -319,12 +382,12 @@
     ]
    },
    "Mid": {
-    "status": "pending",
+    "status": "missing",
     "scheduledLead": "Lydia H.",
     "recaps": []
    },
    "Close": {
-    "status": "pending",
+    "status": "missing",
     "scheduledLead": "Cameron H.",
     "recaps": []
    }
@@ -414,11 +477,50 @@
        "closingVerifone": "N/A ; Not closing shift lead",
        "Food prepperrrrrr; did you fill out out the food inventory sheet?": "Yes CHEFFFFF!"
       }
+     },
+     {
+      "submittedBy": "Lex T.",
+      "submittedAt": "2026-12-31T20:33:09",
+      "late": true,
+      "shiftFromSchedule": false,
+      "flags": [
+       {
+        "kind": "good",
+        "text": "test"
+       },
+       {
+        "kind": "bad",
+        "text": "Tardy/early-out note: test"
+       },
+       {
+        "kind": "bad",
+        "text": "Hazard reported: test"
+       },
+       {
+        "kind": "good",
+        "text": "test"
+       },
+       {
+        "kind": "bad",
+        "text": "Recap submitted late — arrived 8:33 PM, after the 18:15 grace-period cutoff for Mid."
+       }
+      ],
+      "answers": {
+       "staffing": "Perfect (sometimes struggling, sometimes ahead- evened out",
+       "teamPlayer": "test",
+       "tardy": "test",
+       "foodInventory": "No / In progress",
+       "safety": "test",
+       "xbro": "test",
+       "comments": "test",
+       "closingVerifone": "N/A ; Not closing shift lead",
+       "Food prepperrrrrr; did you fill out out the food inventory sheet?": "no chef, N/A"
+      }
      }
     ]
    },
    "Close": {
-    "status": "pending",
+    "status": "missing",
     "scheduledLead": "Heidi J.",
     "recaps": []
    }
